@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T20:08:00.643835+00:00",
+  "generated_utc": "2026-11-28T20:18:16.769142+00:00",
   "events": [
     {
       "event_id": "espn:basketball:401920428",
@@ -5912,52 +5912,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:football:401858314",
-      "sport": "football",
-      "competition_id": "ncaaf",
-      "competition_name": "College Football",
-      "start_utc": "2026-11-28T17:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:183",
-        "name": "Syracuse Orange",
-        "abbrev": "SYR",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
-        "logo_dark": null,
-        "aliases": [
-          "Orange",
-          "SYR",
-          "Syracuse",
-          "Syracuse Orange"
-        ],
-        "color": "000e54"
-      },
-      "away": {
-        "id": "espn:87",
-        "name": "Notre Dame Fighting Irish",
-        "abbrev": "ND",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-        "logo_dark": null,
-        "aliases": [
-          "Fighting Irish",
-          "ND",
-          "Notre Dame",
-          "Notre Dame Fighting Irish"
-        ],
-        "color": "062340"
-      },
-      "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
-      "venue": "JMA Wireless Dome",
-      "detail": "2:25 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:football:401858311",
       "sport": "football",
       "competition_id": "ncaaf",
@@ -5995,7 +5949,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Hard Rock Stadium",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "0:05 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6041,7 +5995,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Kroger Field",
-      "detail": "1:56 - 4th Quarter",
+      "detail": "0:24 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6087,7 +6041,53 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Ohio Stadium",
-      "detail": "9:00 - 4th Quarter",
+      "detail": "6:40 - 4th Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401858314",
+      "sport": "football",
+      "competition_id": "ncaaf",
+      "competition_name": "College Football",
+      "start_utc": "2026-11-28T17:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:183",
+        "name": "Syracuse Orange",
+        "abbrev": "SYR",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+        "logo_dark": null,
+        "aliases": [
+          "Orange",
+          "SYR",
+          "Syracuse",
+          "Syracuse Orange"
+        ],
+        "color": "000e54"
+      },
+      "away": {
+        "id": "espn:87",
+        "name": "Notre Dame Fighting Irish",
+        "abbrev": "ND",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+        "logo_dark": null,
+        "aliases": [
+          "Fighting Irish",
+          "ND",
+          "Notre Dame",
+          "Notre Dame Fighting Irish"
+        ],
+        "color": "062340"
+      },
+      "source": "espn:football/college-football",
+      "source_status": "post/Final",
+      "venue": "JMA Wireless Dome",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6101,7 +6101,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T17:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:153",
         "name": "North Carolina Tar Heels",
@@ -6131,9 +6131,9 @@
         "color": "cc0000"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Kenan Stadium",
-      "detail": "1:58 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6239,7 +6239,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T17:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2050",
         "name": "Ball State Cardinals",
@@ -6270,9 +6270,9 @@
         "color": "4c0027"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Scheumann Stadium",
-      "detail": "0:12 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6286,7 +6286,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T17:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:290",
         "name": "Georgia Southern Eagles",
@@ -6317,9 +6317,9 @@
         "color": "003087"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Allen E. Paulson Stadium",
-      "detail": "2:25 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6495,7 +6495,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Ryan Field",
-      "detail": "6:39 - 4th Quarter",
+      "detail": "3:08 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6584,7 +6584,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Donald W. Reynolds Razorback Stadium",
-      "detail": "7:20 - 3rd Quarter",
+      "detail": "2:56 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6630,7 +6630,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Dowdy-Ficklen Stadium",
-      "detail": "15:00 - 3rd Quarter",
+      "detail": "12:25 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6678,7 +6678,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Houchens Industries-L.T. Smith Stadium",
-      "detail": "13:08 - 3rd Quarter",
+      "detail": "6:31 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6724,7 +6724,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Malone Stadium",
-      "detail": "2:53 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6770,7 +6770,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "S.B. Ballard Stadium",
-      "detail": "8:40 - 3rd Quarter",
+      "detail": "4:49 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6815,7 +6815,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Folsom Field",
-      "detail": "7:21 - 2nd Quarter",
+      "detail": "3:47 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6862,7 +6862,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Jack Trice Stadium",
-      "detail": "7:15 - 2nd Quarter",
+      "detail": "3:28 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6908,7 +6908,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "First Community Stadium",
-      "detail": "3:20 - 2nd Quarter",
+      "detail": "0:52 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6955,7 +6955,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Bridgeforth Stadium",
-      "detail": "6:51 - 2nd Quarter",
+      "detail": "3:27 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7002,7 +7002,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Center Parc Stadium",
-      "detail": "3:48 - 2nd Quarter",
+      "detail": "0:27 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7049,7 +7049,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Robert W. Plaster Stadium",
-      "detail": "7:05 - 2nd Quarter",
+      "detail": "2:56 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7095,7 +7095,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Pitbull Stadium",
-      "detail": "6:01 - 2nd Quarter",
+      "detail": "2:00 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7142,7 +7142,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Johnny \"Red\" Floyd Stadium",
-      "detail": "3:26 - 2nd Quarter",
+      "detail": "1:44 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7186,7 +7186,7 @@
       "source": "espn:soccer/usa.1",
       "source_status": "in/First Half",
       "venue": "Shell Energy Stadium",
-      "detail": "27'",
+      "detail": "37'",
       "game_number": 1,
       "highlight_video_id": "J7XB8Al_WUo",
       "replay_url": "",
@@ -7229,7 +7229,7 @@
       "source": "espn:soccer/ita.1",
       "source_status": "in/First Half",
       "venue": "San Siro",
-      "detail": "21'",
+      "detail": "31'",
       "game_number": 1,
       "highlight_video_id": "g7JaDbummIM",
       "replay_url": "",
@@ -7271,7 +7271,7 @@
       "source": "espn:soccer/esp.1",
       "source_status": "in/First Half",
       "venue": "Santiago Bernab\u00e9u",
-      "detail": "6'",
+      "detail": "16'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7285,7 +7285,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T20:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:259",
         "name": "Virginia Tech Hokies",
@@ -7315,9 +7315,9 @@
         "color": "232d4b"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Lane Stadium",
-      "detail": "Sat, November 28th at 3:00 PM EST",
+      "detail": "9:24 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7364,7 +7364,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Centennial Bank Stadium",
-      "detail": "11:36 - 1st Quarter",
+      "detail": "5:14 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7378,7 +7378,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T20:10Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:228",
         "name": "Clemson Tigers",
@@ -7408,9 +7408,9 @@
         "color": "73000a"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Memorial Stadium (Clemson, SC)",
-      "detail": "Sat, November 28th at 3:10 PM EST",
+      "detail": "10:52 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9759,6 +9759,48 @@
       "card": ""
     },
     {
+      "event_id": "espn:soccer:401879229",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T12:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:368",
+        "name": "Everton",
+        "abbrev": "EVE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logo_dark": null,
+        "aliases": [
+          "EVE",
+          "Everton"
+        ],
+        "color": "0606fa"
+      },
+      "away": {
+        "id": "espn:364",
+        "name": "Liverpool",
+        "abbrev": "LIV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logo_dark": null,
+        "aliases": [
+          "LIV",
+          "Liverpool"
+        ],
+        "color": "d11317"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Hill Dickinson Stadium",
+      "detail": "Sun, November 29th at 7:00 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:soccer:401882787",
       "sport": "soccer",
       "competition_id": "esp.1",
@@ -9835,6 +9877,180 @@
       "source_status": "pre/Scheduled",
       "venue": "Mapei Stadium",
       "detail": "Sun, November 29th at 9:00 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401879231",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T14:05Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:331",
+        "name": "Brighton & Hove Albion",
+        "abbrev": "BHA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+        "logo_dark": null,
+        "aliases": [
+          "BHA",
+          "Brighton",
+          "Brighton & Hove Albion"
+        ],
+        "color": "0606fa"
+      },
+      "away": {
+        "id": "espn:361",
+        "name": "Newcastle United",
+        "abbrev": "NEW",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "logo_dark": null,
+        "aliases": [
+          "NEW",
+          "Newcastle",
+          "Newcastle United"
+        ],
+        "color": "000000"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "American Express Stadium",
+      "detail": "Sun, November 29th at 9:05 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401879230",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T14:05Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:384",
+        "name": "Crystal Palace",
+        "abbrev": "CRY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "logo_dark": null,
+        "aliases": [
+          "C Palace",
+          "CRY",
+          "Crystal Palace"
+        ],
+        "color": "0202fb"
+      },
+      "away": {
+        "id": "espn:306",
+        "name": "Hull City",
+        "abbrev": "HUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+        "logo_dark": null,
+        "aliases": [
+          "HUL",
+          "Hull",
+          "Hull City"
+        ],
+        "color": "f28800"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Selhurst Park",
+      "detail": "Sun, November 29th at 9:05 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401879228",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T14:05Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:370",
+        "name": "Fulham",
+        "abbrev": "FUL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+        "logo_dark": null,
+        "aliases": [
+          "FUL",
+          "Fulham"
+        ],
+        "color": "ffffff"
+      },
+      "away": {
+        "id": "espn:349",
+        "name": "AFC Bournemouth",
+        "abbrev": "BOU",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "logo_dark": null,
+        "aliases": [
+          "AFC Bournemouth",
+          "BOU",
+          "Bournemouth"
+        ],
+        "color": "f42727"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Craven Cottage",
+      "detail": "Sun, November 29th at 9:05 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401879224",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T14:05Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:366",
+        "name": "Sunderland",
+        "abbrev": "SUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "logo_dark": null,
+        "aliases": [
+          "SUN",
+          "Sunderland"
+        ],
+        "color": "EB172B"
+      },
+      "away": {
+        "id": "espn:367",
+        "name": "Tottenham Hotspur",
+        "abbrev": "TOT",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+        "logo_dark": null,
+        "aliases": [
+          "Spurs",
+          "TOT",
+          "Tottenham Hotspur"
+        ],
+        "color": "ffffff"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Stadium of Light",
+      "detail": "Sun, November 29th at 9:05 AM EST",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9920,6 +10136,49 @@
       "source_status": "pre/Scheduled",
       "venue": "Riazor",
       "detail": "Sun, November 29th at 10:15 AM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401878753",
+      "sport": "soccer",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "start_utc": "2026-11-29T16:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:359",
+        "name": "Arsenal",
+        "abbrev": "ARS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "logo_dark": null,
+        "aliases": [
+          "ARS",
+          "Arsenal"
+        ],
+        "color": "e20520"
+      },
+      "away": {
+        "id": "espn:382",
+        "name": "Manchester City",
+        "abbrev": "MNC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "logo_dark": null,
+        "aliases": [
+          "MNC",
+          "Man City",
+          "Manchester City"
+        ],
+        "color": "99c5ea"
+      },
+      "source": "espn:soccer/eng.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Emirates Stadium",
+      "detail": "Sun, November 29th at 11:30 AM EST",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -13421,6 +13680,20 @@
       "body": "The Atlanta Braves retained a pair of players whom they acquired via trade over the past year, re-signing right-hander Tyler Mahle and utility man Mauricio Dub\u00f3n on Saturday.\n\nAtlanta signed Mahle to a two-year, $40 million contract, while Dub\u00f3n is getting a three-year, $30 million deal.\n\nMahle is set to earn $20 million in each of the 2027 and 2028 seasons. Dub\u00f3n will be paid $10 million each of the next three seasons. Both agreed to donate 1% of their salaries to the Atlanta Braves Foundation.\n\nMahle, 32, was an important trade-deadline acquisition for Atlanta in 2026. The Braves sent right-hander Anthony Molina to the San Francisco Giants in exchange for Mahle on Aug. 2.\n\nMahle was 4-1 with a 1.99 ERA in nine starts for the Braves. Atlanta was 6-3 in Mahle's nine starts, and his ERA with the Braves ranked seventh in the majors among qualified pitchers in that nine-game span. Mahle posted a 1.35 ERA in two postseason starts, allowing two earned runs in 13\u2153 innings with 10 strikeouts.\n\nDub\u00f3n was acquired in a trade with the Houston Astros in November 2025, sending back Nick Allen in return.\n\nHe played in 153 games for the Braves last season, hitting .276 with 12 home runs and 73 RBIs. Dub\u00f3n also picked up his third Gold Glove award as a utility player, adding to his wins in the 2023 and 2025 seasons with the Astros.\n\nBefore the trade, Mahle was 3-9 with a 5.13 ERA in 18 games with the Giants. Overall, he finished with a 7-10 record and 3.99 ERA.\n\nMahle, who made his major league debut with the Cincinnati Reds in 2017, has a 46-56 record and 4.05 ERA in 10 seasons. He has started in 168 of his 169 career games with Cincinnati, Minnesota, Texas, San Francisco and Atlanta.\n\nIn their other major offseason move on Nov. 12, the Braves signed right-handed reliever Evan Phillips to a three-year, $35 million contract.\n\nThe Associated Press contributed to this report."
     },
     {
+      "story_id": "50603973",
+      "headline": "George Russell dominates Qatar Grand Prix qualifying with Kimi Antonelli behind",
+      "summary": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions.",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752570_1296x729_16-9.jpg",
+      "published_utc": "2026-11-28T19:58:48Z",
+      "competition_id": "f1",
+      "competition_name": "Formula 1",
+      "byline": "ESPN",
+      "source": "ESPN",
+      "link": "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1",
+      "stream_url": "",
+      "body": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions.\n\nThe Englishman crossed the line 0.128 seconds ahead of teammate Kimi Antonelli after the new world champion had looked impressive in the practice sessions.\n\nMcLaren duo Lando Norris and Oscar Piastri will line up third and fourth on the grid for Sunday's race.\n\nIsack Hadjar outqualified his Red Bull teammate Max Verstappen by one place to round out the top five.\n\nAntonelli was quick to come on the team radio afterwards, saying: \"We need to talk about this because if I please ask something, please do it. Like I don't care!\"\n\nThe Italian youngster went faster with his final lap but could not do enough to usurp Russell at the sharp end of the pack.\n\n\"This car has been an absolute joy to drive,\" Russell said over the radio.\n\nAntonelli, however, appeared irked with his Mercedes team that he started his final lap ahead of Russell -- possibly hinting at favoritism from the pit wall towards his teammate.\n\nFerrari teammates Charles Leclerc and Lewis Hamilton qualified seventh and ninth, respectively.\n\nThe final rounds of the season in the Middle East had been in doubt due to the United States-Iran conflict.\n\nHowever, Sunday's contest under the lights in Lusail, 20 miles north of Doha, has been given the green light to go ahead as planned before next weekend's concluding fixture in Abu Dhabi.\n\n- Kimi Antonelli completes practice clean sweep ahead of Qatar GP qualifying\n\n- George Russell hails Lewis Hamilton's 'grace and dignity' amid Max Verstappen feud\n\n- Williams F1 boss admits 'shocking year' and explains budget cap breach\n\nThe championship race ended at the end of October as Antonelli, 20, was crowned the sport's youngest world champion with four rounds to spare.\n\nThe spotlight has since turned to Russell in the other Mercedes and his volatile relationship with Verstappen.\n\nVerstappen branded Russell as \"so below my level\" in a jaw-dropping attack on his British rival a week ago in Las Vegas.\n\nHowever, in the first meaningful running since Verstappen's remarks, Russell did his talking on the track by securing his sixth pole of the year.\n\nRussell said he was left \"amused\" by Verstappen's contentious remarks before delivering at the high-speed venue that plays perfectly to Mercedes' strengths.\n\nInformation from PA contributed to this report."
+    },
+    {
       "story_id": "50623994",
       "headline": "Charlotte FC vs. Chicago Fire FC - Game Highlights",
       "summary": "Watch the Game Highlights from Charlotte FC vs. Chicago Fire FC, 11/28/2026",
@@ -13433,20 +13706,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50623994/charlotte-fc-vs-chicago-fire-fc-game-highlights",
       "stream_url": "",
       "body": ""
-    },
-    {
-      "story_id": "50603973",
-      "headline": "George Russell dominates Qatar Grand Prix qualifying with Kimi Antonelli behind",
-      "summary": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three sessions.",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752570_1296x729_16-9.jpg",
-      "published_utc": "2026-11-28T19:40:50Z",
-      "competition_id": "f1",
-      "competition_name": "Formula 1",
-      "byline": "ESPN",
-      "source": "ESPN",
-      "link": "https://www.espn.com/f1/story/_/id/50603973/george-russell-qualifying-qatar-grand-prix-formula-1",
-      "stream_url": "",
-      "body": "George Russell took an imperious pole position for Mercedes at the Qatar Grand Prix after topping all three qualifying sessions.\n\nThe Englishman crossed the line 0.128 seconds ahead of teammate Kimi Antonelli after the new world champion had looked impressive in the practice sessions.\n\nMcLaren duo Lando Norris and Oscar Piastri will line up third and fourth on the grid for Sunday's race.\n\nIsack Hadjar outqualified his Red Bull teammate Max Verstappen by one place to round out the top five.\n\nAntonelli was quick to come on the team radio afterwards, saying: \"We need to talk about this because if I please ask something, please do it. Like I don't care!\"\n\nThe Italian youngster went faster with his final lap but could not do enough to usurp Russell at the sharp end of the pack.\n\n\"This car has been an absolute joy to drive,\" Russell said over the radio.\n\nAntonelli, however, appeared irked with his Mercedes team that he started his final lap ahead of Russell -- possibly hinting at favoritism from the pit wall towards his teammate.\n\nFerrari teammates Charles Leclerc and Lewis Hamilton qualified seventh and ninth, respectively.\n\nThe final rounds of the season in the Middle East had been in doubt due to the United States-Iran conflict.\n\nHowever, Sunday's contest under the lights in Lusail, 20 miles north of Doha, has been given the green light to go ahead as planned before next weekend's concluding fixture in Abu Dhabi.\n\n- Kimi Antonelli completes practice clean sweep ahead of Qatar GP qualifying\n\n- George Russell hails Lewis Hamilton's 'grace and dignity' amid Max Verstappen feud\n\n- Williams F1 boss admits 'shocking year' and explains budget cap breach\n\nThe championship race ended at the end of October as Antonelli, 20, was crowned the sport's youngest world champion with four rounds to spare.\n\nThe spotlight has since turned to Russell in the other Mercedes and his volatile relationship with Verstappen.\n\nVerstappen branded Russell as \"so below my level\" in a jaw-dropping attack on his British rival a week ago in Las Vegas.\n\nHowever, in the first meaningful running since Verstappen's remarks, Russell did his talking on the track by securing his sixth pole of the year.\n\nRussell said he was left \"amused\" by Verstappen's contentious remarks before delivering at the high-speed venue that plays perfectly to Mercedes' strengths.\n\nInformation from PA contributed to this report."
     },
     {
       "story_id": "50623674",
@@ -13589,20 +13848,6 @@
       "body": "The 2026-27 MLB hot stove was lit just days after the Milwaukee Brewers hoisted the franchise's first World Series championship trophy.\n\nWhich teams will go big to contend for the 2027 World Series title? And who will make the trades and signings that have everyone buzzing?\n\nBelow is a running list of notable transactions and updates from throughout the MLB offseason.\n\nGrades for every notable offseason move\n\nNotable offseason transactions\n\nNov. 28\n\nThe Atlanta Braves retained a pair of players whom they acquired via trade over the past year, re-signing right-hander Tyler Mahle and utility man Mauricio Dubon.\n\nNov. 26\n\nInfielder/outfielder Jazz Chisholm Jr. and the Toronto Blue Jays are in agreement on a one-year, $20 million contract with a player option, a source told ESPN.\n\nThe Pittsburgh Pirates are sending catcher Henry Davis, the 2021 No. 1 pick, to the Arizona Diamondbacks in exchange for utility player Tim Tawa, sources told ESPN.\n\nNov. 25\n\nLeft-handed reliever A.J. Puk and the Washington Nationals are in agreement on a one-year, $5 million contract, sources tell ESPN. Puk can earn $2.5 million in incentives and has a trade kicker as well.\n\nRight-hander Kevin Ginkel and the Minnesota Twins are in agreement on a two-year, $18 million contract, sources tell ESPN.\n\nLeft-hander Patrick Sandoval and the Colorado Rockies are in agreement on a three-year, $42 million contract, sources tell ESPN.\n\nOutfielder Luis Robert Jr. and the Baltimore Orioles are in agreement on a one-year, $12 million contract, sources tell ESPN.\n\nLeft-hander David Peterson and the Colorado Rockies are in agreement on a two-year, $32 million contract, sources tell ESPN.\n\nRight-hander Kevin Gausman and the Detroit Tigers are in agreement on a one-year, $25 million contract, pending physical, sources tell ESPN.\n\nCatcher Gary Sanchez and the Miami Marlins are in agreement on a one-year, $6.5 million contract, a source tells ESPN.\n\nLeft-handed reliever JoJo Romero and the San Diego Padres are in agreement on a free agent contract, a source tells ESPN.\n\nThird baseman Alec Bohm has agreed to a two-year deal with the Kansas City Royals, according to multiple reports.\n\nNov. 24\n\nRight-hander Freddy Peralta and the Baltimore Orioles are in agreement on a five-year, $125 million contract, sources tell ESPN.\n\nLeft-hander Kris Bubic and the Cleveland Guardians are in agreement on a one-year, $17.5 million contract, sources tell ESPN.\n\nThe Chicago Cubs have reached an agreement with Japanese Central League MVP Teruaki Sato on a six-year, $120 million contract, sources tell ESPN.\n\nStar Japanese right-hander Kaima Taira and the Toronto Blue Jays are in agreement on a five-year, $80 million contract with an opt-out after the third season, sources told ESPN's Jeff Passan.\n\nCatcher Tyler Stephenson and the Cincinnati Reds are in agreement on a three-year, $30 million contract with an opt-out after the second season, pending physical, sources tell ESPN.\n\nThe Chicago White Sox are in agreement with free agent outfielder Tyrone Taylor on a two-year, $17 million contract, sources confirmed to ESPN.\n\nInfielder Ha-Seong Kim and the Detroit Tigers are in agreement on a one-year, $5 million contract, sources tell ESPN.\n\nNov. 23\n\nThe Chicago Cubs have agreed to a five-year, $120 million contract with free agent pitcher Trevor Rogers, sources familiar with the situation told ESPN.\n\nThe New York Mets continued their spending spree by coming to terms on a one-year deal with first baseman Paul Goldschmidt, a source told ESPN.\n\nLeft-handed reliever Brent Suter and the New York Yankees are in agreement on a one-year, $4 million contract with a club option for 2028, sources tell ESPN.\n\nThe Kansas City Royals signed left-hander Caleb Thielbar to a one-year, $3.25 million contract, sources told ESPN.\n\nNov. 22\n\nTarik Skubal and the New York Mets are in agreement on a nine-year, $450 million contract, sources tell ESPN.\n\nRight-hander Luis Gil and the Detroit Tigers are in agreement on a one-year, $2.3 million contract, sources told ESPN.\n\nNov. 20\n\nThe New York Yankees and right-hander Jonathan Loaisiga are in agreement on a two-year deal with a club option for 2029, sources told ESPN, reuniting the reliever and club after a season apart.\n\nRight-hander Troy Melton and the Detroit Tigers are in agreement on a six-year, $46.5 million contract extension, sources tell ESPN.\n\nOutfielder Gavin Sheets and the San Diego Padres are in agreement on a three-year, $11 million contract, sources tell ESPN.\n\nNov. 19\n\nThe Colorado Rockies are acquiring right-handers Davis Martin and Luis Castillo in a trade with the Chicago White Sox, sources tell ESPN. The White Sox are getting LHP Sean Sullivan and catching prospect Douglas Veliz in return.\n\nRight-hander Randy Dobnak and the Kansas City Royals are in agreement on a one-year, $1.35 million contract, a source tells ESPN.\n\nNov. 18\n\nRight-hander Sonny Gray and the Minnesota Twins are in agreement on a two-year, the team announced. The contract is for $55 million and includes an opt-out after the first season, sources tell ESPN.\n\nThe Boston Red Sox are acquiring catcher Nick Fortes in a deal with the Tampa Bay Rays, sources tell ESPN.\n\nThe Seattle Mariners are acquiring Gold Glove third baseman Maikel Garcia in a six-player trade with the Kansas City Royals, sources tell ESPN. The Royals are receiving three major league pitchers in return, headlined by right-hander Bryce Miller.\n\nThe Los Angeles Angels acquired infielder Jace Jung from the Detroit Tigers for cash.\n\nNov. 17\n\nThe Chicago White Sox are in agreement with free agent pitcher Dustin May on a three-year, $52.5 million deal, source confirms to ESPN.\n\nNov. 15\n\nLeft-hander Tim Hill is staying with the New York Yankees, agreeing to a one-year, $2.25 million contract, sources told ESPN's Jeff Passan.\n\nReliever Ryan Walker went to the Milwaukee Brewers in a trade that sent right-handers Blake Holub and Gavin Perry to the San Francisco Giants.\n\nNov. 13\n\nFirst baseman Jake Bauers and the Boston Red Sox are in agreement on a four-year, $58 million contract, sources tell ESPN.\n\nNov. 12\n\nReliever Evan Phillips and the Atlanta Braves are in agreement on a three-year, $35 million contract.\n\nNov. 11\n\nJacob Young agreed to terms on a long-term contract with the Washington Nationals, president of baseball operations Paul Toboni announced.\n\nNov. 10\n\nSource: Detroit Tigers agree to one-year deal with reliever Emilio Pagan.\n\nRHP Ryan Weiss agrees to $1.85M deal with San Diego Padres, sources say.\n\nNov. 6\n\nMets re-sign pitcher Robert Stock to one-year contract.\n\nNov. 2\n\nNew York Yankees closer David Bednar, Chicago Cubs outfielder Seiya Suzuki and Seattle Mariners outfielder Randy Arozarena were among eight players who received $23.15 million qualifying offers from their teams Monday.\n\nSources: Chicago Cubs decline $7.5 million option for pitcher Colin Rea.\n\nNov. 1\n\nSan Diego Padres decline options on Nick Pivetta, Lucas Giolito, Griffin Canning; exercise option on Hart.\n\nGarrett Whitlock's $8.25 million option exercised by Boston Red Sox.\n\nOct. 31\n\nTampa Bay Rays pick up $20 million option on ace pitcher Drew Rasmussen.\n\nOct. 29\n\nAtlanta Braves exercise options on Ronald Acu\u00f1a Jr., Ozzie Albies.\n\nSeattle Mariners exercise Andr\u00e9s Mu\u00f1oz option, decline Victor Robles, Bryce Miller option."
     },
     {
-      "story_id": "50620427",
-      "headline": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity",
-      "summary": "Inter Miami's bid to retain MLS Cup ended on Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on Lionel Messi.",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752377_1296x729_16-9.jpg",
-      "published_utc": "2026-11-28T12:05:20Z",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "byline": "Lizzy Becherano",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup",
-      "stream_url": "",
-      "body": "Inter Miami CF players stood in shock when the final whistle echoed throughout Scott's Miracle-Gro Field in Ohio to signal the end of the MLS playoff Round 1 series. Lionel Messi rushed to the locker room as Columbus Crew players celebrated the almost unbelievable triumph.\n\nThe reigning Major League Soccer Cup champions have been eliminated with a shocking stoppage-time winner from Santiago Rodr\u00edguez. Columbus Crew swept the best-of-three series with 3-0 and 1-0 victories, bringing Inter Miami's 2026 season to a crashing halt.\n\nPlayers knew the stakes were high when heading into the second game of the series on Friday. Forward Luis Su\u00e1rez admitted a loss would render the team's season a disappointment.\n\n\"It's clear that at a club like this, we have an obligation to win, getting eliminated on Friday would be a disappointment, and that's how we should see it,\" Su\u00e1rez said on Wednesday before the match.\n\nHead coach Cristian \"Kily\" Gonz\u00e1lez agreed. But like so many times this season, the Herons failed to live up to the sky-high expectations set by having a star-studded roster.\n\n\"Ultimately, a single mistake on the final play is what knocked us out. I'm leaving feeling very sad and disappointed, we all are,\" Gonz\u00e1lez said in the postmatch news conference.\n\n\"Obviously, after this defeat, which, in my view, was completely unfair in the last minute, I feel the team rose to the occasion and deserved to win throughout the entire match. We created the clearest scoring opportunities. But that's football for you. Naturally, we are feeling a profound sense of sadness and disappointment.\"\n\nThe weight of disappointment could be felt through the TV screen as the curtain came down on 2026 for Inter Miami's players, but what more could be expected from a group that has experienced three coaching changes in the span of seven months?\n\nInter Miami's three coaches in one season\nIt's difficult to remember that Inter Miami kicked off the season in February with Javier Mascherano at the helm.\n\nMascherano returned for a second season to continue building his trophy-winning legacy with the club by tackling the Concacaf Champions Cup. But two draws against Nashville SC in the Round of 16 series left Inter Miami out of the international competition on the first try.\n\nThe two-legged tie caught the Herons in a moment of adjustment, especially as the club entered a new era without key veterans Jordi Alba and Sergio Busquets. Mascherano attempted to form new partnerships on the field throughout the start of the season, interchanging players in the backline while figuring out how to modify the attack to suit the new signings.\n\nThe first game against Nashville saw Micael paired with Maximiliano Falc\u00f3n and Sergio Reguil\u00f3n as the left back, while the second leg a week later featured Gonzalo Luj\u00e1n as a new center back with Noah Allen on the left.\n\nMascherano also benched Su\u00e1rez at the start of the season to play Germ\u00e1n Berterame as a center forward, an almost inconceivable thought now under Gonz\u00e1lez. The team's early lack of consistency in starting lineups should have been a warning of what was to come.\n\nThen, in a shocking turn of events, Mascherano resigned as head coach in April and forced Inter Miami into the Guillermo Hoyos portion of the campaign.\n\nHoyos, who served as the team's sporting director before transitioning into interim manager, injected a different energy into the team. Su\u00e1rez immediately returned to the starting lineup, becoming an indisputable part of the attack, while Berterame shifted to the wings. Ian Fray also replaced Facundo Mura as right back under new leadership.\n\nMomentum carried the club to a 6W-1L-1D record, securing 19 out of 24 available points with the team scoring 26 goals in eight matches. But ugly realities began to creep back up as Hoyos was forced to play musical chairs with the starting lineup due to injuries and new signings.\n\nA five-game winless streak eventually saw Hoyos replaced by Gonz\u00e1lez, ushering the team into its third chapter of the season, but he quickly fell into a similar pattern of rotation.\n\nThe current coach made three crucial changes to the starting lineup between the first game of the best-of-three series and the second leg, introducing Riquelme Fillipi, Mat\u00edas Galarza and Fricio Caicedo. Gonz\u00e1lez inexplicably benched Su\u00e1rez to use Fillipi, who didn't play in the first game of the playoffs.\n\nInter Miami's Messi-dependence\nThe constant changes in leadership and lineup kept Inter Miami from developing a true identity on the field, becoming increasingly dependent on Messi's magic to save the game.\n\nOften, it worked.\n\nMessi concluded the regular season with 26 goals and 17 assists to win the 2026 Golden Boot and carry Inter Miami to second on the Eastern Conference table. But when Messi couldn't find the back of the net, the team suffered.\n\nIn the 17 matches this season across all competitions that Messi played but did not score, Inter Miami was able to win just three (3W-6L-8D record overall).\n\nIt happened in this series against Columbus.\n\nThe Crew muted Messi in the first game of the series, limiting the Miami captain to just two shots on goal. And the team's three-on-one defending on the eight-time Ballon d'Or winner continued to work in the second leg.\n\nMessi recorded two shots throughout the 90 minutes and zero on target, while teammates appeared to struggle when unable to find their star player in a position to receive the ball.\n\n\"We rely heavily on Leo, and that area is one of the most heavily guarded parts of the opponent's half. The opposition makes a concerted effort to cover the spaces where Leo is constantly moving,\" Gonz\u00e1lez said after the match. \"Naturally, we need to look for more options elsewhere so that Leo can get involved in the play at the perfect moment.\"\n\nNow, Inter Miami faces a daunting offseason with so many unanswered questions to address. The club has multiple tournaments to prepare for in 2027, and another shot at the coveted Concacaf Champions Cup. The team qualified for the upcoming competition by concluding the MLS regular season in third place of the Supporters' Shield standings.\n\nIt continues to be the team's ultimate goal and the only trophy Messi has yet to win with Inter Miami. But time is running out.\n\nThe front office will soon make roster decisions, resolving loan spells and expired contracts. Though Su\u00e1rez's contract with the club ended following Friday's final whistle, he confirmed ongoing talks with the club to find a solution for the upcoming season.\n\nThe 2027 MLS spring season and Concacaf Champions Cup start in February, giving Miami time to mourn the disappointment of yet another first-round playoff exit before needing to come back stronger."
-    },
-    {
       "story_id": "50603972",
       "headline": "Kimi Antonelli completes practice clean sweep ahead of Qatar GP qualifying",
       "summary": "Kimi Antonelli has put himself in prime position ahead of qualifying for the Qatar Grand Prix after completing a clean sweep of all three practice sessions.",
@@ -13615,6 +13860,20 @@
       "link": "https://www.espn.com/f1/story/_/id/50603972/kimi-antonelli-final-practice-qatar-grand-prix-formula-1",
       "stream_url": "",
       "body": "Kimi Antonelli has put himself in prime position ahead of qualifying for the Qatar Grand Prix after completing a clean sweep of all three practice sessions.\n\nThe new world champion beat his Mercedes teammate George Russell by 0.249 seconds on the soft tyre in final practice.\n\nRed Bull's Max Verstappen was third-fastest, half a second off the leader's pace.\n\nHis teammate Isack Hadjar was fourth, with Ferrari's Charles Leclerc rounding out the top five.\n\nMcLaren duo Lando Norris and Oscar Piastri were off the pace and finished sixth and seventh respectively.\n\nLewis Hamilton was struggling in his Ferrari and said over the team radio \"the car just won't turn\" and finished down in ninth.\n\n- Qatar Grand Prix: Kimi Antonelli quickest in disrupted second practice\n\n- George Russell hails Lewis Hamilton's 'grace and dignity' amid Max Verstappen feud\n\nAntonelli was crowned world champion at the Mexico City Grand Prix and has been looking strong all weekend to take his eighth pole position this season.\n\nQualifying for Sunday's Qatar Grand Prix goes green at 6 p.m. GMT / 1 p.m. ET."
+    },
+    {
+      "story_id": "50620427",
+      "headline": "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity",
+      "summary": "Inter Miami's bid to retain MLS Cup ended on Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on Lionel Messi.",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752377_1296x729_16-9.jpg",
+      "published_utc": "2026-11-28T12:05:20Z",
+      "competition_id": "usa.1",
+      "competition_name": "MLS",
+      "byline": "Lizzy Becherano",
+      "source": "ESPN",
+      "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup",
+      "stream_url": "",
+      "body": "Inter Miami CF players stood in shock when the final whistle echoed throughout Scott's Miracle-Gro Field in Ohio to signal the end of the MLS playoff Round 1 series. Lionel Messi rushed to the locker room as Columbus Crew players celebrated the almost unbelievable triumph.\n\nThe reigning Major League Soccer Cup champions have been eliminated with a shocking stoppage-time winner from Santiago Rodr\u00edguez. Columbus Crew swept the best-of-three series with 3-0 and 1-0 victories, bringing Inter Miami's 2026 season to a crashing halt.\n\nPlayers knew the stakes were high when heading into the second game of the series on Friday. Forward Luis Su\u00e1rez admitted a loss would render the team's season a disappointment.\n\n\"It's clear that at a club like this, we have an obligation to win, getting eliminated on Friday would be a disappointment, and that's how we should see it,\" Su\u00e1rez said on Wednesday before the match.\n\nHead coach Cristian \"Kily\" Gonz\u00e1lez agreed. But like so many times this season, the Herons failed to live up to the sky-high expectations set by having a star-studded roster.\n\n\"Ultimately, a single mistake on the final play is what knocked us out. I'm leaving feeling very sad and disappointed, we all are,\" Gonz\u00e1lez said in the postmatch news conference.\n\n\"Obviously, after this defeat, which, in my view, was completely unfair in the last minute, I feel the team rose to the occasion and deserved to win throughout the entire match. We created the clearest scoring opportunities. But that's football for you. Naturally, we are feeling a profound sense of sadness and disappointment.\"\n\nThe weight of disappointment could be felt through the TV screen as the curtain came down on 2026 for Inter Miami's players, but what more could be expected from a group that has experienced three coaching changes in the span of seven months?\n\nInter Miami's three coaches in one season\nIt's difficult to remember that Inter Miami kicked off the season in February with Javier Mascherano at the helm.\n\nMascherano returned for a second season to continue building his trophy-winning legacy with the club by tackling the Concacaf Champions Cup. But two draws against Nashville SC in the Round of 16 series left Inter Miami out of the international competition on the first try.\n\nThe two-legged tie caught the Herons in a moment of adjustment, especially as the club entered a new era without key veterans Jordi Alba and Sergio Busquets. Mascherano attempted to form new partnerships on the field throughout the start of the season, interchanging players in the backline while figuring out how to modify the attack to suit the new signings.\n\nThe first game against Nashville saw Micael paired with Maximiliano Falc\u00f3n and Sergio Reguil\u00f3n as the left back, while the second leg a week later featured Gonzalo Luj\u00e1n as a new center back with Noah Allen on the left.\n\nMascherano also benched Su\u00e1rez at the start of the season to play Germ\u00e1n Berterame as a center forward, an almost inconceivable thought now under Gonz\u00e1lez. The team's early lack of consistency in starting lineups should have been a warning of what was to come.\n\nThen, in a shocking turn of events, Mascherano resigned as head coach in April and forced Inter Miami into the Guillermo Hoyos portion of the campaign.\n\nHoyos, who served as the team's sporting director before transitioning into interim manager, injected a different energy into the team. Su\u00e1rez immediately returned to the starting lineup, becoming an indisputable part of the attack, while Berterame shifted to the wings. Ian Fray also replaced Facundo Mura as right back under new leadership.\n\nMomentum carried the club to a 6W-1L-1D record, securing 19 out of 24 available points with the team scoring 26 goals in eight matches. But ugly realities began to creep back up as Hoyos was forced to play musical chairs with the starting lineup due to injuries and new signings.\n\nA five-game winless streak eventually saw Hoyos replaced by Gonz\u00e1lez, ushering the team into its third chapter of the season, but he quickly fell into a similar pattern of rotation.\n\nThe current coach made three crucial changes to the starting lineup between the first game of the best-of-three series and the second leg, introducing Riquelme Fillipi, Mat\u00edas Galarza and Fricio Caicedo. Gonz\u00e1lez inexplicably benched Su\u00e1rez to use Fillipi, who didn't play in the first game of the playoffs.\n\nInter Miami's Messi-dependence\nThe constant changes in leadership and lineup kept Inter Miami from developing a true identity on the field, becoming increasingly dependent on Messi's magic to save the game.\n\nOften, it worked.\n\nMessi concluded the regular season with 26 goals and 17 assists to win the 2026 Golden Boot and carry Inter Miami to second on the Eastern Conference table. But when Messi couldn't find the back of the net, the team suffered.\n\nIn the 17 matches this season across all competitions that Messi played but did not score, Inter Miami was able to win just three (3W-6L-8D record overall).\n\nIt happened in this series against Columbus.\n\nThe Crew muted Messi in the first game of the series, limiting the Miami captain to just two shots on goal. And the team's three-on-one defending on the eight-time Ballon d'Or winner continued to work in the second leg.\n\nMessi recorded two shots throughout the 90 minutes and zero on target, while teammates appeared to struggle when unable to find their star player in a position to receive the ball.\n\n\"We rely heavily on Leo, and that area is one of the most heavily guarded parts of the opponent's half. The opposition makes a concerted effort to cover the spaces where Leo is constantly moving,\" Gonz\u00e1lez said after the match. \"Naturally, we need to look for more options elsewhere so that Leo can get involved in the play at the perfect moment.\"\n\nNow, Inter Miami faces a daunting offseason with so many unanswered questions to address. The club has multiple tournaments to prepare for in 2027, and another shot at the coveted Concacaf Champions Cup. The team qualified for the upcoming competition by concluding the MLS regular season in third place of the Supporters' Shield standings.\n\nIt continues to be the team's ultimate goal and the only trophy Messi has yet to win with Inter Miami. But time is running out.\n\nThe front office will soon make roster decisions, resolving loan spells and expired contracts. Though Su\u00e1rez's contract with the club ended following Friday's final whistle, he confirmed ongoing talks with the club to find a solution for the upcoming season.\n\nThe 2027 MLS spring season and Concacaf Champions Cup start in February, giving Miami time to mourn the disappointment of yet another first-round playoff exit before needing to come back stronger."
     },
     {
       "story_id": "50605011",
