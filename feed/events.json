@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T00:38:52.685122+00:00",
+  "generated_utc": "2026-11-29T00:49:04.150977+00:00",
   "events": [
     {
       "event_id": "espn:football:401873081",
@@ -6081,7 +6081,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T21:15Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:142",
         "name": "Missouri Tigers",
@@ -6111,9 +6111,9 @@
         "color": "990000"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Memorial Stadium",
-      "detail": "0:56 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6127,7 +6127,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-28T21:15Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:164",
         "name": "Rutgers Scarlet Knights",
@@ -6158,9 +6158,9 @@
         "color": "173f35"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "SHI Stadium",
-      "detail": "End of 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6342,7 +6342,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Spectrum Center",
-      "detail": "4:36 - 3rd Quarter",
+      "detail": "57.5 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6390,7 +6390,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Canvas Stadium",
-      "detail": "0:07 - 2nd Quarter",
+      "detail": "End of 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6437,7 +6437,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Boone Pickens Stadium",
-      "detail": "6:09 - 2nd Quarter",
+      "detail": "2:00 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6485,7 +6485,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Martin Stadium",
-      "detail": "11:08 - 2nd Quarter",
+      "detail": "8:40 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6527,9 +6527,9 @@
         "color": "ece83a"
       },
       "source": "espn:soccer/usa.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "TQL Stadium",
-      "detail": "HT",
+      "detail": "48'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6851,7 +6851,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "FirstBank Stadium",
-      "detail": "2:31 - 1st Quarter",
+      "detail": "12:30 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6897,7 +6897,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Memorial Stadium (Bloomington, IN)",
-      "detail": "2:56 - 1st Quarter",
+      "detail": "15:00 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6911,7 +6911,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-11-29T00:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:4",
         "name": "Philadelphia Flyers",
@@ -6941,9 +6941,56 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Xfinity Mobile Arena",
       "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401858315",
+      "sport": "football",
+      "competition_id": "ncaaf",
+      "competition_name": "College Football",
+      "start_utc": "2026-11-29T00:30Z",
+      "status": "live",
+      "home": {
+        "id": "espn:25",
+        "name": "California Golden Bears",
+        "abbrev": "CAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+        "logo_dark": null,
+        "aliases": [
+          "CAL",
+          "California",
+          "California Golden Bears",
+          "Golden Bears"
+        ],
+        "color": "041e42"
+      },
+      "away": {
+        "id": "espn:221",
+        "name": "Pittsburgh Panthers",
+        "abbrev": "PITT",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+        "logo_dark": null,
+        "aliases": [
+          "PITT",
+          "Panthers",
+          "Pitt",
+          "Pittsburgh",
+          "Pittsburgh Panthers"
+        ],
+        "color": "003594"
+      },
+      "source": "espn:football/college-football",
+      "source_status": "in/In Progress",
+      "venue": "California Memorial Stadium",
+      "detail": "8:36 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7003,7 +7050,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-11-29T00:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:2483",
         "name": "Oregon Ducks",
@@ -7033,56 +7080,9 @@
         "color": "33006f"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
-      "venue": "Autzen Stadium",
-      "detail": "Sat, November 28th at 7:30 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401858315",
-      "sport": "football",
-      "competition_id": "ncaaf",
-      "competition_name": "College Football",
-      "start_utc": "2026-11-29T00:30Z",
-      "status": "live",
-      "home": {
-        "id": "espn:25",
-        "name": "California Golden Bears",
-        "abbrev": "CAL",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-        "logo_dark": null,
-        "aliases": [
-          "CAL",
-          "California",
-          "California Golden Bears",
-          "Golden Bears"
-        ],
-        "color": "041e42"
-      },
-      "away": {
-        "id": "espn:221",
-        "name": "Pittsburgh Panthers",
-        "abbrev": "PITT",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-        "logo_dark": null,
-        "aliases": [
-          "PITT",
-          "Panthers",
-          "Pitt",
-          "Pittsburgh",
-          "Pittsburgh Panthers"
-        ],
-        "color": "003594"
-      },
-      "source": "espn:football/college-football",
       "source_status": "in/In Progress",
-      "venue": "California Memorial Stadium",
-      "detail": "13:39 - 1st Quarter",
+      "venue": "Autzen Stadium",
+      "detail": "14:55 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -12627,6 +12627,20 @@
   ],
   "stories": [
     {
+      "story_id": "50621894",
+      "headline": "Fantasy basketball adds and NBA bets: Go with Myles Turner, Tre Jones on Saturday",
+      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1752750_1296x729_16-9.jpg",
+      "published_utc": "2026-11-29T00:39:52Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "Jim McCormick",
+      "source": "ESPN",
+      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50621894/fantasy-basketball-tips-nba-betting-picks-today",
+      "stream_url": "",
+      "body": "With just five games on the docket, Saturday is largely a travel and transition day around the league. Last night marked the final night of NBA Cup group play, which saw 22 teams in action, thus today's smaller slate.\n\nFour of Saturday's 10 teams played on Friday: the Brooklyn Nets, Indiana Pacers, Milwaukee Bucks, and Philadelphia 76ers. These SEGABABA (second game of a back-to-back) teams present meaningful examples of rest and recovery.\n\nPer ESPN's Kris Rhim, Joel Embiid and LeBron James will sit out tonight in Houston for load management, while Jaylen Brown stayed home with a hamstring injury. The Sixers will be without all three stars for the first time this season, leaving Tyrese Maxey, VJ Edgecombe and Anfernee Simons to carry the offense against the heavily favored Houston Rockets.\n\nTyrese Haliburton has been practicing with the team in recent days and is nearing a return after missing 15 games with a hamstring injury. T.J. McConnell was questionable Friday with a hamstring injury of his own. Indiana has until 1 p.m. ET to file its injury report in what is one of the more anticipated releases of the young season. Today's matchup with the Chicago Bulls has the day's highest total at 234.5, suggesting offensive upside.\n\nThe Orlando Magic are road favorites against the Washington Wizards behind a defense that ranks 12th in defensive rating and fourth in defensive rebounding percentage over its past 10 games. Paolo Banchero remains out with an ankle sprain, and Anthony Black is questionable with back soreness. Even with Kyshawn George's breakout and AJ Dybantsa's growth, Washington's odd two-timeline approach feels stagnant.\n\nIt's fitting that amid disastrous seasons for the Nets and Charlotte Hornets, their matchup has the day's lowest point total at just 212.5. Already short on shooting and creation with Kon Knueppel and Dennis Schr\u00f6der out with respective hamstring strains, the Hornets could also be without Grayson Allen (concussion protocol). Mikel Brown Jr. is the lone young Net showing much fantasy promise. Day'Ron Sharpe can help on the nights when Danny Wolf and Noah Clowney don't etch into his workload.\n\nRookie Brayden Burries has been a bright spot for the two-win Bucks, on the court and in fantasy. The Oklahoma City Thunder are heavy double-digit favorites, so there's real blowout potential. With Chet Holmgren and Aday Mara out, Isaiah Hartenstein should see big minutes.\n\nLet's look for value in today's fantasy pickups and betting decisions.\n\nFantasy stream team\nPlayers available in at least 50% of leagues\n\nMyles Turner, C, Milwaukee Bucks (rostered in 49.4% of ESPN leagues)\nOnce a top fantasy option during his best stretches with the Pacers, Turner has become a rim-protection specialist in Milwaukee. Even with that regression, he can still put up big lines, as evidenced by a recent surge in scoring and playing time. As long as he stays out of foul trouble, Turner can deliver a worthwhile fantasy line.\n\nKenrich Williams, SF, Oklahoma City Thunder (7.7%)\nWith the Thunder down two centers, smaller lineups often feature Williams as a gritty glue guy in the frontcourt. He'll dive into scrums for loose balls and leap across the paint for rebounds, giving him a chance to put together a fun fantasy line without a play being called for him.\n\nAlex Caruso, SG/PG, Oklahoma City Thunder (15.1%)\nIn his return from a three-game injury absence, Caruso put together a brilliant fantasy line despite scoring just 11 points and adding two assists and two rebounds. How? He sank three 3-pointers, collected two steals and blocked four shots in a signature two-way showing. Likely to play an important role chasing Brayden Burries and Tyler Herro tonight, Caruso is positioned to produce.\n\nTre Jones, PG, Chicago Bulls (10.9%)\nIf Turner is a specialist in swats, Jones is your guy for dimes. A rare throwback pass-first point guard, Jones can rack up double-digit assists in under 30 minutes, a useful skill given how specialized his role proves. Better yet, the Pacers push the pace, creating more possessions and potential assists for this table-setter.\n\nJim's bets to make on Saturday\nOdds by DraftKings and subject to change.\n\nTre Jones OVER 5.5 assists (-103)\nThe NBA counts a potential assist when a teammate shoots within one dribble of receiving a pass, make or miss. It measures how often a passer gives teammates a runway to get a shot off. Jones has been generating 13.5 potential assists and has averaged 6.8 actual assists over his past five games. With the Pacers on the second night of a back-to-back and the Bulls off since Wednesday, the Duke product is in a good spot to exploit gaps in Indiana's half-court coverage.\n\nProjections and Injury Reports\nBasketball Power Index by ESPN Analytics. Injury aggregation by Rotowire.com. Odds provided by DraftKings Sportsbook\n\nOrlando Magic at Washington Wizards\n\n5 p.m. ET\n\nLine: Magic -3.5 (-115) | Wizards +3.5 (-105)\n\nMoney line: Magic -173 | Wizards +145\n\nTotal: 218.5 (-112 O, -108 U)\n\nBPI Projection: Magic by 1.2, straight up 54%, 226.7 total points.\n\nInjury Report:\n\nMagic: Anthony Black (GTD); Colin Castleton (OUT); Izaiyah Nelson (OUT); Jonathan Isaac (OUT); Noah Penda (OUT); Paolo Banchero (OUT)\n\nWizards: Justin Champagnie (OUT); Jamir Watkins (OUT); Tristan Vukcevic (OUT); Reece Beekman (OUT)\n\nBrooklyn Nets at Charlotte Hornets\n\n6 p.m. ET\n\nLine: Nets +6.5 (-115) | Hornets -6.5 (-105)\n\nMoney line: Nets +216 | Hornets -263\n\nTotal: 212.5 (-108 O, -112 U)\n\nBPI Projection: Hornets by 3.5, straight up 61%, 215.8 total points.\nInjury Report:\n\nNets: Nolan Traore (OUT); Moritz Wagner (GTD)\n\nHornets: Grayson Allen (GTD); Ryan Kalkbrenner (GTD); Dennis Schroder (OUT); Kon Knueppel (OUT)\n\nIndiana Pacers at Chicago Bulls\n\n8 p.m. ET\n\nLine: Pacers +2.5 (-118) | Bulls -2.5 (-103)\n\nMoney line: Pacers +110 | Bulls -130\n\nTotal: 233.5 (-105 O, -115 U)\n\nBPI Projection: Bulls by 1.9, straight up 56%, 237.2 total points.\nInjury Report:\n\nPacers: Ben Sheppard (OUT); T.J. McConnell (GTD); Tyrese Haliburton (OUT)\n\nBulls: Jalen Smith (GTD); Noa Essengue (GTD); Norman Powell (OUT); Caleb Wilson (OUT)\n\nOklahoma City Thunder at Milwaukee Bucks\n\n8 p.m. ET\n\nLine: Thunder -12.5 (-106) | Bucks +12.5 (-114)\n\nMoney line: Thunder -561 | Bucks +420\n\nTotal: 228.5 (-110 O, -110 U)\n\nBPI Projection: Thunder by 15.1, straight up 87%, 223.1 total points.\nInjury Report:\n\nThunder: Chet Holmgren (OUT); Thomas Sorber (OUT); Cason Wallace (OUT); Jalen Williams (OFS); Jaylin Williams (GTD); Aday Mara (OUT); Nikola Topic (OUT)\n\nBucks: Kasparas Jakucionis (GTD)\n\nPhiladelphia 76ers at Houston Rockets\n\n8:30 p.m. ET\n\nLine: 76ers +13.5 (-116) | Rockets -13.5 (-104)\n\nMoney line: 76ers +411 | Rockets -545\n\nTotal: 219.5 (-115 O, -105 U)\n\nBPI Projection: Rockets by 9.7, straight up 78%, 223.9 total points.\nInjury Report:\n\n76ers: Ariel Hukporti (OFS); Dean Wade (GTD); Jaylen Brown (OUT); Joel Embiid (OUT); LeBron James (OUT)\n\nRockets: Steven Adams (GTD)"
+    },
+    {
       "story_id": "50626629",
       "headline": "Philadelphia Union vs. New England Revolution - Game Highlights",
       "summary": "Watch the Game Highlights from Philadelphia Union vs. New England Revolution, 11/28/2026",
@@ -12711,20 +12725,6 @@
       "body": "LOS ANGELES -- The New England Patriots placed wide receiver A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games in the latest setback of a frustrating season for him.\n\nBrown injured his hamstring in a Week 10 loss to the Detroit Lions. He has played in just four games this season, totaling 11 receptions for 128 yards and no touchdowns.\n\nAfter a strong training camp, he suffered a high ankle sprain in the third quarter of the season opener, which landed him on IR for the next four games.\n\nBrown then returned to play 101 offensive snaps in a five-day span in Weeks 6 and 7 -- initially struggling to catch the ball with three drops as he worked to get his timing down -- and then missed the next two games due to a knee flare-up.\n\nHe returned in Week 10 in Munich and was dragged down from behind in the third quarter of a blowout loss to the Lions.\n\n\"I don't think that these things are all related. I just think that it's unfortunate,\" coach Mike Vrabel said earlier this week, with his team coming off its bye week.\n\n\"... Sometimes you get tackled and you get high ankle sprains, and sometimes guys pull you down, or sometimes you get hit, guys get hurt. That's unfortunate, and we have to have the [backups] ready and then get the guys back when they are.\"\n\nThe Patriots traded a 2028 first-round pick and 2027 fifth-round pick to the Philadelphia Eagles for Brown, hoping he would give quarterback Drake Maye a clear-cut No. 1 option at receiver.\n\nMaye is currently sidelined with a fractured right fibula, with backup Tommy DeVito set to start in Sunday's game against the Los Angeles Chargers (1-9) at SoFi Stadium (4:05 p.m. ET, CBS).\n\nThe banged-up Patriots (5-5), who have also been without No. 2 receiver Romeo Doubs since he injured his shoulder Oct. 18, are fighting to stay in the AFC playoff race.\n\nWith the spot created by placing Brown on IR, the Patriots activated starting left guard Alijah Vera-Tucker to the roster from IR."
     },
     {
-      "story_id": "50621894",
-      "headline": "Fantasy basketball adds, NBA bets: Who to turn to Saturday on undermanned 76ers",
-      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752477_1296x729_16-9.jpg",
-      "published_utc": "2026-11-28T17:13:37Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Jim McCormick",
-      "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50621894/fantasy-basketball-tips-nba-betting-picks-today",
-      "stream_url": "",
-      "body": "With just five games on the docket, Saturday is largely a travel and transition day around the league. Last night marked the final night of NBA Cup group play, which saw 22 teams in action, thus today's smaller slate.\n\nFour of Saturday's 10 teams played on Friday: the Brooklyn Nets, Indiana Pacers, Milwaukee Bucks, and Philadelphia 76ers. These SEGABABA (second game of a back-to-back) teams present meaningful examples of rest and recovery.\n\nPer ESPN's Kris Rhim, Joel Embiid and LeBron James will sit out tonight in Houston for load management, while Jaylen Brown stayed home with a hamstring injury. The Sixers will be without all three stars for the first time this season, leaving Tyrese Maxey, VJ Edgecombe and Anfernee Simons to carry the offense against the heavily favored Houston Rockets.\n\nTyrese Haliburton has been practicing with the team in recent days and is nearing a return after missing 15 games with a hamstring injury. T.J. McConnell was questionable Friday with a hamstring injury of his own. Indiana has until 1 p.m. ET to file its injury report in what is one of the more anticipated releases of the young season. Today's matchup with the Chicago Bulls has the day's highest total at 234.5, suggesting offensive upside.\n\nThe Orlando Magic are road favorites against the Washington Wizards behind a defense that ranks 12th in defensive rating and fourth in defensive rebounding percentage over its past 10 games. Paolo Banchero remains out with an ankle sprain, and Anthony Black is questionable with back soreness. Even with Kyshawn George's breakout and AJ Dybantsa's growth, Washington's odd two-timeline approach feels stagnant.\n\nIt's fitting that amid disastrous seasons for the Nets and Charlotte Hornets, their matchup has the day's lowest point total at just 212.5. Already short on shooting and creation with Kon Knueppel and Dennis Schr\u00f6der out with respective hamstring strains, the Hornets could also be without Grayson Allen (concussion protocol). Mikel Brown Jr. is the lone young Net showing much fantasy promise. Day'Ron Sharpe can help on the nights when Danny Wolf and Noah Clowney don't etch into his workload.\n\nRookie Brayden Burries has been a bright spot for the two-win Bucks, on the court and in fantasy. The Oklahoma City Thunder are heavy double-digit favorites, so there's real blowout potential. With Chet Holmgren and Aday Mara out, Isaiah Hartenstein should see big minutes.\n\nLet's look for value in today's fantasy pickups and betting decisions.\n\nFantasy stream team\nPlayers available in at least 50% of leagues\n\nMyles Turner, C, Milwaukee Bucks (rostered in 49.4% of ESPN leagues)\nOnce a top fantasy option during his best stretches with the Pacers, Turner has become a rim-protection specialist in Milwaukee. Even with that regression, he can still put up big lines, as evidenced by a recent surge in scoring and playing time. As long as he stays out of foul trouble, Turner can deliver a worthwhile fantasy line.\n\nKenrich Williams, SF, Oklahoma City Thunder (7.7%)\nWith the Thunder down two centers, smaller lineups often feature Williams as a gritty glue guy in the frontcourt. He'll dive into scrums for loose balls and leap across the paint for rebounds, giving him a chance to put together a fun fantasy line without a play being called for him.\n\nAlex Caruso, SG/PG, Oklahoma City Thunder (15.1%)\nIn his return from a three-game injury absence, Caruso put together a brilliant fantasy line despite scoring just 11 points and adding two assists and two rebounds. How? He sank three 3-pointers, collected two steals and blocked four shots in a signature two-way showing. Likely to play an important role chasing Brayden Burries and Tyler Herro tonight, Caruso is positioned to produce.\n\nTre Jones, PG, Chicago Bulls (10.9%)\nIf Turner is a specialist in swats, Jones is your guy for dimes. A rare throwback pass-first point guard, Jones can rack up double-digit assists in under 30 minutes, a useful skill given how specialized his role proves. Better yet, the Pacers push the pace, creating more possessions and potential assists for this table-setter.\n\nJim's bets to make on Saturday\nOdds by DraftKings and subject to change.\n\nDominick Barlow OVER 5.5 rebounds (+105)\nSixers center Adem Bona is a walking personal foul or turnover. Barlow, meanwhile, has been thriving and ramping up since returning from a lower back injury that kept him out for the first month of the season. He's averaged a rebound every two minutes over his past two outings and has free rein to crash the glass at both ends of the floor. The 76ers are small even with Embiid and turn tiny without him. The Rockets can run out massive lineups, putting pressure on Nick Nurse to deploy Barlow for more minutes for his size and ability to work the glass. This is a bet on Barlow's workload expanding in a matchup that calls for it.\n\nTre Jones OVER 5.5 assists (-103)\nThe NBA counts a potential assist when a teammate shoots within one dribble of receiving a pass, make or miss. It measures how often a passer gives teammates a runway to get a shot off. Jones has been generating 13.5 potential assists and has averaged 6.8 actual assists over his past five games. With the Pacers on the second night of a back-to-back and the Bulls off since Wednesday, the Duke product is in a good spot to exploit gaps in Indiana's half-court coverage.\n\nProjections and Injury Reports\nBasketball Power Index by ESPN Analytics. Injury aggregation by Rotowire.com. Odds provided by DraftKings Sportsbook\n\nOrlando Magic at Washington Wizards\n\n5 p.m. ET\n\nLine: Magic -3.5 (-115) | Wizards +3.5 (-105)\n\nMoney line: Magic -173 | Wizards +145\n\nTotal: 218.5 (-112 O, -108 U)\n\nBPI Projection: Magic by 1.2, straight up 54%, 226.7 total points.\n\nInjury Report:\n\nMagic: Anthony Black (GTD); Colin Castleton (OUT); Izaiyah Nelson (OUT); Jonathan Isaac (OUT); Noah Penda (OUT); Paolo Banchero (OUT)\n\nWizards: Justin Champagnie (OUT); Jamir Watkins (OUT); Tristan Vukcevic (OUT); Reece Beekman (OUT)\n\nBrooklyn Nets at Charlotte Hornets\n\n6 p.m. ET\n\nLine: Nets +6.5 (-115) | Hornets -6.5 (-105)\n\nMoney line: Nets +216 | Hornets -263\n\nTotal: 212.5 (-108 O, -112 U)\n\nBPI Projection: Hornets by 3.5, straight up 61%, 215.8 total points.\nInjury Report:\n\nNets: Nolan Traore (OUT); Moritz Wagner (GTD)\n\nHornets: Grayson Allen (GTD); Ryan Kalkbrenner (GTD); Dennis Schroder (OUT); Kon Knueppel (OUT)\n\nIndiana Pacers at Chicago Bulls\n\n8 p.m. ET\n\nLine: Pacers +2.5 (-118) | Bulls -2.5 (-103)\n\nMoney line: Pacers +110 | Bulls -130\n\nTotal: 233.5 (-105 O, -115 U)\n\nBPI Projection: Bulls by 1.9, straight up 56%, 237.2 total points.\nInjury Report:\n\nPacers: Ben Sheppard (OUT); T.J. McConnell (GTD); Tyrese Haliburton (OUT)\n\nBulls: Jalen Smith (GTD); Noa Essengue (GTD); Norman Powell (OUT); Caleb Wilson (OUT)\n\nOklahoma City Thunder at Milwaukee Bucks\n\n8 p.m. ET\n\nLine: Thunder -12.5 (-106) | Bucks +12.5 (-114)\n\nMoney line: Thunder -561 | Bucks +420\n\nTotal: 228.5 (-110 O, -110 U)\n\nBPI Projection: Thunder by 15.1, straight up 87%, 223.1 total points.\nInjury Report:\n\nThunder: Chet Holmgren (OUT); Thomas Sorber (OUT); Cason Wallace (OUT); Jalen Williams (OFS); Jaylin Williams (GTD); Aday Mara (OUT); Nikola Topic (OUT)\n\nBucks: Kasparas Jakucionis (GTD)\n\nPhiladelphia 76ers at Houston Rockets\n\n8:30 p.m. ET\n\nLine: 76ers +13.5 (-116) | Rockets -13.5 (-104)\n\nMoney line: 76ers +411 | Rockets -545\n\nTotal: 219.5 (-115 O, -105 U)\n\nBPI Projection: Rockets by 9.7, straight up 78%, 223.9 total points.\nInjury Report:\n\n76ers: Ariel Hukporti (OFS); Dean Wade (GTD); Jaylen Brown (OUT); Joel Embiid (OUT); LeBron James (OUT)\n\nRockets: Steven Adams (GTD)"
-    },
-    {
       "story_id": "50610604",
       "headline": "Jos\u00e9 Mourinho hails Jude Bellingham but refuses Zinedine Zidane comparison",
       "summary": "Jos\u00e9 Mourinho called Jude Bellingham \"one of the best players of his generation\" on Friday, but refused to compare the England star with Real Madrid legend Zinedine Zidane.",
@@ -12793,6 +12793,20 @@
       "link": "https://www.espn.com/nrl/story/_/id/50590472/nrl-melbourne-storm-munster-grant-ryan-papenhuyzen",
       "stream_url": "",
       "body": "Ryan Papenhuyzen empathises with Cameron Munster but believes Melbourne must prioritise keeping Harry Grant if the NRL powerhouse can't hold on to both superstars.\n\nMunster on Tuesday rejected an offer from the Storm believed to be for one year with the option of another season, labelling the terms \"disappointing\".\n\nThe Storm are also fighting to keep Grant, and Papenhuyzen was unequivocal when asked on Wednesday who the club should target if salary-cap pressures meant only one of the newly crowned Australian World Cup winners could stay.\n\n\"I went through something similar as Munster where I thought the club had low-balled me,\" the happily retired 2020 premiership-winning hero told AAP.\n\n\"But having my time out of the game now, they've got their reasons for offering those certain amounts and it might not be enough (for Munster).\n\n\"Penrith have done it for years and years. They get to a point where they can't hold their players and they've got a price for their players.\n\n\"So I understand Munster's perspective. He wants to earn as much as he can in his career and he wants to win a premiership, so that probably limits his opportunities.\n\n\"If a club's got money and they're in a premiership window, it's probably a good chance he'll go to that club.\"\n\nAt 28, skipper Grant is four years younger than Munster and more important long-term to the Storm, Papenhuyzen believes.\n\n\"Harry's done a brilliant job in terms of leadership,\" the ex-Clive Churchill Medallist turned caddy said after playing in the Australian PGA Championship pro-am in Sydney.\n\n\"The amount of care he has for everyone in that group and the way he thinks about the game, I feel really sorry for him over the last 12 months (when Melbourne missed the finals) because he's always trying to find new ideas to bring everyone.\n\n\"He's a great leader for that club going forward. I'd hate to see him go because he's a player you want to build a club around and I guess Munster is towards the back end of his career.\n\n\"He had a great World Cup, but World Cups are different to NRL seasons. You've got to lock in for a month with that, and an NRL season's a long time.\"\n\nPressed on who he'd keep as a priority, Papenhuyzen said: \"Harry's probably the one leadership-wise. Just his qualities are really admirable.\n\n\"You know what Munster brings to the game. He gives you confidence standing next to him, knowing what he's going do, but I just think Harry ...\"\n\nWith coach Craig Bellamy confirming he is moving on at the end of 2027, Papenhuyzen also suspects Grant might be a better for the Storm's new mentor, whomever that may be.\n\n\"Harry's really respected and in terms of trying to keep the culture, he's very open-minded too,\" the BMW golf correspondent said.\n\n\"He's open to new ideas, whereas Munster is very much like Bellamy - he's sort of got his way and it's worked for him for so long.\n\n\"Whatever they both decide to do, you can't judge them. It's never a right or wrong decision.\"\n\nPapenhuyzen believes it would be \"awesome\" if Billy Slater succeeded Bellamy, but suspects \"life is too good\" for the Storm legend to be a head NRL coach.\n\n\"I love Jyles. If he went back there, I'd be awfully encouraged of how well they're going to go. They'd probably be my two.\"\n\nBut Papenhuyzen, also open to helping out the new coach, nominated Bellamy's son Aaron as a left-field option.\n\n\"Aaron's awesome with people,\" he said.\n\n\"He's awesome with the wider playing group and he understands that Craig sometimes pushes the boundaries. Aaron's a bit more like Wendy - Craig's, Craig's wife.\n\n\"They're both a bit more more gentle, so you've got that loving, nurturing side and potentially (he could do the job).\n\n\"I do know you just need people around you. We'd be silly to say the coach controls everything.\""
+    },
+    {
+      "story_id": "50619806",
+      "headline": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
+      "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity on Friday night.",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752356_1296x729_16-9.jpg",
+      "published_utc": "2026-11-28T14:15:02Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "Ben Golliver",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+      "stream_url": "",
+      "body": "The NBA's two main characters met for the first time this season Friday in a fierce contest that was still in doubt until the final buzzer sounded.\n\nVictor Wembanyama's San Antonio Spurs got the better of Luka Doncic's Los Angeles Lakers, but only after erasing a 20-point deficit to grind out a 99-96 victory at the Frost Bank Center in San Antonio. Round 1 between the two MVP favorites doubled as a do-or-die NBA Cup contest. By winning, the Spurs advanced to the in-season tournament's quarterfinals, eliminated the Lakers and reclaimed the Western Conference's No. 1 seed in one fell swoop.\n\nWhile Wembanyama and Doncic served as compelling foils, this highly anticipated showdown between European superstars was ultimately decided by their respective supporting casts. San Antonio prevailed in a game with playoff-like intensity because Wembanyama enjoyed just a little more help.\n\n\"I liked how my guys reacted,\" Wembanyama said. \"It just showed character.\"\n\nWembanyama, enormous in size and stoic in demeanor, finished with 25 points, 16 rebounds, two blocks and four steals. The 7-foot-4 French center delivered his strongest MVP argument midway through the fourth quarter, driving past center Walker Kessler for a two-hand reverse dunk on one end before swatting guard Collin Sexton's shot on the Lakers' next possession.\n\nIt's hard to imagine a player more valuable than Wembanyama because -- like the movie -- he has a knack for being \"Everything Everywhere All at Once.\"\n\nBut then there's the fiery Doncic, who scored 13 of his game-high 31 points during one of his signature tone-setting first-quarter bursts. The Slovenian guard is the NBA's scoring leader (36.6 PPG), and he averages 13.8 points per first quarter -- nearly four more than anyone else in the league. True to form, he had the Spurs back on their heels early.\n\nThough Doncic struggled to shoot from outside, his elite in-between game and controlled pace were crucial ingredients to unlocking San Antonio's third-ranked defense. Doncic didn't need to challenge Wembanyama at the rim because he can create a quality floater, runner or midrange jumper from any distance. That ability to take advantage of empty space helped give the Lakers a healthy 16-point halftime edge.\n\nDespite scoring just 14 points in the first quarter and missing their first 10 3-point attempts, the Spurs kept their composure and blitzed the Lakers in the third quarter. San Antonio's quickness overwhelmed Los Angeles' ballhandlers and forced a string of turnovers, and guard Stephon Castle built momentum that carried into the final period.\n\nCastle, a physical defender who possesses the size, quickness and motor to wear on Doncic, outplayed the Lakers' star in the fourth quarter, finishing with 26 points and nine assists. Midway through the period, the 2024 lottery pick hit back-to-back 3-pointers to give San Antonio an eight-point lead. And in the game's final minute, he came to Wembanyama's aid with a heroic dagger.\n\nWembanyama went to the line with 57 seconds left and made his first attempt to give San Antonio a 93-90 lead. He proceeded to miss his second attempt, however, and the ball was tipped to the left side of the court during the battle for the rebound.\n\nSpurs guard De'Aaron Fox tracked down the offensive rebound by beating Lakers forward Jake LaRavia and Kessler to the loose ball. Fox then passed to Castle, who drilled his fourth 3-pointer of the night.\n\n\"[Castle] is built for the moment, he wants the moment, and he attacks the moment,\" Spurs coach Mitch Johnson said.\n\nCastle's reload 3-pointer was backbreaking punishment for the Lakers' inattentiveness on the glass, the exact type of sequence that can tilt high-stakes games in May and June. In this one, Castle's shot helped San Antonio survive a pair of regrettable turnovers in the closing seconds.\n\n\"To beat these teams, you can't have those momentary mental lapses,\" Lakers coach JJ Redick said. \"We had a few of those. ... That's the barometer in the West right now. This was a great test for us, and we'll get better from it.\"\n\nThe Spurs' resolve also served as a reminder that Wembanyama, Castle, Fox and most of the Spurs' rotation players advanced to the Finals together last season, while the Lakers furnished Doncic and guard Austin Reaves with a new-look supporting cast during an offseason overhaul. Shared experience counts in close games.\n\nEven so, the Lakers looked like they belonged against the reigning Western Conference champions. If Doncic had shot better than 1-of-13 from deep or if Reaves had been less sloppy in his first action after missing five games with a heel injury, they easily could have stolen the road win and advanced to the NBA Cup quarterfinals. Instead, Doncic capped the frustrating night by getting into a courtside confrontation with a fan on his way off the court.\n\nDoncic's sour exit was nothing more than meaningless theatrics in the moment, but it will add to the intrigue when the Lakers (15-4) and Spurs (16-4) meet down the road. The \"Wemby vs. Luka\" MVP debate is bound to rage all season, and it could reach a fever pitch by April if these two decorated franchises keep tracking toward their first playoff matchup since 2013.\n\n\"As a team, I wasn't sure what [the Lakers] were built of, just from the start of the season,\" said Wembanyama, whose Spurs will play at the Dallas Mavericks on Friday, Dec. 4, in the next NBA Cup game. \"But it's real. It's for real. They're good.\"\n\nThe Spurs are real and good, too, and not just because of their superstar headliner's two-way dominance. They struck first blood against the Lakers because the smallest guy on the court made a hustle play that set up the biggest shot of the night."
     },
     {
       "story_id": "50625251",
@@ -12877,20 +12891,6 @@
       "link": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
       "stream_url": "",
       "body": "Carolina Panthers outside linebacker Patrick Jones II (ankle) has been ruled out for \"Monday Night Football\" against the Tampa Bay Buccaneers.\n\nJones missed the entire week of practice ahead of the primetime matchup, and the starting defender's absence is notable as the Panthers try to avenge a 43-13 blowout home loss to the Buccaneers in Week 7.\n\nCarolina allowed 258 rushing yards and three rushing touchdowns to Tampa Bay earlier this year, and Jones is one of the Panthers' better run defenders.\n\nJones previously missed two games due to a back injury.\n\nWith Jones out of the lineup, the Panthers will rely heavily on Princely Umanmielen and Trevis Gipson opposite Jaelan Phillips at outside linebacker. Nick Hampton will be elevated from the practice squad to help with the depth at the position, according to coach Dave Canales.\n\nThe team also ruled out linebacker Bobby Okereke (foot) for the MNF matchup. Okereke will miss a fourth consecutive game due to his foot injury.\n\nThe Panthers have started veteran linebacker Tyrel Dodson in place of Okereke over the past three weeks. Dodson had an interception and fumble recovery in last week's win against the Baltimore Ravens.\n\nRunning back Jonathon Brooks (groin) and outside linebacker Thomas Incoom (calf), who remain on injured reserve, were listed as questionable.\n\nBrooks had his 21-day practice window opened two weeks ago, and the Panthers have until next week to activate him to the 53-man roster or lose him for the remainder of the season. After being sidelined since Week 3, he worked in a full capacity throughout the week.\n\nIncoom had his window opened Tuesday, and Canales said Saturday that he is hopeful that the special teams ace will be activated before the game.\n\nFellow special teams standout, tight end Feleipe Franks (wrist), is also listed as questionable. Incoom's potential return could mitigate the loss of Franks if the latter can't play Monday.\n\nWide receiver Tetairoa McMillan (foot) and tight ends Darren Waller (knee), Tommy Tremble (knee) and Mitchell Evans (Achilles) were left off the final injury report of the week and will play Monday despite missing practice time with their respective injuries."
-    },
-    {
-      "story_id": "50619806",
-      "headline": "Wemby tops Luka in MVP duel, Spurs teach Lakers valuable playoff lesson",
-      "summary": "Victor Wembanyama's Spurs got the better of Luka Doncic's Lakers in an NBA Cup game with playoff-like intensity on Friday night.",
-      "image": "https://a.espncdn.com/photo/2026/1128/r1752356_1296x729_16-9.jpg",
-      "published_utc": "2026-11-28T14:15:02Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Ben Golliver",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
-      "stream_url": "",
-      "body": "The NBA's two main characters met for the first time this season Friday in a fierce contest that was still in doubt until the final buzzer sounded.\n\nVictor Wembanyama's San Antonio Spurs got the better of Luka Doncic's Los Angeles Lakers, but only after erasing a 20-point deficit to grind out a 99-96 victory at the Frost Bank Center in San Antonio. Round 1 between the two MVP favorites doubled as a do-or-die NBA Cup contest. By winning, the Spurs advanced to the in-season tournament's quarterfinals, eliminated the Lakers and reclaimed the Western Conference's No. 1 seed in one fell swoop.\n\nWhile Wembanyama and Doncic served as compelling foils, this highly anticipated showdown between European superstars was ultimately decided by their respective supporting casts. San Antonio prevailed in a game with playoff-like intensity because Wembanyama enjoyed just a little more help.\n\n\"I liked how my guys reacted,\" Wembanyama said. \"It just showed character.\"\n\nWembanyama, enormous in size and stoic in demeanor, finished with 25 points, 16 rebounds, two blocks and four steals. The 7-foot-4 French center delivered his strongest MVP argument midway through the fourth quarter, driving past center Walker Kessler for a two-hand reverse dunk on one end before swatting guard Collin Sexton's shot on the Lakers' next possession.\n\nIt's hard to imagine a player more valuable than Wembanyama because -- like the movie -- he has a knack for being \"Everything Everywhere All at Once.\"\n\nBut then there's the fiery Doncic, who scored 13 of his game-high 31 points during one of his signature tone-setting first-quarter bursts. The Slovenian guard is the NBA's scoring leader (36.6 PPG), and he averages 13.8 points per first quarter -- nearly four more than anyone else in the league. True to form, he had the Spurs back on their heels early.\n\nThough Doncic struggled to shoot from outside, his elite in-between game and controlled pace were crucial ingredients to unlocking San Antonio's third-ranked defense. Doncic didn't need to challenge Wembanyama at the rim because he can create a quality floater, runner or midrange jumper from any distance. That ability to take advantage of empty space helped give the Lakers a healthy 16-point halftime edge.\n\nDespite scoring just 14 points in the first quarter and missing their first 10 3-point attempts, the Spurs kept their composure and blitzed the Lakers in the third quarter. San Antonio's quickness overwhelmed Los Angeles' ballhandlers and forced a string of turnovers, and guard Stephon Castle built momentum that carried into the final period.\n\nCastle, a physical defender who possesses the size, quickness and motor to wear on Doncic, outplayed the Lakers' star in the fourth quarter, finishing with 26 points and nine assists. Midway through the period, the 2024 lottery pick hit back-to-back 3-pointers to give San Antonio an eight-point lead. And in the game's final minute, he came to Wembanyama's aid with a heroic dagger.\n\nWembanyama went to the line with 57 seconds left and made his first attempt to give San Antonio a 93-90 lead. He proceeded to miss his second attempt, however, and the ball was tipped to the left side of the court during the battle for the rebound.\n\nSpurs guard De'Aaron Fox tracked down the offensive rebound by beating Lakers forward Jake LaRavia and Kessler to the loose ball. Fox then passed to Castle, who drilled his fourth 3-pointer of the night.\n\n\"[Castle] is built for the moment, he wants the moment, and he attacks the moment,\" Spurs coach Mitch Johnson said.\n\nCastle's reload 3-pointer was backbreaking punishment for the Lakers' inattentiveness on the glass, the exact type of sequence that can tilt high-stakes games in May and June. In this one, Castle's shot helped San Antonio survive a pair of regrettable turnovers in the closing seconds.\n\n\"To beat these teams, you can't have those momentary mental lapses,\" Lakers coach JJ Redick said. \"We had a few of those. ... That's the barometer in the West right now. This was a great test for us, and we'll get better from it.\"\n\nThe Spurs' resolve also served as a reminder that Wembanyama, Castle, Fox and most of the Spurs' rotation players advanced to the Finals together last season, while the Lakers furnished Doncic and guard Austin Reaves with a new-look supporting cast during an offseason overhaul. Shared experience counts in close games.\n\nEven so, the Lakers looked like they belonged against the reigning Western Conference champions. If Doncic had shot better than 1-of-13 from deep or if Reaves had been less sloppy in his first action after missing five games with a heel injury, they easily could have stolen the road win and advanced to the NBA Cup quarterfinals. Instead, Doncic capped the frustrating night by getting into a courtside confrontation with a fan on his way off the court.\n\nDoncic's sour exit was nothing more than meaningless theatrics in the moment, but it will add to the intrigue when the Lakers (15-4) and Spurs (16-4) meet down the road. The \"Wemby vs. Luka\" MVP debate is bound to rage all season, and it could reach a fever pitch by April if these two decorated franchises keep tracking toward their first playoff matchup since 2013.\n\n\"As a team, I wasn't sure what [the Lakers] were built of, just from the start of the season,\" said Wembanyama, whose Spurs will play at the Dallas Mavericks on Friday, Dec. 4, in the next NBA Cup game. \"But it's real. It's for real. They're good.\"\n\nThe Spurs are real and good, too, and not just because of their superstar headliner's two-way dominance. They struck first blood against the Lakers because the smallest guy on the court made a hustle play that set up the biggest shot of the night."
     },
     {
       "story_id": "50605063",
