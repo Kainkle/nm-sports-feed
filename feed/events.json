@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T02:20:06.833204+00:00",
+  "generated_utc": "2026-11-29T02:30:09.679236+00:00",
   "events": [
     {
       "event_id": "espn:football:401873081",
@@ -6390,7 +6390,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Canvas Stadium",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "0:43 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6437,7 +6437,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Boone Pickens Stadium",
-      "detail": "13:11 - 4th Quarter",
+      "detail": "9:55 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6485,7 +6485,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Martin Stadium",
-      "detail": "12:07 - 4th Quarter",
+      "detail": "8:58 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6573,7 +6573,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Little Caesars Arena",
       "detail": "",
       "game_number": 1,
@@ -6619,7 +6619,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Prudential Center",
       "detail": "",
       "game_number": 1,
@@ -6665,7 +6665,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Madison Square Garden",
       "detail": "",
       "game_number": 1,
@@ -6757,7 +6757,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Lenovo Center",
       "detail": "",
       "game_number": 1,
@@ -6803,7 +6803,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Enterprise Center",
       "detail": "",
       "game_number": 1,
@@ -6851,7 +6851,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "FirstBank Stadium",
-      "detail": "7:42 - 3rd Quarter",
+      "detail": "5:44 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6897,7 +6897,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Memorial Stadium (Bloomington, IN)",
-      "detail": "7:41 - 3rd Quarter",
+      "detail": "3:22 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6987,9 +6987,9 @@
         "color": "002b5c"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Bryant-Denny Stadium",
-      "detail": "0:46 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7080,9 +7080,9 @@
         "color": "003594"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "California Memorial Stadium",
-      "detail": "Halftime",
+      "detail": "13:56 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7174,7 +7174,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "9:59 - 3rd Quarter",
+      "detail": "5:43 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7220,7 +7220,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Fiserv Forum",
-      "detail": "10:20 - 3rd Quarter",
+      "detail": "6:32 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7266,7 +7266,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "6:29 - 2nd Quarter",
+      "detail": "2:03 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7308,7 +7308,7 @@
       "source": "espn:soccer/usa.1",
       "source_status": "in/First Half",
       "venue": "BMO Stadium",
-      "detail": "39'",
+      "detail": "45'+4'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7409,51 +7409,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:football:401864548",
-      "sport": "football",
-      "competition_id": "ncaaf",
-      "competition_name": "College Football",
-      "start_utc": "2026-11-29T02:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:2439",
-        "name": "UNLV Rebels",
-        "abbrev": "UNLV",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-        "logo_dark": null,
-        "aliases": [
-          "Rebels",
-          "UNLV",
-          "UNLV Rebels"
-        ],
-        "color": "cf0a2c"
-      },
-      "away": {
-        "id": "espn:2440",
-        "name": "Nevada Wolf Pack",
-        "abbrev": "NEV",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
-        "logo_dark": null,
-        "aliases": [
-          "NEV",
-          "Nevada",
-          "Nevada Wolf Pack",
-          "Wolf Pack"
-        ],
-        "color": "041e42"
-      },
-      "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
-      "venue": "Allegiant Stadium",
-      "detail": "9:05 - 1st Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:football:401856873",
       "sport": "football",
       "competition_id": "ncaaf",
@@ -7492,7 +7447,52 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Casino Del Sol Stadium",
-      "detail": "12:03 - 1st Quarter",
+      "detail": "9:09 - 1st Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401864548",
+      "sport": "football",
+      "competition_id": "ncaaf",
+      "competition_name": "College Football",
+      "start_utc": "2026-11-29T02:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:2439",
+        "name": "UNLV Rebels",
+        "abbrev": "UNLV",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
+        "logo_dark": null,
+        "aliases": [
+          "Rebels",
+          "UNLV",
+          "UNLV Rebels"
+        ],
+        "color": "cf0a2c"
+      },
+      "away": {
+        "id": "espn:2440",
+        "name": "Nevada Wolf Pack",
+        "abbrev": "NEV",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
+        "logo_dark": null,
+        "aliases": [
+          "NEV",
+          "Nevada",
+          "Nevada Wolf Pack",
+          "Wolf Pack"
+        ],
+        "color": "041e42"
+      },
+      "source": "espn:football/college-football",
+      "source_status": "in/In Progress",
+      "venue": "Allegiant Stadium",
+      "detail": "4:22 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7629,7 +7629,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FUT/OK",
+      "source_status": "PRE/OK",
       "venue": "Climate Pledge Arena",
       "detail": "",
       "game_number": 1,
@@ -13093,6 +13093,12 @@
           "live": true
         },
         {
+          "url": "https://dailywrestling.cc/embed/eww/11-28-2026/select-post-1/4/4",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 4",
+          "part": true,
+          "live": true
+        },
+        {
           "url": "https://dailywrestling.cc/embed/eww/11-28-2026/select-post-1/5/1",
           "label": "Dailymotion Video (Live replay) \u2014 Part 1",
           "part": true,
@@ -13113,6 +13119,12 @@
         {
           "url": "https://dailywrestling.cc/embed/eww/11-28-2026/select-post-1/5/4",
           "label": "Dailymotion Video (Live replay) \u2014 Part 4",
+          "part": true,
+          "live": true
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/eww/11-28-2026/select-post-1/5/5",
+          "label": "Dailymotion Video (Live replay) \u2014 Part 5",
           "part": true,
           "live": true
         }
