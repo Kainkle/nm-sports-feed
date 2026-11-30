@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T20:38:30.012910+00:00",
+  "generated_utc": "2026-11-30T20:48:58.557818+00:00",
   "events": [
     {
       "event_id": "motogp:6ad2859f-51c4-459e-9714-338814e7537f",
@@ -8979,7 +8979,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-11-30T18:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:18",
         "name": "Nashville Predators",
@@ -9009,7 +9009,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Bridgestone Arena",
       "detail": "",
       "game_number": 1,
@@ -9094,9 +9094,9 @@
         "color": "0000ff"
       },
       "source": "espn:soccer/esp.1",
-      "source_status": "in/First Half",
+      "source_status": "in/Halftime",
       "venue": "RCDE Stadium",
-      "detail": "36'",
+      "detail": "HT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
