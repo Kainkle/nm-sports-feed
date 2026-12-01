@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-01T02:43:27.232522+00:00",
+  "generated_utc": "2026-12-01T02:53:35.502803+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057450",
@@ -6335,7 +6335,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-01T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:3",
         "name": "New York Rangers",
@@ -6365,7 +6365,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Madison Square Garden",
       "detail": "",
       "game_number": 1,
@@ -6611,7 +6611,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-01T00:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:17",
         "name": "Brooklyn Nets",
@@ -6641,9 +6641,9 @@
         "color": "007ac1"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Barclays Center",
-      "detail": "2:09 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6689,7 +6689,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "6:52 - 4th Quarter",
+      "detail": "3:12 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6771,7 +6771,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "American Airlines Center",
-      "detail": "5:39 - 3rd Quarter",
+      "detail": "2:17 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6815,9 +6815,9 @@
         "color": "000000"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/End of Period",
+      "source_status": "in/In Progress",
       "venue": "Fiserv Forum",
-      "detail": "End of 3rd Quarter",
+      "detail": "8:10 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6861,9 +6861,9 @@
         "color": "0085ca"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Raymond James Stadium",
-      "detail": "0:20 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -12779,32 +12779,8 @@
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/1",
-          "label": "Dailymotion FHD (Live replay) \u2014 Part 1",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/2",
-          "label": "Dailymotion FHD (Live replay) \u2014 Part 2",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/3",
-          "label": "Dailymotion FHD (Live replay) \u2014 Part 3",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/4",
-          "label": "Dailymotion FHD (Live replay) \u2014 Part 4",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/5",
-          "label": "Dailymotion FHD (Live replay) \u2014 Part 5",
+          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/4/4",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 4",
           "part": true,
           "live": true
         }
