@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T08:59:09.092572+00:00",
+  "generated_utc": "2026-12-02T09:08:33.511452+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057450",
@@ -1006,6 +1006,52 @@
       "card": ""
     },
     {
+      "event_id": "nhl:2026020428",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-11-29T19:00:00Z",
+      "status": "final",
+      "home": {
+        "id": "nhl:16",
+        "name": "Chicago Blackhawks",
+        "abbrev": "CHI",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg",
+        "aliases": [
+          "Blackhawks",
+          "CHI",
+          "Chicago",
+          "Chicago Blackhawks"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:30",
+        "name": "Minnesota Wild",
+        "abbrev": "MIN",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg",
+        "aliases": [
+          "MIN",
+          "Minnesota",
+          "Minnesota Wild",
+          "Wild"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "OFF/OK",
+      "venue": "United Center",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "ZpHtz-mraFc",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:soccer:401874994",
       "sport": "soccer",
       "competition_id": "ita.1",
@@ -1407,6 +1453,52 @@
       "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "aVuLEYcBGtQ",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020429",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-11-29T22:00:00Z",
+      "status": "final",
+      "home": {
+        "id": "nhl:6",
+        "name": "Boston Bruins",
+        "abbrev": "BOS",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
+        "aliases": [
+          "BOS",
+          "Boston",
+          "Boston Bruins",
+          "Bruins"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:23",
+        "name": "Vancouver Canucks",
+        "abbrev": "VAN",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
+        "aliases": [
+          "Canucks",
+          "VAN",
+          "Vancouver",
+          "Vancouver Canucks"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "OFF/OK",
+      "venue": "TD Garden",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "uTioUhNr9kQ",
       "replay_url": "",
       "replay_candidates": [],
       "replay_poster": "",
@@ -8819,6 +8911,58 @@
   ],
   "shows": [
     {
+      "id": "ww:c9282bfaeabdfcd8f6fa55f6d717f62d",
+      "title": "AEW Dynamite 12/2/2026",
+      "date": "2026-12-02",
+      "replay_url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/1/1",
+      "replay_candidates": [
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/1/1",
+          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live FHD (CH 11)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/1/2",
+          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live HD (CH 12)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/1/3",
+          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live SD (CH 13)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/2/1",
+          "label": "Source 2 \u2013 MyAEW (Alpha) \u2014 Live FHD (CH 14)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/2/2",
+          "label": "Source 2 \u2013 MyAEW (Alpha) \u2014 Live HD (CH 15)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/2/3",
+          "label": "Source 2 \u2013 MyAEW (Alpha) \u2014 Live SD (CH 16)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-02-2026/select-post-1/3/1",
+          "label": "Source 3 \u2013 TBS (Backup) \u2014 Live FHD (CH 17)",
+          "part": false,
+          "live": false
+        }
+      ],
+      "poster": "",
+      "source_url": "https://watch-wrestling.eu/aew-dynamite-12-2-2026/c9282bfaeabdfcd8f6fa55f6d717f62d"
+    },
+    {
       "id": "ww:c1062563541bd6d52ffda93defa29a05",
       "title": "NJPW WORLD TAG LEAGUE 2026 Shizuoka Twin Messe Shizuoka North Building 12/2/2026",
       "date": "2026-12-02",
@@ -9155,6 +9299,52 @@
       ],
       "poster": "https://watch-wrestling.eu/wp-content/uploads/2024/05/Marigold-wrestling.jpg",
       "source_url": "https://watch-wrestling.eu/marigold-true-victory2026-11-30-2026/6e0bd8752436984d0fa2148ba4f4736d"
+    },
+    {
+      "id": "ww:dc41f2be3ddb0811035d1eabdaaf3f21",
+      "title": "TJPW Chika Nanase Homecoming Show Thank You Sakai I m Back Sakai 11/29/2026",
+      "date": "2026-11-29",
+      "replay_url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/2/1",
+      "replay_candidates": [
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/2/1",
+          "label": "OK.ru HD \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/1",
+          "label": "Other Hosts \u2014 Abyss (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/2",
+          "label": "Other Hosts \u2014 StreamW (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/3",
+          "label": "Other Hosts \u2014 NetU (SD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/1/1",
+          "label": "Dailymotion HD \u2014 Part 1",
+          "part": true,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/1/2",
+          "label": "Dailymotion HD \u2014 Part 2",
+          "part": true,
+          "live": false
+        }
+      ],
+      "poster": "",
+      "source_url": "https://watch-wrestling.eu/tjpw-chika-nanase-homecoming-show-thank-you-sakai-i-m-back-sakai-11-29-2026/dc41f2be3ddb0811035d1eabdaaf3f21"
     },
     {
       "id": "ww:2d41582892fe21750d1e1b5df04ce78c",
