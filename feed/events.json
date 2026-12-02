@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T03:44:08.745553+00:00",
+  "generated_utc": "2026-12-02T03:54:05.883009+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057450",
@@ -3284,7 +3284,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-02T01:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:22",
         "name": "Edmonton Oilers",
@@ -3314,7 +3314,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Rogers Place",
       "detail": "",
       "game_number": 1,
@@ -3330,7 +3330,7 @@
       "competition_id": "wwe",
       "competition_name": "WWE",
       "start_utc": "2026-12-02T01:00:00Z",
-      "status": "unknown",
+      "status": "final",
       "home": {
         "id": "tvmaze:2266",
         "name": "WWE NXT",
@@ -3536,7 +3536,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "4:02 - 4th Quarter",
+      "detail": "18.2 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3580,9 +3580,9 @@
         "color": "12173f"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Mortgage Matchup Center",
-      "detail": "4:04 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3628,7 +3628,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "KFC Yum! Center",
-      "detail": "11:47 - 2nd Half",
+      "detail": "10:05 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3675,7 +3675,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "McKale Center at ALKEME Arena",
-      "detail": "4:55 - 2nd Half",
+      "detail": "0:44 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3720,7 +3720,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Pete Maravich Assembly Center",
-      "detail": "8:42 - 2nd Half",
+      "detail": "5:45 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3766,7 +3766,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Cassell Coliseum",
-      "detail": "10:26 - 2nd Half",
+      "detail": "7:30 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3812,7 +3812,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Tower Hill Arena",
-      "detail": "20:00 - 2nd Half",
+      "detail": "15:44 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3996,7 +3996,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Chase Center",
-      "detail": "8:25 - 2nd Quarter",
+      "detail": "5:57 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4041,7 +4041,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Pauley Pavilion",
-      "detail": "5:20 - 1st Half",
+      "detail": "0:34 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8573,6 +8573,20 @@
   ],
   "stories": [
     {
+      "story_id": "50659931",
+      "headline": "Bulls down the Knicks at home",
+      "summary": "Bulls down the Knicks at home",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1201/bdbd46d05fbf4e2b8c3f5285e2b66a031363/bdbd46d05fbf4e2b8c3f5285e2b66a031363.jpg",
+      "published_utc": "2026-12-02T03:44:00Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50659931/bulls-knicks-home",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "47539505",
       "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
       "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
@@ -8585,20 +8599,6 @@
       "link": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
       "stream_url": "",
       "body": "For some athletes, there's no such thing as a day off.\n\nBaltimore Orioles legend Cal Ripken Jr. had perfect attendance during a 17-season stretch of his 21-year career, amounting to 2,632 games played without missing one.\n\nIn 2026, the Colorado Avalanche's Brent Burns played in his 1,000th consecutive game. He joins Phil Kessel as the only NHL players to reach the milestone.\n\nCheck out leaders in consecutive games played across MLB, the NFL, NBA and NHL below:\n\n*Active\n\nMLB\n\nCal Ripken Jr., 2,632\nLou Gehrig, 2,130\nEverett Scott, 1,307\nSteve Garvey, 1,207\nMiguel Tejada, 1,152\n\nNFL\n\nJeff Feagles, 352\nBrett Favre, 299\nJJ Jansen*, 288\nJim Marshall, 282\nJon Weeks*, 271\n\nNBA\n\nA.C. Green, 1,192\nRandy Smith, 906\nJohnny \"Red\" Kerr, 844\nMichael Cage, 736\nDolph Schayes, 706\n\nNHL\n\nPhil Kessel, 1,064\nBrent Burns*, 1,034\nKeith Yandle, 989\nDoug Jarvis, 964\nGarry Unger, 914\n\nCheck out the ESPN homepage for the latest news, features and more."
-    },
-    {
-      "story_id": "50659339",
-      "headline": "Tyrese Haliburton returns in Pacers' win, scores 12 points in 15 minutes",
-      "summary": "Pacers star Tyrese Haliburton scored 12 points in his first action since Oct. 26 because of a strained hamstring. He played 15 minutes of the first half and spent the entire second half on the bench cheering his teammates in a 124-107 win over the Cavs.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/64fe9006-f427-4171-a7fa-28e217e5520e/64fe9006-f427-4171-a7fa-28e217e5520e.jpg",
-      "published_utc": "2026-12-02T03:32:44Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50659339/tyrese-haliburton-returns-pacers-win-vs-cavs",
-      "stream_url": "",
-      "body": "CLEVELAND -- Pascal Siakam scored a season-high 38 points, Kelly Oubre Jr. added 17, and the Indiana Pacers got an emotional lift with the return of star Tyrese Haliburton before beating the Cleveland Cavaliers 124-107 on Tuesday night.\n\nSiakam and T.J. McConnell fueled a 19-6 scoring spurt in the fourth quarter as the Pacers, who had dropped six of seven, handed the struggling Cavs their fourth straight loss.\n\nCleveland was without guard James Harden (illness) and forward Evan Mobley (sprained toe).\n\nDonovan Mitchell scored 27 and Sam Merrill 20 for the Cavs, who heard some boos in the final minutes from fans in Rocket Arena. Cleveland was outscored 31-16 in the fourth quarter.\n\nHaliburton scored 12 points in his first action since Oct. 26 because of a strained hamstring. Haliburton played 15 minutes of the first half and added six assists, but he spent the entire second half on the bench cheering his teammates. Indiana was just 4-12 while he was sidelined.\n\nCoach Rick Carlisle said the Pacers will \"phase in\" Haliburton, who missed all last season after rupturing his right Achilles tendon in the 2025 Finals.\n\n\"We have a plan,\" said Carlisle, who declined to give any details.\n\nMcConnell added 14 points and when he dropped a short shot in the lane in the decisive run in the fourth, Halliburton high-stepped down the sideline in front of Indiana's bench in celebration.\n\nHarden was ruled out an hour before tipoff, and the Cavs missed his offense. Harden, who averages 19.1 points, scored 51 against Indiana last month in his most productive game since being acquired via trade last season.\n\nCoach Kenny Atkinson used the 11th different starting lineup for Cleveland.\n\nMobley sat out his ninth straight game. He was cleared to resume full on-court activities Monday."
     },
     {
       "story_id": "50659382",
@@ -8741,20 +8741,6 @@
       "body": "Ryan Papenhuyzen empathises with Cameron Munster but believes Melbourne must prioritise keeping Harry Grant if the NRL powerhouse can't hold on to both superstars.\n\nMunster on Tuesday rejected an offer from the Storm believed to be for one year with the option of another season, labelling the terms \"disappointing\".\n\nThe Storm are also fighting to keep Grant, and Papenhuyzen was unequivocal when asked on Wednesday who the club should target if salary-cap pressures meant only one of the newly crowned Australian World Cup winners could stay.\n\n\"I went through something similar as Munster where I thought the club had low-balled me,\" the happily retired 2020 premiership-winning hero told AAP.\n\n\"But having my time out of the game now, they've got their reasons for offering those certain amounts and it might not be enough (for Munster).\n\n\"Penrith have done it for years and years. They get to a point where they can't hold their players and they've got a price for their players.\n\n\"So I understand Munster's perspective. He wants to earn as much as he can in his career and he wants to win a premiership, so that probably limits his opportunities.\n\n\"If a club's got money and they're in a premiership window, it's probably a good chance he'll go to that club.\"\n\nAt 28, skipper Grant is four years younger than Munster and more important long-term to the Storm, Papenhuyzen believes.\n\n\"Harry's done a brilliant job in terms of leadership,\" the ex-Clive Churchill Medallist turned caddy said after playing in the Australian PGA Championship pro-am in Sydney.\n\n\"The amount of care he has for everyone in that group and the way he thinks about the game, I feel really sorry for him over the last 12 months (when Melbourne missed the finals) because he's always trying to find new ideas to bring everyone.\n\n\"He's a great leader for that club going forward. I'd hate to see him go because he's a player you want to build a club around and I guess Munster is towards the back end of his career.\n\n\"He had a great World Cup, but World Cups are different to NRL seasons. You've got to lock in for a month with that, and an NRL season's a long time.\"\n\nPressed on who he'd keep as a priority, Papenhuyzen said: \"Harry's probably the one leadership-wise. Just his qualities are really admirable.\n\n\"You know what Munster brings to the game. He gives you confidence standing next to him, knowing what he's going do, but I just think Harry ...\"\n\nWith coach Craig Bellamy confirming he is moving on at the end of 2027, Papenhuyzen also suspects Grant might be a better for the Storm's new mentor, whomever that may be.\n\n\"Harry's really respected and in terms of trying to keep the culture, he's very open-minded too,\" the BMW golf correspondent said.\n\n\"He's open to new ideas, whereas Munster is very much like Bellamy - he's sort of got his way and it's worked for him for so long.\n\n\"Whatever they both decide to do, you can't judge them. It's never a right or wrong decision.\"\n\nPapenhuyzen believes it would be \"awesome\" if Billy Slater succeeded Bellamy, but suspects \"life is too good\" for the Storm legend to be a head NRL coach.\n\n\"I love Jyles. If he went back there, I'd be awfully encouraged of how well they're going to go. They'd probably be my two.\"\n\nBut Papenhuyzen, also open to helping out the new coach, nominated Bellamy's son Aaron as a left-field option.\n\n\"Aaron's awesome with people,\" he said.\n\n\"He's awesome with the wider playing group and he understands that Craig sometimes pushes the boundaries. Aaron's a bit more like Wendy - Craig's, Craig's wife.\n\n\"They're both a bit more more gentle, so you've got that loving, nurturing side and potentially (he could do the job).\n\n\"I do know you just need people around you. We'd be silly to say the coach controls everything.\""
     },
     {
-      "story_id": "50659661",
-      "headline": "San Jose Sharks vs. New Jersey Devils: Game Highlights",
-      "summary": "San Jose Sharks vs. New Jersey Devils: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/779363f2-97ff-4497-b8df-6d99b475c9b8/779363f2-97ff-4497-b8df-6d99b475c9b8.jpg",
-      "published_utc": "2026-12-02T03:20:58Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50659661/game-highlights",
-      "stream_url": "",
-      "body": ""
-    },
-    {
       "story_id": "50659622",
       "headline": "Atlanta Hawks vs. Miami Heat: Game Highlights",
       "summary": "Atlanta Hawks vs. Miami Heat: Game Highlights",
@@ -8765,6 +8751,20 @@
       "byline": "",
       "source": "ESPN",
       "link": "https://www.espn.com/video/clip/_/id/50659622/game-highlights",
+      "stream_url": "",
+      "body": ""
+    },
+    {
+      "story_id": "50659661",
+      "headline": "San Jose Sharks vs. New Jersey Devils: Game Highlights",
+      "summary": "San Jose Sharks vs. New Jersey Devils: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1202/779363f2-97ff-4497-b8df-6d99b475c9b8/779363f2-97ff-4497-b8df-6d99b475c9b8.jpg",
+      "published_utc": "2026-12-02T03:20:58Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50659661/game-highlights",
       "stream_url": "",
       "body": ""
     },
@@ -8895,18 +8895,18 @@
       "body": ""
     },
     {
-      "story_id": "50659654",
-      "headline": "Hellebuyck stops 20 as surging Devils defeat Sharks 5-2",
-      "summary": "\u2014 Cody Glass, Connor Brown and Timo Meier scored first-period goals and Connor Hellebuyck made 20 saves as the New Jersey Devils won their fifth straight on Tuesday night, 5-2 over the San Jose Sharks.",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892832.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-02T03:19:34Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
+      "story_id": "50659668",
+      "headline": "Giannis Antetokounmpo, Klay Thompson both score 27, lift Heat past Hawks 105-100",
+      "summary": "\u2014 Giannis Antetokounmpo had 27 points and a tiebreaking score with 54 seconds left, Klay Thompson made seven 3-pointers to move to the brink of some NBA history, and the Miami Heat held off the Atlanta Hawks 105-100 on Tuesday night.",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910070.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-02T03:21:37Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
       "byline": "",
       "source": "ESPN",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892832",
+      "link": "http://www.espn.com/nba/recap?gameId=401910070",
       "stream_url": "",
-      "body": "NEWARK, N.J. -- \u2014 Cody Glass, Connor Brown and Timo Meier scored first-period goals and Connor Hellebuyck made 20 saves as the New Jersey Devils won their fifth straight on Tuesday night, 5-2 over the San Jose Sharks.\n\n\r\nThe Devils have 20 wins in 28 games this season while Hellebuyck, who was acquired from Winnipeg on Oct. 23, improved to 11-1-0.\n\n\r\nGlass scored 2:24 into the contest, beating Sharks goaltender Yaroslav Askarov for his third goal. Brown made it 2-0 on the power play at 5:37.\n\n\r\nMacklin Celebrini, San Jose\u2019s 20-year-old captain, narrowed the deficit at 6:32 with his team-leading 13th goal.\n\n\r\nMeier restored the two-goal lead on the power-play at 9:17.\n\n\r\nHellebuyck, who won 47 games and captured his third Vezina Trophy with Winnipeg two seasons ago, has solidified New Jersey\u2019s goaltending in tandem with Jake Allen. The 33-year-old netminder is 6-1-0 at home where the Devils are 13-3-0 overall.\n\n\r\nDevils forward Jesper Bratt took a high stick to the face at 11:31 of the second, leading to a four-minute penalty for Sharks defenseman Darnell Nurse and subsequent power-play goal by Nico Hischier at 14:43.\n\n\r\nSharks forward Alexander Wennberg made it 4-2 on the power-play at 13:34 of the third.\n\n\r\nStefan Noesen scored into an empty net for the Devils.\n\n\r\nThe Sharks, coming off a 6-3 loss at Colorado on Saturday, have three games left on a trip which includes all three New York-area teams plus Pittsburgh.\n\n\r\nAskarov made 29 saves for San Jose, which has lost five of its last seven.\n\n\r\nThe Sharks, who haven't reached the postseason since 2018-19, have four forwards picked top five over the past three years. In addition to Celebrini (first in 2024), they have Will Smith (fourth in 2023), Michael Misa (second in 2025) and Ivar Stenberg (second last June).\n\n\r\nUp next\r\nDevils: Visiting Ottawa Senators on Thursday night.\n\n\r\nSharks: Visiting New York Rangers on Thursday night.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NHL coverage here"
+      "body": "MIAMI -- \u2014 Giannis Antetokounmpo had 27 points and a tiebreaking score with 54 seconds left, Klay Thompson made seven 3-pointers to move to the brink of some NBA history, and the Miami Heat held off the Atlanta Hawks 105-100 on Tuesday night.\n\n\r\nThompson also finished with 27 points and now has 2,972 3s in his career, one shy of tying former Heat guard Ray Allen for No. 3 on the NBA's all-time list. Davion Mitchell had 16 points and nine assists, Pelle Larsson scored 13 and Bam Adebayo had 10 rebounds for Miami.\n\n\r\nThe Heat are now 13-3 since an 0-4 start.\n\n\r\nJalen Johnson scored 29 for the Hawks, whose six-game winning streak was snapped. Nickeil Alexander-Walker and Lu Dort each had 17 for Atlanta, while Onyeka Okongwu finished with 15 points and 10 rebounds.\n\n\r\nAntetokounmpo \u2014 who was 3 for 8 from the line \u2014 made one of two free throws with 16.2 seconds left to give Miami a three-point edge. Atlanta had a chance to tie, but Okongwu's 3-pointer missed and Thompson closed the win with two free throws.\n\n\r\nMiami started the game on a 12-0 run, holding the Hawks scoreless for the first 4:19 \u2014 the longest stretch a Heat team went without giving up a point to open a home game since Dec. 23, 2013, also against Atlanta.\n\n\r\nThe Heat were up 40-30 midway through the second, only to see Atlanta tie the game at 55-55 going into the half. The Heat went back up by 10 late in the third, and Atlanta wound up tying the game \u2014 but never getting back to the lead.\n\n\r\nAtlanta and Miami were the two hottest teams in the Eastern Conference in November; the Hawks were a league-best 10-2 and the Heat went 10-3 \u2014 fifth-best in the league behind Atlanta, San Antonio (13-3), the Los Angeles Lakers (12-3) and Minnesota (11-3).\n\n\r\nUp next\r\nHawks: Host Indiana on Wednesday.\n\n\r\nHeat: Host Washington on Thursday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
     }
   ],
   "shows": [
