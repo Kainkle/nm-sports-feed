@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T00:10:48.158107+00:00",
+  "generated_utc": "2026-12-02T00:20:56.202182+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057450",
@@ -2806,9 +2806,9 @@
         "color": "7ba4db"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Carnesecca Arena",
-      "detail": "3:41 - 1st Half",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2914,7 +2914,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-02T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:15",
         "name": "Washington Capitals",
@@ -2944,7 +2944,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Capital One Arena",
       "detail": "",
       "game_number": 1,
@@ -2960,7 +2960,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-02T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:5",
         "name": "Cleveland Cavaliers",
@@ -2990,9 +2990,9 @@
         "color": "0c2340"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Rocket Arena",
-      "detail": "Tue, December 1st at 7:00 PM EST",
+      "detail": "7:01 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3006,7 +3006,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-02T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:20",
         "name": "Philadelphia 76ers",
@@ -3036,56 +3036,9 @@
         "color": "5d76a9"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
-      "venue": "Xfinity Mobile Arena",
-      "detail": "Tue, December 1st at 7:00 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401909710",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-02T00:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:142",
-        "name": "Missouri Tigers",
-        "abbrev": "MIZ",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
-        "logo_dark": null,
-        "aliases": [
-          "MIZ",
-          "Missouri",
-          "Missouri Tigers",
-          "Tigers"
-        ],
-        "color": "f1b82d"
-      },
-      "away": {
-        "id": "espn:221",
-        "name": "Pittsburgh Panthers",
-        "abbrev": "PITT",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-        "logo_dark": null,
-        "aliases": [
-          "PITT",
-          "Panthers",
-          "Pitt",
-          "Pittsburgh",
-          "Pittsburgh Panthers"
-        ],
-        "color": "003594"
-      },
-      "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
-      "venue": "Mizzou Arena",
-      "detail": "15:25 - 1st Half",
+      "venue": "Xfinity Mobile Arena",
+      "detail": "6:42 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3132,7 +3085,54 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Food City Center",
-      "detail": "16:51 - 1st Half",
+      "detail": "14:12 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401909710",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-02T00:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:142",
+        "name": "Missouri Tigers",
+        "abbrev": "MIZ",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+        "logo_dark": null,
+        "aliases": [
+          "MIZ",
+          "Missouri",
+          "Missouri Tigers",
+          "Tigers"
+        ],
+        "color": "f1b82d"
+      },
+      "away": {
+        "id": "espn:221",
+        "name": "Pittsburgh Panthers",
+        "abbrev": "PITT",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
+        "logo_dark": null,
+        "aliases": [
+          "PITT",
+          "Panthers",
+          "Pitt",
+          "Pittsburgh",
+          "Pittsburgh Panthers"
+        ],
+        "color": "003594"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Mizzou Arena",
+      "detail": "12:04 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
