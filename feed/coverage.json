@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-02T08:48:30.146545+00:00",
+  "generated_utc": "2026-12-02T08:59:09.102230+00:00",
   "window_days": 2,
-  "total_events": 190,
+  "total_events": 188,
   "competitions": [
     {
       "competition": "aew",
@@ -272,14 +272,14 @@
       "competition": "nhl",
       "name": "NHL",
       "sport": "hockey",
-      "events": 71,
+      "events": 69,
       "date_range": [
-        "2026-11-29",
+        "2026-11-30",
         "2026-12-10"
       ],
-      "explicit_status": 71,
+      "explicit_status": 69,
       "status_coverage_pct": 100,
-      "both_logos": 71,
+      "both_logos": 69,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -420,7 +420,13 @@
       "live_now": 0
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "source": "nhl",
+      "date": "2026-11-29",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-11-29: The read operation timed out"
+    }
+  ],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
