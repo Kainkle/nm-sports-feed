@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T01:09:55.898603+00:00",
+  "generated_utc": "2026-12-05T01:16:44.277678+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401882698",
@@ -2753,7 +2753,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Williams Stadium (VA)",
-      "detail": "9:15 - 3rd Quarter",
+      "detail": "6:32 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2843,9 +2843,9 @@
         "color": "1d428a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "State Farm Arena",
-      "detail": "2:27 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2892,7 +2892,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Allen E. Paulson Stadium",
-      "detail": "9:28 - 2nd Quarter",
+      "detail": "4:19 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2982,9 +2982,9 @@
         "color": "990000"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Cameron Indoor Stadium",
-      "detail": "Halftime",
+      "detail": "16:44 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3075,6 +3075,54 @@
       "card": "WWE Friday Night SmackDown"
     },
     {
+      "event_id": "espn:football:401869542",
+      "sport": "football",
+      "competition_id": "ncaaf",
+      "competition_name": "College Football",
+      "start_utc": "2026-12-05T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:68",
+        "name": "Boise State Broncos",
+        "abbrev": "BOIS",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+        "logo_dark": null,
+        "aliases": [
+          "BOIS",
+          "Boise St",
+          "Boise State",
+          "Boise State Broncos",
+          "Broncos"
+        ],
+        "color": "0033a0"
+      },
+      "away": {
+        "id": "espn:21",
+        "name": "San Diego State Aztecs",
+        "abbrev": "SDSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+        "logo_dark": null,
+        "aliases": [
+          "Aztecs",
+          "SDSU",
+          "San Diego St",
+          "San Diego State",
+          "San Diego State Aztecs"
+        ],
+        "color": "a6192e"
+      },
+      "source": "espn:football/college-football",
+      "source_status": "in/In Progress",
+      "venue": "Albertsons Stadium",
+      "detail": "11:24 - 1st Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:football:401869533",
       "sport": "football",
       "competition_id": "ncaaf",
@@ -3112,54 +3160,6 @@
       "source": "espn:football/college-football",
       "source_status": "pre/Scheduled",
       "venue": "AT&T Stadium",
-      "detail": "Fri, December 4th at 8:00 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401869542",
-      "sport": "football",
-      "competition_id": "ncaaf",
-      "competition_name": "College Football",
-      "start_utc": "2026-12-05T01:00Z",
-      "status": "scheduled",
-      "home": {
-        "id": "espn:68",
-        "name": "Boise State Broncos",
-        "abbrev": "BOIS",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-        "logo_dark": null,
-        "aliases": [
-          "BOIS",
-          "Boise St",
-          "Boise State",
-          "Boise State Broncos",
-          "Broncos"
-        ],
-        "color": "0033a0"
-      },
-      "away": {
-        "id": "espn:21",
-        "name": "San Diego State Aztecs",
-        "abbrev": "SDSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-        "logo_dark": null,
-        "aliases": [
-          "Aztecs",
-          "SDSU",
-          "San Diego St",
-          "San Diego State",
-          "San Diego State Aztecs"
-        ],
-        "color": "a6192e"
-      },
-      "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
-      "venue": "Albertsons Stadium",
       "detail": "Fri, December 4th at 8:00 PM EST",
       "game_number": 1,
       "highlight_video_id": "",
