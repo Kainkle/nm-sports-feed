@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-05T02:06:52.234072+00:00",
+  "generated_utc": "2026-12-05T02:17:27.896700+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401882698",
@@ -2720,7 +2720,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-04T23:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2335",
         "name": "Liberty Flames",
@@ -2751,9 +2751,9 @@
         "color": "cc0000"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Williams Stadium (VA)",
-      "detail": "2:23 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2845,7 +2845,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "State Farm Arena",
-      "detail": "10:24 - 4th Quarter",
+      "detail": "6:00 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2890,9 +2890,9 @@
         "color": "003087"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Allen E. Paulson Stadium",
-      "detail": "Halftime",
+      "detail": "15:00 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2938,7 +2938,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "4:15 - 2nd Half",
+      "detail": "2:11 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3112,7 +3112,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "AT&T Stadium",
-      "detail": "13:23 - 2nd Quarter",
+      "detail": "11:20 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3160,7 +3160,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Albertsons Stadium",
-      "detail": "7:33 - 2nd Quarter",
+      "detail": "3:25 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3220,7 +3220,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-05T02:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:167",
         "name": "New Mexico Lobos",
@@ -3251,9 +3251,9 @@
         "color": "01402A"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "University Stadium (NM)",
-      "detail": "Fri, December 4th at 9:00 PM EST",
+      "detail": "15:00 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -10470,8 +10470,20 @@
           "live": true
         },
         {
+          "url": "https://dailywrestling.cc/embed/nwodkcamseww/12-04-2026/select-post-1/4/2",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 2",
+          "part": true,
+          "live": true
+        },
+        {
           "url": "https://dailywrestling.cc/embed/nwodkcamseww/12-04-2026/select-post-1/5/1",
           "label": "Dailymotion FHD (Live replay) \u2014 Part 1",
+          "part": true,
+          "live": true
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/nwodkcamseww/12-04-2026/select-post-1/5/2",
+          "label": "Dailymotion FHD (Live replay) \u2014 Part 2",
           "part": true,
           "live": true
         }
