@@ -1,1605 +1,6 @@
 {
-  "generated_utc": "2026-12-05T23:55:45.770322+00:00",
+  "generated_utc": "2026-12-06T00:01:58.484221+00:00",
   "events": [
-    {
-      "event_id": "espn:soccer:401882698",
-      "sport": "soccer",
-      "competition_id": "esp.1",
-      "competition_name": "La Liga",
-      "start_utc": "2026-12-02T18:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:89",
-        "name": "Real Sociedad",
-        "abbrev": "RSO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "logo_dark": null,
-        "aliases": [
-          "RSO",
-          "Real Sociedad"
-        ],
-        "color": "3366CC"
-      },
-      "away": {
-        "id": "espn:86",
-        "name": "Real Madrid",
-        "abbrev": "RMA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "logo_dark": null,
-        "aliases": [
-          "RMA",
-          "Real Madrid"
-        ],
-        "color": "ffffff"
-      },
-      "source": "espn:soccer/esp.1",
-      "source_status": "post/Full Time",
-      "venue": "Reale Arena",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879222",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T19:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:363",
-        "name": "Chelsea",
-        "abbrev": "CHE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-        "logo_dark": null,
-        "aliases": [
-          "CHE",
-          "Chelsea"
-        ],
-        "color": "144992"
-      },
-      "away": {
-        "id": "espn:384",
-        "name": "Crystal Palace",
-        "abbrev": "CRY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-        "logo_dark": null,
-        "aliases": [
-          "C Palace",
-          "CRY",
-          "Crystal Palace"
-        ],
-        "color": "0202fb"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Stamford Bridge",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "JGD7spMUw7c",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879220",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T19:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:306",
-        "name": "Hull City",
-        "abbrev": "HUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-        "logo_dark": null,
-        "aliases": [
-          "HUL",
-          "Hull",
-          "Hull City"
-        ],
-        "color": "f28800"
-      },
-      "away": {
-        "id": "espn:393",
-        "name": "Nottingham Forest",
-        "abbrev": "NFO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-        "logo_dark": null,
-        "aliases": [
-          "NFO",
-          "Nottingham Forest",
-          "Nottm Forest"
-        ],
-        "color": "c8102e"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "The MKM Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "zyKFTdDde7o",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879219",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T19:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:364",
-        "name": "Liverpool",
-        "abbrev": "LIV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-        "logo_dark": null,
-        "aliases": [
-          "LIV",
-          "Liverpool"
-        ],
-        "color": "d11317"
-      },
-      "away": {
-        "id": "espn:366",
-        "name": "Sunderland",
-        "abbrev": "SUN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-        "logo_dark": null,
-        "aliases": [
-          "SUN",
-          "Sunderland"
-        ],
-        "color": "EB172B"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Anfield",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "hRdVoQOVDlg",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879218",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T19:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:382",
-        "name": "Manchester City",
-        "abbrev": "MNC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-        "logo_dark": null,
-        "aliases": [
-          "MNC",
-          "Man City",
-          "Manchester City"
-        ],
-        "color": "99c5ea"
-      },
-      "away": {
-        "id": "espn:357",
-        "name": "Leeds United",
-        "abbrev": "LEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-        "logo_dark": null,
-        "aliases": [
-          "LEE",
-          "Leeds",
-          "Leeds United"
-        ],
-        "color": "ffffff"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Etihad Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879223",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T20:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:349",
-        "name": "AFC Bournemouth",
-        "abbrev": "BOU",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-        "logo_dark": null,
-        "aliases": [
-          "AFC Bournemouth",
-          "BOU",
-          "Bournemouth"
-        ],
-        "color": "f42727"
-      },
-      "away": {
-        "id": "espn:331",
-        "name": "Brighton & Hove Albion",
-        "abbrev": "BHA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-        "logo_dark": null,
-        "aliases": [
-          "BHA",
-          "Brighton",
-          "Brighton & Hove Albion"
-        ],
-        "color": "0606fa"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Vitality Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "ruOcN-EPq7A",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401878751",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T20:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:362",
-        "name": "Aston Villa",
-        "abbrev": "AVL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-        "logo_dark": null,
-        "aliases": [
-          "AVL",
-          "Aston Villa"
-        ],
-        "color": "660e36"
-      },
-      "away": {
-        "id": "espn:368",
-        "name": "Everton",
-        "abbrev": "EVE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-        "logo_dark": null,
-        "aliases": [
-          "EVE",
-          "Everton"
-        ],
-        "color": "0606fa"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Villa Park",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "TyaZREYiOas",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401878750",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T20:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:337",
-        "name": "Brentford",
-        "abbrev": "BRE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-        "logo_dark": null,
-        "aliases": [
-          "BRE",
-          "Brentford"
-        ],
-        "color": "f42727"
-      },
-      "away": {
-        "id": "espn:359",
-        "name": "Arsenal",
-        "abbrev": "ARS",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-        "logo_dark": null,
-        "aliases": [
-          "ARS",
-          "Arsenal"
-        ],
-        "color": "e20520"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Gtech Community Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "l1sh5Wbc97U",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401879217",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-02T20:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:361",
-        "name": "Newcastle United",
-        "abbrev": "NEW",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-        "logo_dark": null,
-        "aliases": [
-          "NEW",
-          "Newcastle",
-          "Newcastle United"
-        ],
-        "color": "000000"
-      },
-      "away": {
-        "id": "espn:360",
-        "name": "Manchester United",
-        "abbrev": "MAN",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-        "logo_dark": null,
-        "aliases": [
-          "MAN",
-          "Man Utd",
-          "Manchester United"
-        ],
-        "color": "da020e"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "St. James' Park",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "ByF7wk7r4pc",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401882700",
-      "sport": "soccer",
-      "competition_id": "esp.1",
-      "competition_name": "La Liga",
-      "start_utc": "2026-12-02T20:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:83",
-        "name": "Barcelona",
-        "abbrev": "BAR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "logo_dark": null,
-        "aliases": [
-          "BAR",
-          "Barcelona"
-        ],
-        "color": "990000"
-      },
-      "away": {
-        "id": "espn:1068",
-        "name": "Atl\u00e9tico Madrid",
-        "abbrev": "ATM",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "logo_dark": null,
-        "aliases": [
-          "ATM",
-          "Atl\u00e9tico",
-          "Atl\u00e9tico Madrid"
-        ],
-        "color": "ca3624"
-      },
-      "source": "espn:soccer/esp.1",
-      "source_status": "post/Full Time",
-      "venue": "Spotify Camp Nou",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921877",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-02T23:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:127",
-        "name": "Michigan State Spartans",
-        "abbrev": "MSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-        "logo_dark": null,
-        "aliases": [
-          "MSU",
-          "Michigan St",
-          "Michigan State",
-          "Michigan State Spartans",
-          "Spartans"
-        ],
-        "color": "173f35"
-      },
-      "away": {
-        "id": "espn:135",
-        "name": "Minnesota Golden Gophers",
-        "abbrev": "MINN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-        "logo_dark": null,
-        "aliases": [
-          "Golden Gophers",
-          "MINN",
-          "Minnesota",
-          "Minnesota Golden Gophers"
-        ],
-        "color": "5e0a2f"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Breslin Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910076",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T00:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:8",
-        "name": "Detroit Pistons",
-        "abbrev": "DET",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "logo_dark": null,
-        "aliases": [
-          "DET",
-          "Detroit",
-          "Detroit Pistons",
-          "Pistons"
-        ],
-        "color": "1d428a"
-      },
-      "away": {
-        "id": "espn:29",
-        "name": "Memphis Grizzlies",
-        "abbrev": "MEM",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "logo_dark": null,
-        "aliases": [
-          "Grizzlies",
-          "MEM",
-          "Memphis",
-          "Memphis Grizzlies"
-        ],
-        "color": "5d76a9"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Little Caesars Arena",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910077",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T00:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:20",
-        "name": "Philadelphia 76ers",
-        "abbrev": "PHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "logo_dark": null,
-        "aliases": [
-          "76ers",
-          "PHI",
-          "Philadelphia",
-          "Philadelphia 76ers"
-        ],
-        "color": "1d428a"
-      },
-      "away": {
-        "id": "espn:7",
-        "name": "Denver Nuggets",
-        "abbrev": "DEN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "logo_dark": null,
-        "aliases": [
-          "DEN",
-          "Denver",
-          "Denver Nuggets",
-          "Nuggets"
-        ],
-        "color": "0e2240"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Xfinity Mobile Arena",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401933719",
-      "sport": "soccer",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "start_utc": "2026-12-03T00:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:189",
-        "name": "New England Revolution",
-        "abbrev": "NE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-        "logo_dark": null,
-        "aliases": [
-          "NE",
-          "New England",
-          "New England Revolution"
-        ],
-        "color": "022166"
-      },
-      "away": {
-        "id": "espn:10739",
-        "name": "Philadelphia Union",
-        "abbrev": "PHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
-        "logo_dark": null,
-        "aliases": [
-          "PHI",
-          "Philadelphia",
-          "Philadelphia Union"
-        ],
-        "color": "051f31"
-      },
-      "source": "espn:soccer/usa.1",
-      "source_status": "post/Full Time",
-      "venue": "Gillette Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401920430",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T00:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:258",
-        "name": "Virginia Cavaliers",
-        "abbrev": "UVA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-        "logo_dark": null,
-        "aliases": [
-          "Cavaliers",
-          "UVA",
-          "Virginia",
-          "Virginia Cavaliers"
-        ],
-        "color": "232d4b"
-      },
-      "away": {
-        "id": "espn:96",
-        "name": "Kentucky Wildcats",
-        "abbrev": "UK",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-        "logo_dark": null,
-        "aliases": [
-          "Kentucky",
-          "Kentucky Wildcats",
-          "UK",
-          "Wildcats"
-        ],
-        "color": "0033a0"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "John Paul Jones Arena",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921647",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T00:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:87",
-        "name": "Notre Dame Fighting Irish",
-        "abbrev": "ND",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
-        "logo_dark": null,
-        "aliases": [
-          "Fighting Irish",
-          "ND",
-          "Notre Dame",
-          "Notre Dame Fighting Irish"
-        ],
-        "color": "062340"
-      },
-      "away": {
-        "id": "espn:238",
-        "name": "Vanderbilt Commodores",
-        "abbrev": "VAN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-        "logo_dark": null,
-        "aliases": [
-          "Commodores",
-          "VAN",
-          "Vanderbilt",
-          "Vanderbilt Commodores"
-        ],
-        "color": "000000"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Purcell Pavilion",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020445",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-03T00:30:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:8",
-        "name": "Montr\u00e9al Canadiens",
-        "abbrev": "MTL",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
-        "aliases": [
-          "Canadiens",
-          "MTL",
-          "Montr\u00e9al",
-          "Montr\u00e9al Canadiens"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:14",
-        "name": "Tampa Bay Lightning",
-        "abbrev": "TBL",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
-        "aliases": [
-          "Lightning",
-          "TBL",
-          "Tampa Bay",
-          "Tampa Bay Lightning"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Centre Bell",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910078",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T00:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:2",
-        "name": "Boston Celtics",
-        "abbrev": "BOS",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "logo_dark": null,
-        "aliases": [
-          "BOS",
-          "Boston",
-          "Boston Celtics",
-          "Celtics"
-        ],
-        "color": "008348"
-      },
-      "away": {
-        "id": "espn:30",
-        "name": "Charlotte Hornets",
-        "abbrev": "CHA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "logo_dark": null,
-        "aliases": [
-          "CHA",
-          "Charlotte",
-          "Charlotte Hornets",
-          "Hornets"
-        ],
-        "color": "008ca8"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "TD Garden",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "tvmaze:42189:s8e48",
-      "sport": "wrestling",
-      "competition_id": "aew",
-      "competition_name": "AEW",
-      "start_utc": "2026-12-03T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "tvmaze:42189",
-        "name": "All Elite Wrestling: Dynamite",
-        "abbrev": "DYN",
-        "logo": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624689.jpg",
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "away": {
-        "id": "wrestling:aew",
-        "name": "AEW",
-        "abbrev": "AEW",
-        "logo": null,
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "source": "tvmaze:aew",
-      "source_status": "calendar",
-      "venue": "",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": "All Elite Wrestling: Dynamite"
-    },
-    {
-      "event_id": "tvmaze:68778:s4e55",
-      "sport": "wrestling",
-      "competition_id": "aew",
-      "competition_name": "AEW",
-      "start_utc": "2026-12-03T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "tvmaze:68778",
-        "name": "AEW: Collision",
-        "abbrev": "COL",
-        "logo": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624690.jpg",
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "away": {
-        "id": "wrestling:aew",
-        "name": "AEW",
-        "abbrev": "AEW",
-        "logo": null,
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "source": "tvmaze:aew",
-      "source_status": "calendar",
-      "venue": "",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": "AEW: Collision"
-    },
-    {
-      "event_id": "nhl:2026020446",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-03T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:19",
-        "name": "St. Louis Blues",
-        "abbrev": "STL",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
-        "aliases": [
-          "Blues",
-          "STL",
-          "St. Louis",
-          "St. Louis Blues"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:5",
-        "name": "Pittsburgh Penguins",
-        "abbrev": "PIT",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg",
-        "aliases": [
-          "PIT",
-          "Penguins",
-          "Pittsburgh",
-          "Pittsburgh Penguins"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Enterprise Center",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910079",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:6",
-        "name": "Dallas Mavericks",
-        "abbrev": "DAL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "logo_dark": null,
-        "aliases": [
-          "DAL",
-          "Dallas",
-          "Dallas Mavericks",
-          "Mavericks"
-        ],
-        "color": "0064b1"
-      },
-      "away": {
-        "id": "espn:19",
-        "name": "Orlando Magic",
-        "abbrev": "ORL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "logo_dark": null,
-        "aliases": [
-          "Magic",
-          "ORL",
-          "Orlando",
-          "Orlando Magic"
-        ],
-        "color": "0150b5"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "American Airlines Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910080",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:15",
-        "name": "Milwaukee Bucks",
-        "abbrev": "MIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bucks",
-          "MIL",
-          "Milwaukee",
-          "Milwaukee Bucks"
-        ],
-        "color": "00471b"
-      },
-      "away": {
-        "id": "espn:18",
-        "name": "New York Knicks",
-        "abbrev": "NY",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "logo_dark": null,
-        "aliases": [
-          "Knicks",
-          "NY",
-          "New York",
-          "New York Knicks"
-        ],
-        "color": "1d428a"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Fiserv Forum",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910081",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:3",
-        "name": "New Orleans Pelicans",
-        "abbrev": "NO",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "logo_dark": null,
-        "aliases": [
-          "NO",
-          "New Orleans",
-          "New Orleans Pelicans",
-          "Pelicans"
-        ],
-        "color": "0a2240"
-      },
-      "away": {
-        "id": "espn:13",
-        "name": "Los Angeles Lakers",
-        "abbrev": "LAL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "logo_dark": null,
-        "aliases": [
-          "LAL",
-          "Lakers",
-          "Los Angeles",
-          "Los Angeles Lakers"
-        ],
-        "color": "552583"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Smoothie King Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910082",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:25",
-        "name": "Oklahoma City Thunder",
-        "abbrev": "OKC",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "logo_dark": null,
-        "aliases": [
-          "OKC",
-          "Oklahoma City",
-          "Oklahoma City Thunder",
-          "Thunder"
-        ],
-        "color": "007ac1"
-      },
-      "away": {
-        "id": "espn:17",
-        "name": "Brooklyn Nets",
-        "abbrev": "BKN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "logo_dark": null,
-        "aliases": [
-          "BKN",
-          "Brooklyn",
-          "Brooklyn Nets",
-          "Nets"
-        ],
-        "color": "000000"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Paycom Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910085",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:1",
-        "name": "Atlanta Hawks",
-        "abbrev": "ATL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "logo_dark": null,
-        "aliases": [
-          "ATL",
-          "Atlanta",
-          "Atlanta Hawks",
-          "Hawks"
-        ],
-        "color": "c8102e"
-      },
-      "away": {
-        "id": "espn:11",
-        "name": "Indiana Pacers",
-        "abbrev": "IND",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "logo_dark": null,
-        "aliases": [
-          "IND",
-          "Indiana",
-          "Indiana Pacers",
-          "Pacers"
-        ],
-        "color": "0c2340"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "State Farm Arena",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910088",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:24",
-        "name": "San Antonio Spurs",
-        "abbrev": "SA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "logo_dark": null,
-        "aliases": [
-          "SA",
-          "San Antonio",
-          "San Antonio Spurs",
-          "Spurs"
-        ],
-        "color": "000000"
-      },
-      "away": {
-        "id": "espn:28",
-        "name": "Toronto Raptors",
-        "abbrev": "TOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "logo_dark": null,
-        "aliases": [
-          "Raptors",
-          "TOR",
-          "Toronto",
-          "Toronto Raptors"
-        ],
-        "color": "d91244"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Frost Bank Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401917921",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:248",
-        "name": "Houston Cougars",
-        "abbrev": "HOU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-        "logo_dark": null,
-        "aliases": [
-          "Cougars",
-          "HOU",
-          "Houston",
-          "Houston Cougars"
-        ],
-        "color": "c8102e"
-      },
-      "away": {
-        "id": "espn:2110",
-        "name": "Central Arkansas Bears",
-        "abbrev": "CARK",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bears",
-          "C Arkansas",
-          "CARK",
-          "Central Arkansas",
-          "Central Arkansas Bears"
-        ],
-        "color": "a7a9ac"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Fertitta Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921878",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T01:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:158",
-        "name": "Nebraska Cornhuskers",
-        "abbrev": "NEB",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-        "logo_dark": null,
-        "aliases": [
-          "Cornhuskers",
-          "NEB",
-          "Nebraska",
-          "Nebraska Cornhuskers"
-        ],
-        "color": "e31937"
-      },
-      "away": {
-        "id": "espn:194",
-        "name": "Ohio State Buckeyes",
-        "abbrev": "OSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-        "logo_dark": null,
-        "aliases": [
-          "Buckeyes",
-          "OSU",
-          "Ohio State",
-          "Ohio State Buckeyes"
-        ],
-        "color": "ba0c2f"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Pinnacle Bank Arena",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401933735",
-      "sport": "soccer",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "start_utc": "2026-12-03T01:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:21812",
-        "name": "St. Louis CITY SC",
-        "abbrev": "STL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-        "logo_dark": null,
-        "aliases": [
-          "STL",
-          "St. Louis",
-          "St. Louis CITY SC"
-        ],
-        "color": "ec1458"
-      },
-      "away": {
-        "id": "espn:18966",
-        "name": "LAFC",
-        "abbrev": "LAFC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-        "logo_dark": null,
-        "aliases": [
-          "LAFC"
-        ],
-        "color": "000000"
-      },
-      "source": "espn:soccer/usa.1",
-      "source_status": "post/Full Time",
-      "venue": "Energizer Park",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "Vr90-rBeFZo",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910083",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T02:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:21",
-        "name": "Phoenix Suns",
-        "abbrev": "PHX",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "logo_dark": null,
-        "aliases": [
-          "PHX",
-          "Phoenix",
-          "Phoenix Suns",
-          "Suns"
-        ],
-        "color": "29127a"
-      },
-      "away": {
-        "id": "espn:23",
-        "name": "Sacramento Kings",
-        "abbrev": "SAC",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "logo_dark": null,
-        "aliases": [
-          "Kings",
-          "SAC",
-          "Sacramento",
-          "Sacramento Kings"
-        ],
-        "color": "5a2d81"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Mortgage Matchup Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401906763",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T02:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:2390",
-        "name": "Miami Hurricanes",
-        "abbrev": "MIA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "logo_dark": null,
-        "aliases": [
-          "Hurricanes",
-          "MIA",
-          "Miami",
-          "Miami Hurricanes"
-        ],
-        "color": "f47423"
-      },
-      "away": {
-        "id": "espn:333",
-        "name": "Alabama Crimson Tide",
-        "abbrev": "ALA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-        "logo_dark": null,
-        "aliases": [
-          "ALA",
-          "Alabama",
-          "Alabama Crimson Tide",
-          "Crimson Tide"
-        ],
-        "color": "9e1b32"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Watsco Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020447",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-03T02:30:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:68",
-        "name": "Utah Mammoth",
-        "abbrev": "UTA",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
-        "aliases": [
-          "Mammoth",
-          "UTA",
-          "Utah",
-          "Utah Mammoth"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:52",
-        "name": "Winnipeg Jets",
-        "abbrev": "WPG",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
-        "aliases": [
-          "Jets",
-          "WPG",
-          "Winnipeg",
-          "Winnipeg Jets"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Delta Center",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:soccer:401933715",
-      "sport": "soccer",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "start_utc": "2026-12-03T03:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:191",
-        "name": "San Jose Earthquakes",
-        "abbrev": "SJ",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-        "logo_dark": null,
-        "aliases": [
-          "SJ",
-          "San Jose",
-          "San Jose Earthquakes"
-        ],
-        "color": "003da6"
-      },
-      "away": {
-        "id": "espn:6077",
-        "name": "Houston Dynamo FC",
-        "abbrev": "HOU",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-        "logo_dark": null,
-        "aliases": [
-          "HOU",
-          "Houston",
-          "Houston Dynamo FC"
-        ],
-        "color": "ff6b00"
-      },
-      "source": "espn:soccer/usa.1",
-      "source_status": "post/Full Time",
-      "venue": "PayPal Park",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "NKhMuL14lVk",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910084",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-03T03:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:12",
-        "name": "LA Clippers",
-        "abbrev": "LAC",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "logo_dark": null,
-        "aliases": [
-          "Clippers",
-          "LA",
-          "LA Clippers",
-          "LAC"
-        ],
-        "color": "12173f"
-      },
-      "away": {
-        "id": "espn:16",
-        "name": "Minnesota Timberwolves",
-        "abbrev": "MIN",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "logo_dark": null,
-        "aliases": [
-          "MIN",
-          "Minnesota",
-          "Minnesota Timberwolves",
-          "Timberwolves"
-        ],
-        "color": "266092"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Intuit Dome",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921879",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T03:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:30",
-        "name": "USC Trojans",
-        "abbrev": "USC",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "logo_dark": null,
-        "aliases": [
-          "Trojans",
-          "USC",
-          "USC Trojans"
-        ],
-        "color": "9d2235"
-      },
-      "away": {
-        "id": "espn:264",
-        "name": "Washington Huskies",
-        "abbrev": "WASH",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-        "logo_dark": null,
-        "aliases": [
-          "Huskies",
-          "WASH",
-          "Washington",
-          "Washington Huskies"
-        ],
-        "color": "33006f"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Galen Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
     {
       "event_id": "espn:soccer:401878749",
       "sport": "soccer",
@@ -5244,7 +3645,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Mercedes-Benz Stadium",
-      "detail": "End of 3rd Quarter",
+      "detail": "12:15 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5348,7 +3749,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-05T22:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2390",
         "name": "Miami Hurricanes",
@@ -5378,9 +3779,9 @@
         "color": "0a5640"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Watsco Center",
-      "detail": "0:02 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5427,7 +3828,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Fertitta Center",
-      "detail": "15:08 - 2nd Half",
+      "detail": "11:50 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8087,6 +6488,48 @@
       "card": ""
     },
     {
+      "event_id": "espn:soccer:401875011",
+      "sport": "soccer",
+      "competition_id": "ita.1",
+      "competition_name": "Serie A",
+      "start_utc": "2026-12-07T17:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:17530",
+        "name": "Venezia",
+        "abbrev": "VEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+        "logo_dark": null,
+        "aliases": [
+          "VEN",
+          "Venezia"
+        ],
+        "color": "000000"
+      },
+      "away": {
+        "id": "espn:3997",
+        "name": "Sassuolo",
+        "abbrev": "SAS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "logo_dark": null,
+        "aliases": [
+          "SAS",
+          "Sassuolo"
+        ],
+        "color": "0fa653"
+      },
+      "source": "espn:soccer/ita.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Stadio Pier Luigi Penzo",
+      "detail": "Mon, December 7th at 12:30 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "nhl:2026020482",
       "sport": "hockey",
       "competition_id": "nhl",
@@ -8125,6 +6568,90 @@
       "source_status": "FUT/OK",
       "venue": "UBS Arena",
       "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401875107",
+      "sport": "soccer",
+      "competition_id": "ita.1",
+      "competition_name": "Serie A",
+      "start_utc": "2026-12-07T19:45Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:109",
+        "name": "Fiorentina",
+        "abbrev": "FIO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "logo_dark": null,
+        "aliases": [
+          "FIO",
+          "Fiorentina"
+        ],
+        "color": "4c1d84"
+      },
+      "away": {
+        "id": "espn:2925",
+        "name": "Cagliari",
+        "abbrev": "CAG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "logo_dark": null,
+        "aliases": [
+          "CAG",
+          "Cagliari"
+        ],
+        "color": "282846"
+      },
+      "source": "espn:soccer/ita.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Stadio Artemio Franchi",
+      "detail": "Mon, December 7th at 2:45 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401882778",
+      "sport": "soccer",
+      "competition_id": "esp.1",
+      "competition_name": "La Liga",
+      "start_utc": "2026-12-07T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:243",
+        "name": "Sevilla",
+        "abbrev": "SEV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "logo_dark": null,
+        "aliases": [
+          "SEV",
+          "Sevilla"
+        ],
+        "color": "ffffff"
+      },
+      "away": {
+        "id": "espn:99",
+        "name": "M\u00e1laga",
+        "abbrev": "MCF",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "logo_dark": null,
+        "aliases": [
+          "MCF",
+          "M\u00e1laga"
+        ],
+        "color": "b9e8f0"
+      },
+      "source": "espn:soccer/esp.1",
+      "source_status": "pre/Scheduled",
+      "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n Stadium",
+      "detail": "Mon, December 7th at 3:00 PM EST",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8219,6 +6746,364 @@
       "detail": "",
       "game_number": 1,
       "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401937103",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-08T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:11",
+        "name": "Indiana Pacers",
+        "abbrev": "IND",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "logo_dark": null,
+        "aliases": [
+          "IND",
+          "Indiana",
+          "Indiana Pacers",
+          "Pacers"
+        ],
+        "color": "0c2340"
+      },
+      "away": {
+        "id": "espn:14",
+        "name": "Miami Heat",
+        "abbrev": "MIA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "logo_dark": null,
+        "aliases": [
+          "Heat",
+          "MIA",
+          "Miami",
+          "Miami Heat"
+        ],
+        "color": "98002e"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "Gainbridge Fieldhouse",
+      "detail": "Mon, December 7th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921882",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-08T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:2294",
+        "name": "Iowa Hawkeyes",
+        "abbrev": "IOWA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+        "logo_dark": null,
+        "aliases": [
+          "Hawkeyes",
+          "IOWA",
+          "Iowa",
+          "Iowa Hawkeyes"
+        ],
+        "color": "231f20"
+      },
+      "away": {
+        "id": "espn:84",
+        "name": "Indiana Hoosiers",
+        "abbrev": "IU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+        "logo_dark": null,
+        "aliases": [
+          "Hoosiers",
+          "IU",
+          "Indiana",
+          "Indiana Hoosiers"
+        ],
+        "color": "970310"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Carver-Hawkeye Arena",
+      "detail": "Mon, December 7th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401937104",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-08T00:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:28",
+        "name": "Toronto Raptors",
+        "abbrev": "TOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "logo_dark": null,
+        "aliases": [
+          "Raptors",
+          "TOR",
+          "Toronto",
+          "Toronto Raptors"
+        ],
+        "color": "d91244"
+      },
+      "away": {
+        "id": "espn:30",
+        "name": "Charlotte Hornets",
+        "abbrev": "CHA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "logo_dark": null,
+        "aliases": [
+          "CHA",
+          "Charlotte",
+          "Charlotte Hornets",
+          "Hornets"
+        ],
+        "color": "008ca8"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "Scotiabank Arena",
+      "detail": "Mon, December 7th at 7:30 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "tvmaze:802:s33e49",
+      "sport": "wrestling",
+      "competition_id": "wwe",
+      "competition_name": "WWE",
+      "start_utc": "2026-12-08T01:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "tvmaze:802",
+        "name": "WWE Monday Night RAW",
+        "abbrev": "RAW",
+        "logo": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568559.jpg",
+        "logo_dark": null,
+        "aliases": [],
+        "color": null
+      },
+      "away": {
+        "id": "wrestling:wwe",
+        "name": "WWE",
+        "abbrev": "WWE",
+        "logo": null,
+        "logo_dark": null,
+        "aliases": [],
+        "color": null
+      },
+      "source": "tvmaze:wwe",
+      "source_status": "calendar",
+      "venue": "",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": "WWE Monday Night RAW"
+    },
+    {
+      "event_id": "espn:basketball:401937105",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-08T01:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:4",
+        "name": "Chicago Bulls",
+        "abbrev": "CHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bulls",
+          "CHI",
+          "Chicago",
+          "Chicago Bulls"
+        ],
+        "color": "ce1141"
+      },
+      "away": {
+        "id": "espn:17",
+        "name": "Brooklyn Nets",
+        "abbrev": "BKN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "logo_dark": null,
+        "aliases": [
+          "BKN",
+          "Brooklyn",
+          "Brooklyn Nets",
+          "Nets"
+        ],
+        "color": "000000"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "United Center",
+      "detail": "Mon, December 7th at 8:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401937106",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-08T01:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:3",
+        "name": "New Orleans Pelicans",
+        "abbrev": "NO",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "logo_dark": null,
+        "aliases": [
+          "NO",
+          "New Orleans",
+          "New Orleans Pelicans",
+          "Pelicans"
+        ],
+        "color": "0a2240"
+      },
+      "away": {
+        "id": "espn:9",
+        "name": "Golden State Warriors",
+        "abbrev": "GS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "logo_dark": null,
+        "aliases": [
+          "GS",
+          "Golden State",
+          "Golden State Warriors",
+          "Warriors"
+        ],
+        "color": "fdb927"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "Smoothie King Center",
+      "detail": "Mon, December 7th at 8:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401918458",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-08T01:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:145",
+        "name": "Ole Miss Rebels",
+        "abbrev": "MISS",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+        "logo_dark": null,
+        "aliases": [
+          "MISS",
+          "Ole Miss",
+          "Ole Miss Rebels",
+          "Rebels"
+        ],
+        "color": "13294b"
+      },
+      "away": {
+        "id": "espn:2729",
+        "name": "William & Mary Tribe",
+        "abbrev": "W&M",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+        "logo_dark": null,
+        "aliases": [
+          "Tribe",
+          "W&M",
+          "William & Mary",
+          "William & Mary Tribe"
+        ],
+        "color": "115740"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "The Sandy and John Black Pavilion at Ole Miss",
+      "detail": "Mon, December 7th at 8:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401873108",
+      "sport": "football",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "start_utc": "2026-12-08T01:15Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:26",
+        "name": "Seattle Seahawks",
+        "abbrev": "SEA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "logo_dark": null,
+        "aliases": [
+          "SEA",
+          "Seahawks",
+          "Seattle",
+          "Seattle Seahawks"
+        ],
+        "color": "002a5c"
+      },
+      "away": {
+        "id": "espn:6",
+        "name": "Dallas Cowboys",
+        "abbrev": "DAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "logo_dark": null,
+        "aliases": [
+          "Cowboys",
+          "DAL",
+          "Dallas",
+          "Dallas Cowboys"
+        ],
+        "color": "002a5c"
+      },
+      "source": "espn:football/nfl",
+      "source_status": "pre/Scheduled",
+      "venue": "Lumen Field",
+      "detail": "Mon, December 7th at 8:15 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "Ik3JITcwWeU",
       "replay_url": "",
       "replay_candidates": [],
       "replay_poster": "",
@@ -10155,6 +9040,190 @@
       "replay_candidates": [],
       "replay_poster": "",
       "card": ""
+    },
+    {
+      "event_id": "nhl:2026020527",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-13T18:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:12",
+        "name": "Carolina Hurricanes",
+        "abbrev": "CAR",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+        "aliases": [
+          "CAR",
+          "Carolina",
+          "Carolina Hurricanes",
+          "Hurricanes"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:6",
+        "name": "Boston Bruins",
+        "abbrev": "BOS",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
+        "aliases": [
+          "BOS",
+          "Boston",
+          "Boston Bruins",
+          "Bruins"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Lenovo Center",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020528",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-13T23:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:3",
+        "name": "New York Rangers",
+        "abbrev": "NYR",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
+        "aliases": [
+          "NYR",
+          "New York",
+          "New York Rangers",
+          "Rangers"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:29",
+        "name": "Columbus Blue Jackets",
+        "abbrev": "CBJ",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
+        "aliases": [
+          "Blue Jackets",
+          "CBJ",
+          "Columbus",
+          "Columbus Blue Jackets"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Madison Square Garden",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020529",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-14T00:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:10",
+        "name": "Toronto Maple Leafs",
+        "abbrev": "TOR",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
+        "aliases": [
+          "Maple Leafs",
+          "TOR",
+          "Toronto",
+          "Toronto Maple Leafs"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:24",
+        "name": "Anaheim Ducks",
+        "abbrev": "ANA",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
+        "aliases": [
+          "ANA",
+          "Anaheim",
+          "Anaheim Ducks",
+          "Ducks"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Scotiabank Arena",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020530",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-14T01:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:19",
+        "name": "St. Louis Blues",
+        "abbrev": "STL",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
+        "aliases": [
+          "Blues",
+          "STL",
+          "St. Louis",
+          "St. Louis Blues"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:14",
+        "name": "Tampa Bay Lightning",
+        "abbrev": "TBL",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
+        "aliases": [
+          "Lightning",
+          "TBL",
+          "Tampa Bay",
+          "Tampa Bay Lightning"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Enterprise Center",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
     }
   ],
   "stories": [
@@ -11549,220 +10618,6 @@
       ],
       "poster": "https://watch-wrestling.eu/wp-content/uploads/2024/05/Marigold-wrestling.jpg",
       "source_url": "https://watch-wrestling.eu/marigold-true-victory2026-11-30-2026/6e0bd8752436984d0fa2148ba4f4736d"
-    },
-    {
-      "id": "ww:dc41f2be3ddb0811035d1eabdaaf3f21",
-      "title": "TJPW Chika Nanase Homecoming Show Thank You Sakai I m Back Sakai 11/29/2026",
-      "date": "2026-11-29",
-      "replay_url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/2/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/2/1",
-          "label": "OK.ru HD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/1",
-          "label": "Other Hosts \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/2",
-          "label": "Other Hosts \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/3/3",
-          "label": "Other Hosts \u2014 NetU (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/1/1",
-          "label": "Dailymotion HD \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-29-2026/select-post-1/1/2",
-          "label": "Dailymotion HD \u2014 Part 2",
-          "part": true,
-          "live": false
-        }
-      ],
-      "poster": "",
-      "source_url": "https://watch-wrestling.eu/tjpw-chika-nanase-homecoming-show-thank-you-sakai-i-m-back-sakai-11-29-2026/dc41f2be3ddb0811035d1eabdaaf3f21"
-    },
-    {
-      "id": "ww:2d41582892fe21750d1e1b5df04ce78c",
-      "title": "Jersey Championship Wrestling: Series of Survivals 2026 11/29/2026",
-      "date": "2026-11-29",
-      "replay_url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/2/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/2/1",
-          "label": "OK.ru HD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/3/1",
-          "label": "Other Hosts \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/3/2",
-          "label": "Other Hosts \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/3/3",
-          "label": "Other Hosts \u2014 NetU (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/1/1",
-          "label": "Dailymotion HD \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/swohsydni/11-29-2026/select-post-1/1/2",
-          "label": "Dailymotion HD \u2014 Part 2",
-          "part": true,
-          "live": false
-        }
-      ],
-      "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/09/Watch-GCW-Wrestling-Full-Show-Online.jpg",
-      "source_url": "https://watch-wrestling.eu/jersey-championship-wrestling-series-of-survivals-2026-11-29-2026/2d41582892fe21750d1e1b5df04ce78c"
-    },
-    {
-      "id": "ww:6780409c47b64a49525b66072a35dfa9",
-      "title": "NJPW WORLD TAG LEAGUE 2026 Aomori Aomori Martial Arts Hall 11/29/2026",
-      "date": "2026-11-29",
-      "replay_url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/2/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/2/1",
-          "label": "OK.ru FHD (English) \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/3/1",
-          "label": "Other Hosts (English) \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/3/2",
-          "label": "Other Hosts (English) \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/3/3",
-          "label": "Other Hosts (English) \u2014 NetU (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/5/1",
-          "label": "OK.ru FHD (Japanese) \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/6/1",
-          "label": "Other Hosts (Japanese) \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/6/2",
-          "label": "Other Hosts (Japanese) \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/1/1",
-          "label": "Dailymotion FHD (English) \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/1/2",
-          "label": "Dailymotion FHD (English) \u2014 Part 2",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/4/1",
-          "label": "Dailymotion FHD (Japanese) \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wpjn/11-29-2026/select-post-1/4/2",
-          "label": "Dailymotion FHD (Japanese) \u2014 Part 2",
-          "part": true,
-          "live": false
-        }
-      ],
-      "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/10/Watch-NJPW-Full-Show-Online.jpg",
-      "source_url": "https://watch-wrestling.eu/njpw-world-tag-league-2026-aomori-aomori-martial-arts-hall-11-29-2026/6780409c47b64a49525b66072a35dfa9"
-    },
-    {
-      "id": "ww:2f56e6c77b97c3c36eadb76e5e30c456",
-      "title": "DDT BE AMBITIOUS 2026 ~Late Autumn Showdown~ 11/29/2026",
-      "date": "2026-11-29",
-      "replay_url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/2/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/2/1",
-          "label": "OK.ru HD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/3/1",
-          "label": "Other Hosts \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/3/2",
-          "label": "Other Hosts \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/3/3",
-          "label": "Other Hosts \u2014 NetU (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/1/1",
-          "label": "Dailymotion HD \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/userorup/11-29-2026/select-post-1/1/2",
-          "label": "Dailymotion HD \u2014 Part 2",
-          "part": true,
-          "live": false
-        }
-      ],
-      "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/04/Watch-DDT-Pro-wrestling-Full-Show-Online.jpg",
-      "source_url": "https://watch-wrestling.eu/ddt-be-ambitious-2026-late-autumn-showdown-11-29-2026/2f56e6c77b97c3c36eadb76e5e30c456"
     }
   ],
   "replays": [
@@ -11873,42 +10728,6 @@
       ],
       "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/12/Watch-UFC-Fight-Night-Full-Show-online.jpg",
       "source_url": "https://watch-wrestling.eu/ufc-fight-night-adesanya-vs-kopylov-12-5-2026/"
-    },
-    {
-      "id": "ffr:746",
-      "title": "Agit Kabayel vs. Nelson Hysa - Full Fight Replay - November 28, 2026 Boxing",
-      "date": "2026-11-28",
-      "sport": "boxing",
-      "competition": "Boxing",
-      "replay_url": "https://ok.ru/videoembed/17077479672492",
-      "replay_candidates": [
-        {
-          "url": "https://ok.ru/videoembed/17077479672492",
-          "label": "OK.ru",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://ok.ru/videoembed/17077479934636",
-          "label": "OK.ru",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://ok.ru/videoembed/17077479869100",
-          "label": "OK.ru",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://ok.ru/videoembed/17077479803564",
-          "label": "OK.ru",
-          "part": false,
-          "live": false
-        }
-      ],
-      "poster": "https://fullfightreplays.com/_pu/7/46385096.jpg",
-      "source_url": "https://fullfightreplays.com/agit-kabayel-vs-nelson-hysa-full-fight-replay-november-28-2026-boxing"
     }
   ],
   "trackers": []
