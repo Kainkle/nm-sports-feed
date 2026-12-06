@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T02:38:48.926168+00:00",
+  "generated_utc": "2026-12-06T02:48:57.599564+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401878749",
@@ -3836,7 +3836,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-06T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:9",
         "name": "Ottawa Senators",
@@ -3866,7 +3866,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Canadian Tire Centre",
       "detail": "",
       "game_number": 1,
@@ -3882,7 +3882,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-06T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:3",
         "name": "New York Rangers",
@@ -3912,7 +3912,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Madison Square Garden",
       "detail": "",
       "game_number": 1,
@@ -3958,7 +3958,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Lenovo Center",
       "detail": "",
       "game_number": 1,
@@ -3974,7 +3974,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-06T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:54",
         "name": "Vegas Golden Knights",
@@ -4004,7 +4004,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "T-Mobile Arena",
       "detail": "",
       "game_number": 1,
@@ -4052,7 +4052,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Little Caesars Arena",
-      "detail": "7:51 - 4th Quarter",
+      "detail": "3:52 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4066,7 +4066,7 @@
       "competition_id": "usa.1",
       "competition_name": "MLS",
       "start_utc": "2026-12-06T00:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:189",
         "name": "New England Revolution",
@@ -4094,9 +4094,9 @@
         "color": "000000"
       },
       "source": "espn:soccer/usa.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Gillette Stadium",
-      "detail": "90'+4'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4221,9 +4221,9 @@
         "color": "2774ae"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Lucas Oil Stadium",
-      "detail": "0:28 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4266,9 +4266,9 @@
         "color": "068f33"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Alamodome",
-      "detail": "0:24 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
