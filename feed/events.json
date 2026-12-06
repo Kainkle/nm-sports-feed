@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T04:40:29.773882+00:00",
+  "generated_utc": "2026-12-06T04:50:39.270706+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401878749",
@@ -4187,6 +4187,51 @@
       "card": ""
     },
     {
+      "event_id": "espn:football:401869532",
+      "sport": "football",
+      "competition_id": "ncaaf",
+      "competition_name": "College Football",
+      "start_utc": "2026-12-06T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:2636",
+        "name": "UTSA Roadrunners",
+        "abbrev": "UTSA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "logo_dark": null,
+        "aliases": [
+          "Roadrunners",
+          "UTSA",
+          "UTSA Roadrunners"
+        ],
+        "color": "0c2340"
+      },
+      "away": {
+        "id": "espn:249",
+        "name": "North Texas Mean Green",
+        "abbrev": "UNT",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+        "logo_dark": null,
+        "aliases": [
+          "Mean Green",
+          "North Texas",
+          "North Texas Mean Green",
+          "UNT"
+        ],
+        "color": "068f33"
+      },
+      "source": "espn:football/college-football",
+      "source_status": "in/In Progress",
+      "venue": "Alamodome",
+      "detail": "0:09 - 4th Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:football:401869534",
       "sport": "football",
       "competition_id": "ncaaf",
@@ -4224,51 +4269,6 @@
       "source_status": "post/Final",
       "venue": "Lucas Oil Stadium",
       "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401869532",
-      "sport": "football",
-      "competition_id": "ncaaf",
-      "competition_name": "College Football",
-      "start_utc": "2026-12-06T01:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:2636",
-        "name": "UTSA Roadrunners",
-        "abbrev": "UTSA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "logo_dark": null,
-        "aliases": [
-          "Roadrunners",
-          "UTSA",
-          "UTSA Roadrunners"
-        ],
-        "color": "0c2340"
-      },
-      "away": {
-        "id": "espn:249",
-        "name": "North Texas Mean Green",
-        "abbrev": "UNT",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
-        "logo_dark": null,
-        "aliases": [
-          "Mean Green",
-          "North Texas",
-          "North Texas Mean Green",
-          "UNT"
-        ],
-        "color": "068f33"
-      },
-      "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
-      "venue": "Alamodome",
-      "detail": "1:56 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4404,9 +4404,9 @@
         "color": "5d76a9"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Moda Center",
-      "detail": "3:32 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4420,7 +4420,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-06T04:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:26",
         "name": "UCLA Bruins",
@@ -4449,9 +4449,9 @@
         "color": "041e42"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Honda Center",
-      "detail": "Sat, December 5th at 11:30 PM EST",
+      "detail": "16:42 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9226,7 +9226,7 @@
       "headline": "Tatum, Pritchard combine for 50 as Celtics move on in NBA Cup",
       "summary": "Jayson Tatum and Payton Pritchard combined to score 50 points to help the Celtics beat the Pistons and advance to the NBA Cup semifinals.",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/133e778e-7594-46df-9846-c4a0d5a2a318/133e778e-7594-46df-9846-c4a0d5a2a318.jpg",
-      "published_utc": "2026-12-06T04:19:08Z",
+      "published_utc": "2026-12-06T04:39:59Z",
       "competition_id": "nba",
       "competition_name": "NBA",
       "byline": "",
