@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T21:13:32.273604+00:00",
+  "generated_utc": "2026-12-06T21:23:43.802851+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401878749",
@@ -5019,104 +5019,12 @@
       "card": ""
     },
     {
-      "event_id": "espn:football:401873098",
-      "sport": "football",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "start_utc": "2026-12-06T18:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:1",
-        "name": "Atlanta Falcons",
-        "abbrev": "ATL",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-        "logo_dark": null,
-        "aliases": [
-          "ATL",
-          "Atlanta",
-          "Atlanta Falcons",
-          "Falcons"
-        ],
-        "color": "a71930"
-      },
-      "away": {
-        "id": "espn:8",
-        "name": "Detroit Lions",
-        "abbrev": "DET",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-        "logo_dark": null,
-        "aliases": [
-          "DET",
-          "Detroit",
-          "Detroit Lions",
-          "Lions"
-        ],
-        "color": "0076b6"
-      },
-      "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
-      "venue": "Mercedes-Benz Stadium",
-      "detail": "0:37 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401873100",
-      "sport": "football",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "start_utc": "2026-12-06T18:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:3",
-        "name": "Chicago Bears",
-        "abbrev": "CHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bears",
-          "CHI",
-          "Chicago",
-          "Chicago Bears"
-        ],
-        "color": "0b1c3a"
-      },
-      "away": {
-        "id": "espn:30",
-        "name": "Jacksonville Jaguars",
-        "abbrev": "JAX",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-        "logo_dark": null,
-        "aliases": [
-          "JAX",
-          "Jacksonville",
-          "Jacksonville Jaguars",
-          "Jaguars"
-        ],
-        "color": "007487"
-      },
-      "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
-      "venue": "Soldier Field",
-      "detail": "1:44 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:football:401873097",
       "sport": "football",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-06T18:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:5",
         "name": "Cleveland Browns",
@@ -5146,9 +5054,9 @@
         "color": "fb4f14"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Huntington Bank Field",
-      "detail": "4:05 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5157,89 +5065,89 @@
       "card": ""
     },
     {
-      "event_id": "espn:football:401873099",
-      "sport": "football",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "start_utc": "2026-12-06T18:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:18",
-        "name": "New Orleans Saints",
-        "abbrev": "NO",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-        "logo_dark": null,
-        "aliases": [
-          "NO",
-          "New Orleans",
-          "New Orleans Saints",
-          "Saints"
-        ],
-        "color": "d3bc8d"
-      },
-      "away": {
-        "id": "espn:9",
-        "name": "Green Bay Packers",
-        "abbrev": "GB",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-        "logo_dark": null,
-        "aliases": [
-          "GB",
-          "Green Bay",
-          "Green Bay Packers",
-          "Packers"
-        ],
-        "color": "204e32"
-      },
-      "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
-      "venue": "Caesars Superdome",
-      "detail": "0:27 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401873095",
+      "event_id": "espn:football:401873098",
       "sport": "football",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-06T18:00Z",
       "status": "final",
       "home": {
-        "id": "espn:19",
-        "name": "New York Giants",
-        "abbrev": "NYG",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "id": "espn:1",
+        "name": "Atlanta Falcons",
+        "abbrev": "ATL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
         "logo_dark": null,
         "aliases": [
-          "Giants",
-          "NYG",
-          "New York",
-          "New York Giants"
+          "ATL",
+          "Atlanta",
+          "Atlanta Falcons",
+          "Falcons"
         ],
-        "color": "003c7f"
+        "color": "a71930"
       },
       "away": {
-        "id": "espn:25",
-        "name": "San Francisco 49ers",
-        "abbrev": "SF",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "id": "espn:8",
+        "name": "Detroit Lions",
+        "abbrev": "DET",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
         "logo_dark": null,
         "aliases": [
-          "49ers",
-          "SF",
-          "San Francisco",
-          "San Francisco 49ers"
+          "DET",
+          "Detroit",
+          "Detroit Lions",
+          "Lions"
         ],
-        "color": "aa0000"
+        "color": "0076b6"
       },
       "source": "espn:football/nfl",
       "source_status": "post/Final",
-      "venue": "MetLife Stadium",
+      "venue": "Mercedes-Benz Stadium",
+      "detail": "Final",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401873100",
+      "sport": "football",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "start_utc": "2026-12-06T18:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:3",
+        "name": "Chicago Bears",
+        "abbrev": "CHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bears",
+          "CHI",
+          "Chicago",
+          "Chicago Bears"
+        ],
+        "color": "0b1c3a"
+      },
+      "away": {
+        "id": "espn:30",
+        "name": "Jacksonville Jaguars",
+        "abbrev": "JAX",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "logo_dark": null,
+        "aliases": [
+          "JAX",
+          "Jacksonville",
+          "Jacksonville Jaguars",
+          "Jaguars"
+        ],
+        "color": "007487"
+      },
+      "source": "espn:football/nfl",
+      "source_status": "post/Final",
+      "venue": "Soldier Field",
       "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
@@ -5295,6 +5203,98 @@
       "card": ""
     },
     {
+      "event_id": "espn:football:401873099",
+      "sport": "football",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "start_utc": "2026-12-06T18:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:18",
+        "name": "New Orleans Saints",
+        "abbrev": "NO",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+        "logo_dark": null,
+        "aliases": [
+          "NO",
+          "New Orleans",
+          "New Orleans Saints",
+          "Saints"
+        ],
+        "color": "d3bc8d"
+      },
+      "away": {
+        "id": "espn:9",
+        "name": "Green Bay Packers",
+        "abbrev": "GB",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+        "logo_dark": null,
+        "aliases": [
+          "GB",
+          "Green Bay",
+          "Green Bay Packers",
+          "Packers"
+        ],
+        "color": "204e32"
+      },
+      "source": "espn:football/nfl",
+      "source_status": "post/Final",
+      "venue": "Caesars Superdome",
+      "detail": "Final",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401873095",
+      "sport": "football",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "start_utc": "2026-12-06T18:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:19",
+        "name": "New York Giants",
+        "abbrev": "NYG",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "logo_dark": null,
+        "aliases": [
+          "Giants",
+          "NYG",
+          "New York",
+          "New York Giants"
+        ],
+        "color": "003c7f"
+      },
+      "away": {
+        "id": "espn:25",
+        "name": "San Francisco 49ers",
+        "abbrev": "SF",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "logo_dark": null,
+        "aliases": [
+          "49ers",
+          "SF",
+          "San Francisco",
+          "San Francisco 49ers"
+        ],
+        "color": "aa0000"
+      },
+      "source": "espn:football/nfl",
+      "source_status": "post/Final",
+      "venue": "MetLife Stadium",
+      "detail": "Final",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:football:401873101",
       "sport": "football",
       "competition_id": "nfl",
@@ -5334,7 +5334,7 @@
       "venue": "Raymond James Stadium",
       "detail": "Final",
       "game_number": 1,
-      "highlight_video_id": "",
+      "highlight_video_id": "lGe23MskN8Y",
       "replay_url": "",
       "replay_candidates": [],
       "replay_poster": "",
@@ -5375,7 +5375,7 @@
       "source": "espn:soccer/ita.1",
       "source_status": "in/Second Half",
       "venue": "San Siro",
-      "detail": "70'",
+      "detail": "80'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5465,7 +5465,7 @@
       "source": "espn:soccer/esp.1",
       "source_status": "in/Second Half",
       "venue": "Riyadh Air Metropolitano",
-      "detail": "50'",
+      "detail": "60'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5511,7 +5511,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "9:34 - 2nd Quarter",
+      "detail": "6:34 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5555,7 +5555,7 @@
       "source": "espn:soccer/usa.1",
       "source_status": "in/First Half",
       "venue": "Toyota Stadium",
-      "detail": "17'",
+      "detail": "27'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5601,7 +5601,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Empower Field at Mile High",
-      "detail": "9:49 - 1st Quarter",
+      "detail": "5:00 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5647,7 +5647,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "State Farm Stadium",
-      "detail": "9:40 - 1st Quarter",
+      "detail": "6:30 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9222,18 +9222,18 @@
   ],
   "stories": [
     {
-      "story_id": "50679596",
-      "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756518_608x342_16-9.png",
-      "published_utc": "2026-12-06T21:10:48Z",
+      "story_id": "50702100",
+      "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg",
+      "published_utc": "2026-12-06T21:20:12Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Cameron Wolfe",
+      "byline": "NFL Nation",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "link": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
       "stream_url": "",
-      "body": "The calendar has shifted to December, meaning even colder climates across the country and cozier outfits across the NFL.\n\nThe Kansas City Chiefs and Los Angeles Rams kicked off the week as the Chiefs visited a cooler-than-normal Los Angeles as temperatures sat at 65. Chic suits and bundled-up looks were the theme for both teams, but that didn't mean T-shirts were out of the equation.\n\nPotentially rainy and chilly temperatures in some parts of the country Sunday might foreshadow hoodies and jackets as players look to stay dry and warm. Meanwhile, Tampa Bay and Jacksonville are set to see temperatures reach the 80s with Florida's trademark humidity. Regardless of the weather, players always seem to bring out their best fits in the pregame tunnel.\n\nHere are the standout arrivals from Week 13.\n\nSunday's best\nChristian Gonzalez got into the holiday spirit with a festive twist on his game-day attire. The New England Patriots cornerback sported a red-and-navy Toyotathon Christmas sweater layered over a black hoodie, pairing it with gray cargo sweatpants, a black beanie and sneakers adorned with multicolor beads.\n\nRome Odunze paired a red Amiri varsity-style jacket with a crisp white dress shirt, black tie and dark denim. The Chicago Bears receiver added a playful touch to the outfit with a black-and-white cow-print belt.\n\nThursday night drip\n\nChiefs tight end Travis Kelce arrived in a pinstripe suit with a white tank underneath. His teammates Patrick Mahomes and Chris Jones donned similar suits themselves.\n\nMeanwhile, Chiefs running back Kenneth Walker III's look was inspired by Built's marshmallow-and-chocolate protein bar. The fit pairs an ivory ultrasuede and tan shearling jacket with chocolate-brown leather pants."
+      "body": "Welcome to Week 13! After the Kansas City Chiefs beat the Los Angeles Rams on Thursday night, there are 12 more games on Sunday.\n\nWe have exciting matchups between the Chicago Bears (9-2) and Jacksonville Jaguars (8-3), the San Francisco 49ers (10-1) visiting the New York Giants (7-3-1) and the Buffalo Bills (10-1) at the New England Patriots (6-5).\n\nThe day's action will conclude with the Houston Texans (5-6) trying to stay alive in the AFC playoff race when they visit the Pittsburgh Steelers (7-4) on \"Sunday Night Football.\"\n\nHere are the top plays from Sunday, which will be updated throughout the day:\n\nNFL Week 13 highlights"
     },
     {
       "story_id": "50705818",
@@ -9276,6 +9276,20 @@
       "link": "https://www.espn.com/f1/story/_/id/50673287/lando-norris-george-russell-mclaren-abu-dhabi-grand-prix-formula-1",
       "stream_url": "",
       "body": "A postrace time penalty for Lando Norris at the season-ending Abu Dhabi Grand Prix has demoted McLaren to fourth place in the constructors' championship and promoted Red Bull to third.\n\nNorris received the five-second penalty for leaving the track and gaining an advantage while racing against Mercedes' George Russell on the penultimate lap, dropping him from fourth at the finish to fifth in the final classification.\n\nWith the two lost points as a result of the penalty, defending champions McLaren slipped one point behind Red Bull in the final constructors' standings.\n\nThe two teams entered the final grand prix of the season level on points, creating a single race shootout in Abu Dhabi worth $9 million (\u00a36.9m) in prize money.\n\nMax Verstappen's victory in Abu Dhabi, along with teammate Isack Hadjar's eighth-place finish, brought Red Bull's total points for the evening to 29, while McLaren crossed the line with 30 points after Oscar Piastri took second and Norris finished fourth.\n\nHowever, nearly three hours after the race, the stewards announced their decision, dropping Norris behind Russell to fifth place.\n\nThe incident in question occurred on the penultimate lap of the grand prix, when Russell got his car alongside Norris on the inside of Turn 6 and claimed the position at the apex.\n\nSensing a collision, Norris drove beyond the white lines on the exit of the corner, meaning he skipped the inside of Turn 7 and retained the position on the following straight.\n\nOn the final lap, Russell attempted the move again at Turn 6, this time with Norris conceding the position initially, only to repass the Mercedes into Turn 9 and hold fourth place until the checkered flag.\n\nThe stewards heard from Russell, Norris and representative from both teams after the race before deciding Norris should have given the position back to Russell on the penultimate lap.\n\nAccording to the stewards, Norris said he left the track \"to avoid a collision\" and that the move was taken \"in view of the constructors' championship.\"\n\n- Abu Dhabi Grand Prix: Max Verstappen pips Oscar Piastri to win season-finale\n\n- Max Verstappen fulfills promise to win Abu Dhabi GP to honour late uncle\n\n- Max Verstappen's Abu Dhabi win makes clear: He's the man to beat in F1 in 2027\n\nWhile the stewards accepted Norris' reasoning, they noted that he rejoined 1.1 seconds ahead of Russell and also asked his team over the radio whether he should give the position back.\n\nThe stewards said Norris allowed Russell to close the gap to within 0.3 seconds over the next seven corners, but should have given the position back.\n\n\"Notwithstanding that the driver of Car 1 [Norris] reduced the gap from 1.1 seconds to 0.3 seconds over the next seven corners, the fact remains that a legitimate overtake was executed by Car 63 [Russell] and therefore Car 63 would have been in front of Car 1 had Car 1 not left the track,\" a stewards' statement said.\n\n\"Unfortunately, this means that the driver of Car 1 left the track, rejoined [safely] but in doing so, gained a lasting advantage.\n\n\"We understand that the driver of Car 1 felt he needed to leave the track in order to avoid a collision but as has been advised this year, a driver who leaves the track whilst defending, should generally concede the position.\n\n\"Therefore in this case, a breach of the regulations has occurred. The standard penalty is mitigated to 5 seconds in view of the fact that the driver of Car 1 did attempt to give back part of the advantage he had gained [i.e. the time advantage] but not the position advantage.\"\n\n\"It was a very long day that saw us secure third place in the Constructors' Championship on the track -- which was our goal for this weekend -- but that result was ultimately overshadowed by a decision from the Stewards that penalised Lando with a five-second penalty, causing him to drop one position in the final standings,\" Andrea Stella, McLaren principal, said.\n\n\"The team disagrees with the decision made by the Stewards this evening and will evaluate, within the time limits set forth in the Regulations, the possibility of requesting the Right of Review.\""
+    },
+    {
+      "story_id": "50700967",
+      "headline": "Looking back at the 20 biggest storylines of the 2026 AFL season",
+      "summary": "From off-field scandals and blockbuster player moves to extraordinary finals and a premiership triumph for the ages, the 2026 AFL season had it all.",
+      "image": "https://a.espncdn.com/photo/2026/0926/r1721957_1296x729_16-9.jpg",
+      "published_utc": "2026-12-06T19:41:33Z",
+      "competition_id": "afl",
+      "competition_name": "AFL",
+      "byline": "Rohan Connolly",
+      "source": "ESPN",
+      "link": "https://www.espn.com/afl/story/_/id/50700967/afl-2026-biggest-sorylines-lions-swans-butters",
+      "stream_url": "",
+      "body": "From off-field scandals and blockbuster player moves to extraordinary finals and a premiership triumph for the ages, the 2026 AFL season had it all.\n\nHere are the 20 biggest and most compelling storylines of the year:\n\n20. Kylie gives Grand Final day some star power\nAfter the debate surrounding Snoop Dogg's appearance in 2025, the AFL's choice of Kylie Minogue as its 2026 Grand Final entertainment seemed a considerably safer bet. And the Melbourne-born superstar didn't disappoint. With the rain easing at the MCG, Kylie delivered a spectacular 20-minute performance featuring a succession of hits, elaborate choreography, costume changes and enough pyrotechnics to satisfy even the most demanding production team. From 'Love at First Sight' to 'Can't Get You Out of My Head', it was a celebration of a remarkable pop career and a fitting homecoming for one of Australia's most successful entertainers. Grand Final entertainment has sometimes been a source of embarrassment for the AFL. Not this time. Kylie delivered the sort of polished, colourful spectacle the occasion deserves, before the football itself somehow managed to eclipse even that.\n\n19. Another Showdown, another extraordinary finish\nIf there's one fixture on the AFL calendar which consistently delivers more than its fair share of spite, passion and pure theatre, it's the Adelaide Showdown. And the 59th instalment in round eight was an absolute beauty. Adelaide appeared in control for much of the contest before Port Adelaide surged 21 points clear early in the final term, seemingly on its way to a famous victory. But the Crows refused to surrender, and with barely 10 seconds remaining, Brayden Cook kicked the winning goal to secure a remarkable 76-75 triumph. Sam Berry was immense with 29 disposals and an extraordinary 19 tackles, earning the Showdown Medal. It wasn't always pretty football, particularly in a scrappy first half, but who cares? With more than 53,000 fans riding every bump, tackle and momentum shift, this was another compelling advertisement for one of the game's great rivalries.\n\n18. Melbourne and Fremantle turn on a 34-goal spectacular\nFor all the tactical sophistication of modern football, sometimes there's nothing quite like two good teams simply going at each other, attacking relentlessly and leaving the defensive strategists reaching for the headache tablets. That's precisely what Melbourne and Fremantle served up at the MCG in round 22. The Dockers arrived as premiership favourites, but the Demons were determined to demonstrate their own September credentials, and the result was one of the most entertaining games of the season. Twenty-one goals were kicked in a breathtaking first half, and the intensity barely relented thereafter. Fremantle led at the final change, but Melbourne kicked five last-quarter goals to prevail 17.11 (113) to 17.7 (109). Thirty-four goals, 222 points and a four-point margin. Proof, if it were needed, that high-scoring football and genuine tension are hardly mutually exclusive.\n\n17. Josh Sinn's costly betting mistake\nIn an era when football and gambling advertising seem almost inseparable, the AFL's strict prohibition on players betting on matches remains one of its clearest integrity rules. Port Adelaide's Josh Sinn discovered the consequences of breaching it in November, receiving a six-match suspension after an investigation revealed he had placed four bets totalling $195 on AFL games, including one involving his own club. All four bets lost, and the league found no evidence he had used inside information. Sinn, who had not played during 2026 because of injury, admitted the breaches and apologised. But the punishment was substantial, ruling him out of the first six AFL rounds of 2027. The episode again highlighted the tension between the game's enormous commercial relationship with wagering companies and its entirely justified insistence that players themselves stay well clear.\n\n16. Easter Monday serves up another Hawthorn-Geelong classic\nSome rivalries just keep delivering, and the modern-day hostility between Hawthorn and Geelong has produced more than its share of unforgettable contests. Their Easter Monday meeting in 2026 was another worthy addition to the collection. In a pulsating affair at the MCG, the lead changed hands five times in the final 40 minutes before veteran Hawk Jack Gunston became the unlikely hero. Having kicked three goals earlier in the afternoon, Gunston appeared to have suffered a hamstring injury, yet returned to the field and ultimately scrambled through the decisive behind in the dying seconds to give Hawthorn a 92-91 victory. It was a magnificent contest between two clubs whose mutual dislike has provided football followers with nearly two decades of compelling theatre. And another reminder that when these two meet, the ladder positions and form lines often count for precious little.\n\n15. Twice in a season? The extraordinary Hawthorn-Collingwood draws\nYou could watch football for a hundred years and struggle to see anything quite as bizarre as what unfolded between Hawthorn and Collingwood in 2026. In round eight, the Hawks snatched a 93-all draw when Dylan Moore kicked the equalising goal after the final siren, courtesy of a free kick conceded by his namesake, Collingwood skipper Darcy Moore. Remarkable enough. But when the teams met again in round 23, they somehow contrived to finish level once more, this time at 92 points apiece. And who was at the centre of the final drama? Dylan Moore, naturally, whose shot for victory after the siren fell short. Two meetings, two draws, two virtually identical scores, and the same player involved in both extraordinary finishes. It was the first time in VFL/AFL history two clubs had drawn both their encounters in the same season. Sometimes football really does defy belief.\n\n14. Dougie Cochrane goes No.1 in the draft\nThe 2026 national draft provided another reminder of just how complicated the AFL's talent acquisition system has become. Essendon held the first selection but used it to bid on Port Adelaide Next Generation Academy prospect Dougie Cochrane, forcing the Power to match and secure the highly rated youngster as the first No.1 selection in their history. It was an enormous moment for Cochrane and Port, but hardly the end of the first-round intrigue. Sydney subsequently stunned Brisbane with a successful bid on Lions academy prospect Caylen Murray, the reigning premiers unable to muster sufficient points to match. For all the debate about academy concessions, father-son selections and draft integrity, the night's events illustrated the increasingly complex business of recruiting elite young footballers. The draft might still be about hope, but the process has become anything but straightforward.\n\n13. John Longmire joins Essendon's rebuild\nEssendon has made no shortage of big announcements over the past two decades, but the appointment of John Longmire as General Manager of Performance was one which genuinely carried some weight. After 14 seasons coaching Sydney, including the 2012 premiership and four further Grand Final appearances, Longmire brought a wealth of experience and a proven understanding of successful football environments to a club which has conspicuously lacked both sustained success and stability. His role is to oversee key elements of the football program while providing guidance and support to new senior coach Mark McVeigh. The challenge, of course, is translating that expertise into tangible improvement at a club which has become synonymous with unfulfilled expectations. Essendon supporters have heard plenty of promises before. This time, at least, the Bombers have recruited someone with an impressive record of delivering on them.\n\nWATCH: Ranking the most miserable AFL fanbases since 2000\n\n12. The troubling Elijah Hollands incident\nThere were few more confronting moments in the 2026 season than the events involving Carlton's Elijah Hollands during the Blues' Round 6 clash with Collingwood. Hollands experienced an acute mental health episode during the game, but remained on the field longer than he should have, prompting an AFL investigation into Carlton's handling of the situation. The league subsequently fined the Blues $75,000, finding that sufficient warning signs existed for the player to have been removed earlier. Hollands spent much of the remainder of the season on personal leave before being delisted in September. Beyond the immediate circumstances, the episode exposed a significant gap in football's welfare systems. The AFL has spent years refining its response to physical injuries, particularly concussion. This was a sobering reminder that mental health emergencies demand equally clear protocols, and that player welfare must always take precedence over the result of a football match.\n\n11. Nick Daicos finally gets his Brownlow\nIt had seemed almost inevitable from the moment Nick Daicos burst onto the AFL scene that a Brownlow Medal would eventually come his way. In 2026, the Collingwood superstar finally claimed one, and did so in extraordinary fashion. After three successive podium finishes, Daicos polled a record 47 votes, finishing 11 clear of Geelong's Bailey Smith and adding the game's most prestigious individual award to his already formidable collection of honours. Averaging nearly 35 disposals and leading the competition in score involvements, he was a model of both consistency and brilliance. Remarkably, he was still only in his fifth AFL season. For all the hype which accompanied his arrival, Daicos has somehow managed to exceed expectations. The only real question now is just how many Brownlows, and how many other records, might be within his reach.\n\n10. Chris Fagan's remarkable Carlton switch\nIf guiding Brisbane to three successive premierships wasn't quite enough to secure Chris Fagan's place in football history, his next move certainly added another intriguing chapter. Just days after completing the Lions' extraordinary hat-trick, the 65-year-old stepped away from senior coaching, leaving Brisbane at the absolute pinnacle of the game. Then came the surprise: a move to Carlton as director of coaching, working alongside newly appointed senior coach Josh Fraser. For the Blues, it was an impressive acquisition of experience and football intelligence at a time when the club was attempting to turn a dramatic revival into something sustainable. And for Fagan? An opportunity to remain intimately involved in the game without the relentless demands of senior coaching. After a decade transforming Brisbane, his next challenge is helping restore another famous club's fortunes.\n\n9. Lachie Neale's year of personal and professional upheaval\nFew footballers could have imagined a year quite like the one Lachie Neale experienced in 2026. The dual Brownlow medallist's marriage breakdown became a very public saga before the season had even begun, prompting his resignation as Brisbane co-captain and generating an extraordinary amount of scrutiny of his private life. Yet amid all the upheaval, Neale continued to produce quality football, helping the Lions complete a remarkable premiership three-peat. And there was another twist still to come. After eight seasons in Brisbane, Neale confirmed his departure for Collingwood as an unrestricted free agent, a decision which had been the subject of considerable speculation throughout the year. It was an extraordinary intersection of personal turmoil, professional achievement and football's increasingly insatiable appetite for stories beyond the boundary line.\n\n8. The great Zak Butters decision\nFew players have generated quite the same level of speculation about their football future as Zak Butters did in 2026. The Port Adelaide superstar's impending free agency became one of the season's longest-running sagas, with Geelong and the Western Bulldogs emerging as the principal contenders for his signature. Ultimately, it was the Bulldogs who won the race, securing the commitment of one of the competition's most dynamic midfielders. For Port, losing a player of Butters' quality was an enormous blow, whatever the compensation. For the Dogs, already boasting an enviable collection of midfield talent, it was a statement of intent. And for the broader competition, another reminder that even the biggest stars are no longer necessarily tied to the clubs which developed them. Loyalty still matters in football, but increasingly, so does opportunity.\n\n7. Carlton's astonishing resurrection\nAt 1-8, with Michael Voss gone and another season seemingly headed for the scrapheap, Carlton looked a club in familiar crisis. The Blues had lost key players over the previous off-season, their football was uninspiring, and the optimism generated by their 2023 preliminary final appearance seemed a distant memory. Enter Josh Fraser. The former Collingwood ruckman transformed Carlton's fortunes with a more controlled, possession-based game style and some astute positional changes. Suddenly, the Blues were winning regularly, eventually claiming 12 of their next 15 matches and defeating Melbourne in the wildcard final to reach September's main event. Fraser deservedly secured the senior coaching job permanently. The revival was one of the most remarkable mid-season transformations in recent memory, and another reminder that sometimes the difference between a struggling football team and a successful one is not necessarily personnel, but how those personnel are used.\n\n6. Wildcard finals arrive -- and deliver\nThe AFL has never been particularly reluctant to tinker with its competition, and 2026 saw one of its more significant changes with the introduction of wildcard finals. Instead of the traditional top eight progressing directly to September, teams finishing seventh to 10th were given an additional sudden-death hurdle. Predictably, the concept had its detractors (and this writer admittedly was one of the most vocal), with concerns about rewarding mediocrity and further diluting the significance of the home-and-away season. But as a spectacle, the inaugural weekend was difficult to fault. More than 81,000 watched the Western Bulldogs edge Collingwood by three points in a thriller, before a remarkable crowd of 91,733 saw Carlton defeat Melbourne by 19 points. Whether the wildcard system ultimately improves the competition is a debate worth having. But as far as the AFL's obsession with maximising September drama goes, it was an immediate success.\n\n5. Geelong's disturbing concussion controversy\nFor a competition still grappling with the long-term consequences of concussion, the revelations surrounding Geelong defender Jake Kolodjashnij were deeply troubling. The Cats had included a waiver in his 2024 contract under which the premiership player accepted responsibility for potential future brain trauma, without the AFL or Players' Association being informed. When the arrangement became public in August, the fallout was considerable. Geelong was fined $140,000, and Kolodjashnij, who had suffered multiple concussions during his career, was subsequently medically retired. The episode raised uncomfortable questions about player welfare, informed consent and just how far clubs should be permitted to go when dealing with footballers desperate to continue their careers. At a time when the AFL is under unprecedented scrutiny over concussion, it was precisely the sort of controversy the game could least afford.\n\n4. Wharfie Time becomes nightmare time\nFor most of the season, Fremantle's 'Wharfie Time' was one of football's great feel-good stories. The Dockers had made a habit of storming home over the top of opponents, their supporters embracing the late-game ritual with increasing enthusiasm. And when Patrick Voss put Fremantle 17 points ahead late in the Grand Final, the familiar signal went up. The club's first AFL premiership was seemingly just minutes away. What followed, of course, was almost impossibly cruel. Brisbane kicked four unanswered goals, the Dockers were left shattered, and a celebration of Fremantle's extraordinary finishing power became the backdrop to perhaps the most devastating collapse in Grand Final history. Football can be a brutal business. Rarely has that been illustrated quite so dramatically, or on such a grand stage.\n\n3. Preliminary finals for the ages\nIt's often said preliminary final weekend produces football's purest theatre, and 2026 provided compelling evidence. At the SCG, Sydney looked headed for a Grand Final appearance when it led Fremantle by as much as 28 points during the third quarter. Instead, the Dockers produced another astonishing comeback, with Mason Cox reprising his reputation as a September match-winner to help secure a 12-point victory. The following day, Brisbane and Hawthorn staged a magnificent shootout at the MCG, the Lions prevailing 131-122 in a contest featuring 39 goals and some breathtaking attacking football. Two matches, two extraordinary spectacles, and a combined winning margin of just 21 points. The preliminary finals were a wonderful advertisement for everything Australian football can be at its best: fiercely contested, unpredictable, high-scoring and utterly absorbing.\n\n2. The Swans' Pullman Five scandal\nSydney had spent much of 2026 looking a genuine premiership contender. Then, almost overnight, its season was turned upside down. Isaac Heeney, Chad Warner, Nick Blakey, James Jordon and Riley Bice were suspended by the club for the remainder of the season following an alleged incident at Melbourne's Pullman Hotel, which also became the subject of a police investigation. Five players, including some of the Swans' most important, suddenly unavailable on the eve of September. Remarkably, Sydney responded by thrashing reigning premier Brisbane by 53 points in its qualifying final, before falling to Fremantle in a preliminary final. Victoria Police subsequently concluded its investigation without laying any criminal charges, an important distinction from the club's disciplinary action. But the affair had already cast a huge shadow over Sydney's season and raised serious questions about player behaviour, club culture and the consequences of off-field controversy.\n\n1. Brisbane's extraordinary three-peat\nThere are premierships, there are great premierships, and then there's what Brisbane managed in 2026. Three flags in succession is rare enough in the modern AFL era. But to complete the hat-trick by overturning a 17-point deficit with less than five minutes remaining in a Grand Final? That's the stuff of football fantasy. The Lions had looked gone against Fremantle, only for four goals in a frantic final burst to transform certain defeat into one of the most remarkable victories in the game's history. Will Ashcroft was magnificent, Logan Morris became an instant Grand Final immortal, and Chris Fagan departed coaching having overseen a dynasty. Brisbane's achievement wasn't merely about talent, either. It was about resilience, belief and an almost ridiculous capacity to find something more when there appeared nothing left to give.\n\nYou can read more of Rohan Connolly's work at FOOTYOLOGY."
     },
     {
       "story_id": "50701117",
@@ -9334,20 +9348,6 @@
       "body": "Well, it was fun while it lasted.\n\nIn the lead-up to baseball's lockout, a free agency frenzy featuring a wave of signings, trades and all-in moves swept across the sport.\n\nWhether it was Tarik Skubal inking the biggest deal for a pitcher in MLB history, the San Diego Padres signing five free agents in a one-hour span or a late rush of signings and trades that just beat the work-stoppage buzzer, there was something for everyone.\n\nSo which teams made out best -- and worst -- in the surge of moves? Which under-the-radar additions will fans fall in love with once baseball returns? And who has the most work to do whenever free agency picks back up again? Our MLB experts dig in.\n\nWhat was your favorite move of the FA frenzy?\n\nBradford Doolittle: I get that this is a basic answer, but there was something utterly defiant about the Mets giving Skubal a $450 million deal. The Mets' balance sheet was already a mess -- at least if you isolate it as a standalone concern apart from the wealth of Steven Cohen. We don't know what the next economic system is going to look like. And New York did, after all, finish in last place in 2026. And yet Cohen echoed the famous reprise (unprintable on a Disney website) from \"Risky Business\" and made his move. Am I a big fan of unbridled wealth? Not especially. But I do like to think that if I had Cohen's resources, this is how I would behave.\n\nKiley McDaniel: I'm intrigued by how the Padres abruptly changed the industry conversation from \"they don't have much money to spend\" to \"Preller is going for it again!\" The declined option on Nick Pivetta earlier in the winter had looked like a very likely pickup and signaled to some that the Pads were conserving money for a quiet summer. They were clearly aware of that, so they sequenced all of their big deals to happen at the same time so as to not tip off the agents for those five players (from five different agencies) that they were about to spend $75 million in 2027 payroll in one day, with over $300 million in guarantees. Then, Pivetta signed a one-year deal worth $10 million with Washington, nullifying the earlier suspicion that San Diego's decision to decline his option was budget-based. I liked the individual moves but loved the big-picture strategy.\n\nBuster Olney: The Cubs' additions of Teruaki Sato and Trevor Rogers. Since the remnants of the 2016 championship team drifted away, the Cubs have rarely been among the most aggressive teams. But in November, they were among the big spenders, allocating more money ($120 million) to a position-player signing than any other team in Sato, who is younger and more dynamic in his athleticism; and they spent the third most for any starting pitcher, in landing Rogers at $120 million. This is the financial neighborhood where the Cubs should permanently reside, and they landed two players who perfectly fit their needs and their ballpark.\n\nDavid Schoenfield: The Twins kind of came out of nowhere to sign Sonny Gray to a two-year deal (although the second year is a player option). For the most part, the bottom third of teams in payroll sat out this first wave of free agency, so this move was an exception to that and gives the Twins an intriguing rotation with Gray, Taj Bradley, Joe Ryan, Pablo Lopez (returning from Tommy John surgery), Dean Kremer, Connor Prielipp and Zebby Matthews. The Twins even signed Bradley to a five-year extension, locking him up through 2031. Gray may be here for just one season, but for 2027 this has a chance to be one of the better rotations in the majors.\n\nWhat was an under-the-radar move you loved?\n\nDoolittle: I think the acquisition of Maikel Garcia by the Seattle Mariners is going to be a huge get for Jerry Dipoto. That team has had so much swing-and-miss over the years and Garcia plugs right in to address that but also upgrade them in every category. Garcia has a lot to prove after a season of nagging soft-tissue injuries that left some fans in Kansas City grumbling -- unfairly, in my book. Seattle is my top choice as baseball's biggest bounce-back team in 2027.\n\nMcDaniel: The Blue Jays adding Kaima Taira. Adrian Morejon got more money and Jazz Chisholm Jr. has more name recognition from the Jays' winter haul, but Taira is one of the more underrated signings this winter. His extreme extension (especially when compared to his 5-foot-8 stature), low arm slot, plus velocity, age, numerous pitch shapes and willingness to tinker with those shapes combine to give him value in a number of roles. He also shows markers for both continued improvement and the skills to stave off decline longer than other pitchers. He may not throw 180 innings in Year 1, but he'll be a solid contributor with a shot to be an impact type.\n\nOlney: Boston's signing of Jake Bauers was among the first major moves of this offseason, so it got a fair amount of attention when it happened, but it's hard to overstate how suited he is for Fenway Park, a place where good left-handed hitters can become great. (Ask David Ortiz about that.) Bauers adds power and on-base percentage to the middle of a lineup that badly needed it, and this might be the unspoken part of the acquisition -- he provides a safety net if Roman Anthony's finger issue continues to prevent him from being elite.\n\nSchoenfield: There were several extensions that got ignored in the flurry of free agent signings, but the Tigers signing Troy Melton to a six-year, $46.5 million deal could prove to be one of the most astute. Melton went 8-5 with a 2.76 ERA in 20 starts in 2026, his 96 mph fastball plays well (85th percentile in fastball run value, via Statcast), and he has a six-pitch repertoire with improving command. The strikeout and whiff rates are below average, so he may never develop into a No. 1-type starter, but the stuff is impressive and he should be really good over this contract if the elbow inflammation that cost him the start of 2026 doesn't flare up into something more serious.\n\nWhat was a move that left you scratching your head?\n\nDoolittle: The flip side of the Garcia deal is the Royals' decision to trade him for what I don't see as impact-level pitchers, then filling the void opened by Garcia's departure by signing Alec Bohm. They could have just kept Garcia and paid a couple of pitchers. I still don't get it.\n\nMcDaniel: The midtier free agents who got multiple years versus the ones who had to settle for one-year deals. I was quite surprised that Evan Phillips, JoJo Romero, Bryan Abreu, Dustin May and Patrick Sandoval got three-year deals while most of the other players I had projected near them on talent got one-year deals. Similarly, David Peterson, Alec Bohm and Nick Martinez got two years when I thought they'd get one, while a number of talented pitchers had to settle for one-year deals: Pivetta, Hiromi Itoh, Mike Soroka and Kris Bubic, whom I thought would all get multiyear deals.\n\nSome of these may have been a player choosing a one-year deal to prove health (based on medicals teams saw but I didn't) or hit the market again after a make-good season, but it goes to prove yet again that the free agent market is a mysterious thing that's basically impossible even for plugged-in execs to predict.\n\nOlney: The Orioles had a choice: They could do what it takes to retain Trevor Rogers, a player they know and helped to excel, or they could pay comparable money to a pitcher who struggled in his transition to a new team last spring, Freddy Peralta. And they took the latter path, for comparable money -- signing Rogers cost $120 million, Peralta $125 million.\n\nRogers is younger and had success in Camden Yards, whereas Peralta rebounded only after he was traded to the Rays and worked his home games in pitcher-friendly Tropicana Field. Sure, the Orioles will get draft compensation for Rogers, but maybe it would've been better to just pay -- even overpay -- the guy you know? Based on the results, can there be any real confidence that Baltimore will cash in substantively on that extra draft capital?\n\nSchoenfield: I'll double down on the Dustin May contract and the Royals trading away Maikel Garcia, but let's go with the Cubs giving Teruaki Sato a six-year, $120 million deal. Sato is similar in a lot of ways to Munetaka Murakami, who a year ago had to settle for a two-year, $34 million contract from the White Sox.\n\nDid Murakami's performance after moving over from the Japanese league warrant more confidence in Sato? Murakami, despite hitting .207, still ended up with an .825 OPS and 130 OPS+. But he also slumped big time in the second half, hitting .156 the final two months. Sato doesn't walk as much as Murakami and doesn't quite have the same raw power, so he'll have to hit for a higher average to produce the level of offense a $120 million contract demands. He will also be shoehorned into the outfield, where he hasn't played much, or a DH role, but that's a lot of money for a DH who may or may not put up big numbers.\n\nWhich team had the best start to the offseason before the lockout?\n\nDoolittle: Toronto has improved its baseline in my projections from its end-of-season roster more than any other team. The Blue Jays still need more offense, but I like their addition of Jazz Chisholm Jr. the longer I think about it. And I love the new back-of-the-bullpen dynamic with Louis Varland and Adrian Morejon.\n\nMcDaniel: I liked the triumvirate of big-ticket talent the Blue Jays added (Chisholm, Morejon, and Taira). The Yankees did well with reasonable deals for David Bednar, Luis Arraez, Jonathan Loaisiga, and Paul Blackburn. Neither the Jays nor Yankees lost a player who will be hard to replace with further moves. The Twins were very active and did well adding a lot of talent; even if they paid a bit more than I expected, it seemed in line with the market. I also liked the Cubs' and Padres' moves, making big splashes without overextending.\n\nOlney: The Mets might have had the best start to the offseason, adding Skubal and Paul Goldschmidt to their clubhouse mix -- as well as locking down their two dynamic outfielders in Benge and Ewing. But in time, this spending spree might look very different, if the owners win the labor war and implement a hard salary cap. If that happens, the Mets will be boxed in more than other teams by the trio of monster contracts given to Skubal, Juan Soto and Francisco Lindor. More than any other owner, Steve Cohen has reason to hope that the Players Association holds off a salary cap.\n\nSchoenfield: The Mets are the easy choice with Skubal and signing Carson Benge and A.J. Ewing to big extensions, but let's go with the Twins: the Sonny Gray signing, extending Taj Bradley's contract, Ryan Jeffers accepting the qualifying offer, picking up utility infielder Edmundo Sosa, plus a couple of relievers in Steven Okert and Kevin Ginkel. Okert signed for one year and $6 million with a $7.5 million club option. Over the past two seasons, he has a 2.58 ERA and .548 OPS allowed. Adrian Morejon signed for $115 million and has a 2.48 ERA and .514 OPS allowed. Maybe Morejon is a little better ... but $100 million better?\n\nWhich team has the most work to do whenever free agency resumes?\n\nDoolittle: The Pirates are a potential NL wild-card team in my forecasts and yet their offseason is off to a really slow start. They have to fill the void left by free agent Brandon Lowe, perhaps by re-signing Lowe. I don't know how it might fit into the defensive array of what the Pirates have on hand, but a batter with a strong hit tool like Randy Arozarena would be an ideal lineup addition in tandem with a Lowe re-up.\n\nMcDaniel: Other than the Padres, both West divisions have been pretty quiet in free agency. The Astros made the playoffs last year but were swept in two games and had an 81-81 record, which was a few games better than their underlying stats indicated they should've been. Their core is getting older and less durable, and they haven't signed a free agent or made a consequential move while a new leader of baseball ops settles in. Their lineup is still pretty strong, but their pitching staff is basically Hunter Brown, Josh Hader, and the shrugging emoji.\n\nOlney: The Giants were among the teams that stood pat before the lockout began, and will have a lot of work to do after the resumption of business -- perhaps dealing one or more of their most expensive stars. If the Mets have the most to lose with the adoption of the cap-and-floor system, the Giants might have the most to gain because if a salary floor is negotiated, Rafael Devers will look much more attractive to small-market teams compelled to spend. He's owed $215 million over the next seven seasons.\n\nSchoenfield: Three teams didn't sign a major league free agent: the Astros, Mariners and Angels. Long live the AL West, trying hard to entrench itself as the worst division in the majors. The Mariners, at least, made one big trade in acquiring Garcia and a minor one in Jose Caballero.\n\nThe Angels' lack of moves is understandable given the team's sale still needs to be finalized and the club doesn't have a permanent GM. But the Astros? Nothing -- while losing Okert, Bryan Abreu and Enyel De Los Santos, their No. 2, 3 and 4 relievers behind Josh Hader this past season. New GM Randy Flores played it safe as he learns the organization, but maybe he was too cautious during his first month on the job.\n\nWhat is your biggest takeaway from free agency so far?\n\nDoolittle: Good market for the players. I'm sure the timing of the lockout created some pressure on clubs to get things done. But I also think that there was more money to spend than there was surefire future WAR available to spend it on. That's why I suspect that whenever league business resumes, we should see an active trade market.\n\nMcDaniel: Before the last lockout, the free agent market was hot and active, but there was suspicion that wouldn't be the case this time, with the labor war set to be more heated and, more importantly, the free agent market had much less talent than five years ago. I suspected that at most, half of the top 15-20 free agents would sign, but that has not happened, as 14 of the top 16 free agents have signed.\n\nI had big league deal projections for 82 players who signed major league contracts, and they've signed for 18% more guaranteed money than I projected. Often, that was pitchers getting an extra year to entice them to sign before the lockout, but I'm not sure that will carry over to the post-lockout players, as there's a familiar shape to free agent values: The overpays come early; the deals come later.\n\nOlney: Though the players' collective rhetoric about their salary cap stance has been resolute to date, the timing and structure of so many of the deals reflect the uncertainty of what's to come in 2027. Skubal and others signed deals that contained significant signing bonuses, while others backloaded contracts, effectively deferring salary to 2028 and beyond -- and though some players seemed to fare well in their deals, others seemed to rush into agreements for the sake of at least a little bit of certainty about where they will play next.\n\nOn the team side, it has been so interesting to see various clubs make different bets about the possibility of a hard cap. The Mets, Padres and Blue Jays have operated as if they believe at least some of the deals will be allowed into the next CBA terms, while other teams (such as the Phillies, Dodgers, Giants and Yankees) mostly locked down long-term spending, as if to prepare for a hard cap.\n\nSchoenfield: Why do the owners want a salary cap? Because they can't control themselves. Spending more than $2.4 billion in this frenzy -- when Skubal was really the only top-tier free agent -- is either proof that there is PLENTY of money in the sport or that the owners, at least some of them, don't really believe a hard cap is either necessary or likely to happen."
     },
     {
-      "story_id": "50682358",
-      "headline": "Why Swans draftee picked AFL dream over home Olympics",
-      "summary": "Turning down US college scholarships to pursue his Olympic dream in athletics, Sydney draftee Mason McGroder explains his AFL sliding-doors moment.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/dm_261127_AFL_Highlight_Eddey_seals_the_deal_for_the_Kangaroos_20261127_AUS_ONLY/dm_261127_AFL_Highlight_Eddey_seals_the_deal_for_the_Kangaroos_20261127_AUS_ONLY.jpg",
-      "published_utc": "2026-12-04T06:50:40Z",
-      "competition_id": "afl",
-      "competition_name": "AFL",
-      "byline": "AAP",
-      "source": "ESPN",
-      "link": "https://www.espn.com/afl/story/_/id/50682358/afl-sydney-swans-mason-mcgroder-dream-home-olympics",
-      "stream_url": "",
-      "body": "Sydney draftee Mason McGroder says pursuing his AFL dream over Olympic glory boils down to nothing more than a gut feeling.\n\nA junior world medallist in long jump, the 18-year-old had believed in a future at the 2032 Olympics enough to consider moving to the US on a college scholarship.\n\nMcGroder was one of Australia's highly fancied athletics talents and fell short of gold at this year's world under-20 championship in Oregon by just one centimetre.\n\nHe leapt a personal best of 7.96m, adding to the bronze medal he won aged 15 at the 2024 world championships.\n\nCompare that to McGroder's junior career with the Swans academy.\n\nOn paper, the young key defender shines less than his fellow draftees - he has never done a pre-season, and played only seven games last season due to his athletics commitments.\n\nEyeing the 2032 Brisbane Games, McGroder had seemingly settled on Kansas State, and did interviews with the US college.\n\nBut McGroder said the pull of living out his AFL dream couldn't be ignored, especially with strong interest from the Swans.\n\nThe Swans would get their way, selecting McGroder with pick No.61 at this year's draft.\n\n\"The last year has been like a roller-coaster - year 12, all the athletic commitments, and then all the footy commitments as well,\" McGroder said.\n\n\"Just to end off staying at the Swans especially, it means a lot.\n\n\"It was just more a gut feeling. Probably the last three weeks before I had to make that decision, I knew it was going to be footy.\n\n\"I just didn't really want to let go of the athletics because it had been a part of my life for so long.\"\n\nWhile there'll always be an itch to compete at the Olympics, McGroder said his commitment to cracking into coach Dean Cox's best side was \"non-negotiable\".\n\nThe Swans defence will have a new look next season after the departures of Dane Rampe (retired), Nick Blakey (North Melbourne) and Harry Cunningham (Adelaide), and captain Callum Mills (ACL) injured.\n\n\"I knew if I locked down on one of them (football or athletics) that my potential would just like take off,\" McGroder said.\n\n\"It's sort of a non-negotiable. I won't be able to do both for the next two years at least.\n\n\"Whether it's the footy doesn't work out, or it's like an itch that I have, the athletics will always still be there.\n\n\"But at this point I'm just going to take the footy as seriously as I can and try and get the most out of it.\""
-    },
-    {
       "story_id": "50656592",
       "headline": "Sources: Liberty eye Fever coach Stephanie White for head coaching job",
       "summary": "Fever coach Stephanie White has emerged as a candidate for the open Liberty head coaching job, sources told ESPN's Alexa Philippou and Shams Charania.",
@@ -9390,18 +9390,18 @@
       "body": "Ryan Papenhuyzen empathises with Cameron Munster but believes Melbourne must prioritise keeping Harry Grant if the NRL powerhouse can't hold on to both superstars.\n\nMunster on Tuesday rejected an offer from the Storm believed to be for one year with the option of another season, labelling the terms \"disappointing\".\n\nThe Storm are also fighting to keep Grant, and Papenhuyzen was unequivocal when asked on Wednesday who the club should target if salary-cap pressures meant only one of the newly crowned Australian World Cup winners could stay.\n\n\"I went through something similar as Munster where I thought the club had low-balled me,\" the happily retired 2020 premiership-winning hero told AAP.\n\n\"But having my time out of the game now, they've got their reasons for offering those certain amounts and it might not be enough (for Munster).\n\n\"Penrith have done it for years and years. They get to a point where they can't hold their players and they've got a price for their players.\n\n\"So I understand Munster's perspective. He wants to earn as much as he can in his career and he wants to win a premiership, so that probably limits his opportunities.\n\n\"If a club's got money and they're in a premiership window, it's probably a good chance he'll go to that club.\"\n\nAt 28, skipper Grant is four years younger than Munster and more important long-term to the Storm, Papenhuyzen believes.\n\n\"Harry's done a brilliant job in terms of leadership,\" the ex-Clive Churchill Medallist turned caddy said after playing in the Australian PGA Championship pro-am in Sydney.\n\n\"The amount of care he has for everyone in that group and the way he thinks about the game, I feel really sorry for him over the last 12 months (when Melbourne missed the finals) because he's always trying to find new ideas to bring everyone.\n\n\"He's a great leader for that club going forward. I'd hate to see him go because he's a player you want to build a club around and I guess Munster is towards the back end of his career.\n\n\"He had a great World Cup, but World Cups are different to NRL seasons. You've got to lock in for a month with that, and an NRL season's a long time.\"\n\nPressed on who he'd keep as a priority, Papenhuyzen said: \"Harry's probably the one leadership-wise. Just his qualities are really admirable.\n\n\"You know what Munster brings to the game. He gives you confidence standing next to him, knowing what he's going do, but I just think Harry ...\"\n\nWith coach Craig Bellamy confirming he is moving on at the end of 2027, Papenhuyzen also suspects Grant might be a better for the Storm's new mentor, whomever that may be.\n\n\"Harry's really respected and in terms of trying to keep the culture, he's very open-minded too,\" the BMW golf correspondent said.\n\n\"He's open to new ideas, whereas Munster is very much like Bellamy - he's sort of got his way and it's worked for him for so long.\n\n\"Whatever they both decide to do, you can't judge them. It's never a right or wrong decision.\"\n\nPapenhuyzen believes it would be \"awesome\" if Billy Slater succeeded Bellamy, but suspects \"life is too good\" for the Storm legend to be a head NRL coach.\n\n\"I love Jyles. If he went back there, I'd be awfully encouraged of how well they're going to go. They'd probably be my two.\"\n\nBut Papenhuyzen, also open to helping out the new coach, nominated Bellamy's son Aaron as a left-field option.\n\n\"Aaron's awesome with people,\" he said.\n\n\"He's awesome with the wider playing group and he understands that Craig sometimes pushes the boundaries. Aaron's a bit more like Wendy - Craig's, Craig's wife.\n\n\"They're both a bit more more gentle, so you've got that loving, nurturing side and potentially (he could do the job).\n\n\"I do know you just need people around you. We'd be silly to say the coach controls everything.\""
     },
     {
-      "story_id": "50664996",
-      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
-      "published_utc": "2026-12-06T20:34:45Z",
+      "story_id": "50706752",
+      "headline": "Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23",
+      "summary": "\u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873095.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-06T21:14:34Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "ESPN",
+      "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873095",
       "stream_url": "",
-      "body": "It's Bakemas time in Massachusetts.\n\nAnn Michael Maye, the wife of New England Patriots quarterback Drake Maye, has commenced her annual Bakemas tradition. On her TikTok account, Ann Michael posts one delicious holiday recipe each day leading up to Christmas, along with Drake's rating of each finished product.\n\nGiven Ann Michael's baking talent, it's no surprise that Bakemas has become a new tradition among Patriots fans. Here's a look at each of her recipes -- and Drake's ratings -- for the 2026 edition.\n\nDec. 6: Chocolate chip cookies with M&Ms\n\nDrake's rating: N/A\n\nAnn Michael's cookies made it to the Gillette Stadium press box for New England's game against the Buffalo Bills.\n\nDec. 5: Peppermint bark rice krispies treat\n\nDrake's rating: N/A\n\nDec. 4: Raspberry pistachio date bark\n\nDrake's rating: N/A\n\nDec. 3: Red velvet cheesecake brownies\nDrake's rating: N/A\n\nDec. 2: Banana bread\nDrake's rating: Fire, but a \"no\" vote on chocolate chips in banana bread\n\nDec. 1: M&M cookies\nDrake's rating: 9.1"
+      "body": "EAST RUTHERFORD, N.J. -- \u2014 Brock Purdy capped off a whirlwind week by throwing four touchdown passes, and the NFC-best San Francisco 49ers moved to the verge of clinching a playoff spot by defeating the New York Giants 33-23 on Sunday.\n\n\r\nPurdy, who was cleared to play after an ankle injury but was listed as questionable when he didn't fly with the team and traveled coast to coast separately after the birth of his second child, completed 25 of 34 passes for 308 yards with TD throws to Luke Farrell, Christian McCaffrey, George Kittle and Keenan Allen. He even had a couple of scrambles to show the sprained left ankle that sidelined him last weekend was doing much better.\n\n\r\nMcCaffrey ran for 95 yards on 15 carries and caught five passes for 43 yards. Allen had seven receptions for 99 yards as the 49ers (11-1), even without Deebo Samuel, moved the ball down the field with ease for much of the afternoon.\n\n\r\nWhen they stalled in the red zone twice, Eddy Pineiro kicked a pair of field goals to keep New York at arm's length. San Francisco didn't get to J.J. McCarthy like it did last week when it sacked Sam Darnold nine times, but DeForest Buckner hit the quarterback and Ji\u2019Ayir Brown picked him off late to seal a fifth consecutive victory.\n\n\r\nPlaying without injured linebacker Abdul Carter, the Giants (7-4-1) had their winning streak snapped at two, with their defense unable to slow down one of the NFL's top offenses. McCarthy threw touchdown passes to Devin Singletary and Isaiah Likely, James Winston scored on a QB sneak and Malik Nabers could be seen on the sideline expressing his displeasure at not getting thrown the ball on a fourth-down play.\n\n\r\nDespite the loss, John Harbaugh's team did not have its lead atop the NFC East reduced, thanks to Washington's surprising loss at Tennessee.\n\n\r\nGiants' Likely cashes in\r\nLikely bounced back from a rare low-production game at Indianapolis with a performance that burnished his bank account. Reaching 60 catches, 650 yards and eight TDs earned him $250,000 apiece in contract incentives: a $750,000 pay day.\n\n\r\nInjuries\r\n49ers: Safety Malik Mustapha left on the opening drive with a forearm injury. ... Defensive tackle D.J. West was carted off in the second half. With offensive lineman Dominick Puni out because of a knee injury, Austin Pleasants started at right guard.\n\n\r\nGiants: Rookie cornerback Colton Hood left with a concussion.\n\n\r\nUp next\r\n49ers: Host the Los Angeles Chargers next Sunday\n\n\r\nGiants: Visit the defending Super Bowl champion Seattle Seahawks next Sunday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
     },
     {
       "story_id": "50705880",
@@ -9444,6 +9444,20 @@
       "link": "https://www.espn.com/video/clip/_/id/50705153/max-verstappen-emotional-formula-one-win-dedicated-late-family-member",
       "stream_url": "",
       "body": ""
+    },
+    {
+      "story_id": "50682358",
+      "headline": "Why Swans draftee picked AFL dream over home Olympics",
+      "summary": "Turning down US college scholarships to pursue his Olympic dream in athletics, Sydney draftee Mason McGroder explains his AFL sliding-doors moment.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1127/dm_261127_AFL_Highlight_Eddey_seals_the_deal_for_the_Kangaroos_20261127_AUS_ONLY/dm_261127_AFL_Highlight_Eddey_seals_the_deal_for_the_Kangaroos_20261127_AUS_ONLY.jpg",
+      "published_utc": "2026-12-04T06:50:40Z",
+      "competition_id": "afl",
+      "competition_name": "AFL",
+      "byline": "AAP",
+      "source": "ESPN",
+      "link": "https://www.espn.com/afl/story/_/id/50682358/afl-sydney-swans-mason-mcgroder-dream-home-olympics",
+      "stream_url": "",
+      "body": "Sydney draftee Mason McGroder says pursuing his AFL dream over Olympic glory boils down to nothing more than a gut feeling.\n\nA junior world medallist in long jump, the 18-year-old had believed in a future at the 2032 Olympics enough to consider moving to the US on a college scholarship.\n\nMcGroder was one of Australia's highly fancied athletics talents and fell short of gold at this year's world under-20 championship in Oregon by just one centimetre.\n\nHe leapt a personal best of 7.96m, adding to the bronze medal he won aged 15 at the 2024 world championships.\n\nCompare that to McGroder's junior career with the Swans academy.\n\nOn paper, the young key defender shines less than his fellow draftees - he has never done a pre-season, and played only seven games last season due to his athletics commitments.\n\nEyeing the 2032 Brisbane Games, McGroder had seemingly settled on Kansas State, and did interviews with the US college.\n\nBut McGroder said the pull of living out his AFL dream couldn't be ignored, especially with strong interest from the Swans.\n\nThe Swans would get their way, selecting McGroder with pick No.61 at this year's draft.\n\n\"The last year has been like a roller-coaster - year 12, all the athletic commitments, and then all the footy commitments as well,\" McGroder said.\n\n\"Just to end off staying at the Swans especially, it means a lot.\n\n\"It was just more a gut feeling. Probably the last three weeks before I had to make that decision, I knew it was going to be footy.\n\n\"I just didn't really want to let go of the athletics because it had been a part of my life for so long.\"\n\nWhile there'll always be an itch to compete at the Olympics, McGroder said his commitment to cracking into coach Dean Cox's best side was \"non-negotiable\".\n\nThe Swans defence will have a new look next season after the departures of Dane Rampe (retired), Nick Blakey (North Melbourne) and Harry Cunningham (Adelaide), and captain Callum Mills (ACL) injured.\n\n\"I knew if I locked down on one of them (football or athletics) that my potential would just like take off,\" McGroder said.\n\n\"It's sort of a non-negotiable. I won't be able to do both for the next two years at least.\n\n\"Whether it's the footy doesn't work out, or it's like an itch that I have, the athletics will always still be there.\n\n\"But at this point I'm just going to take the footy as seriously as I can and try and get the most out of it.\""
     },
     {
       "story_id": "50700614",
@@ -9502,20 +9516,6 @@
       "body": "The Major League Baseball Players Association will pay players $225,000 if they opt in to the union's stipend program and told them its war chest is large enough to last through the end of the 2028 season, sources told ESPN.\n\nWith MLB locking out the players Wednesday at 12:01 a.m. ET, the union's 38-man executive board voted unanimously to start $15,000 payments in early January -- players are typically paid only during the season -- and continue them Feb. 1 and March 1, sources said. From April through September, players would receive $30,000 a month.\n\nThe rapid move to lay out payments for players illustrates the seriousness with which the current labor battle is accelerating. At no point after the league locked out the players in 2021 -- a work stoppage that lasted 99 days -- did the union move to outline how potentially lost salaries would be covered. The last-minute agreement that year kept a 162-game schedule.\n\nThe lack of progress at the bargaining table over the past six months has the union and league readying for a work stoppage that could cost games -- and potentially last deep into the season. The MLBPA acknowledged as much by deploying the stipend program early in the process, its solidarity paramount as MLB mounts its first pursuit of a salary cap in more than 30 years.\n\nThe league has held firm on its insistence of a cap, citing needs for competitive balance and fan support. The union's opposition -- and contention that the league wants a salary cap to juice franchise values -- has been unwavering. Player leaders gathered this week for meetings and outlined their strategy as they prepare for a negotiation that, with the MLBPA's suggestion it could fund two years of payments, is primed to run long.\n\nThough all 1,200 players in the union are eligible for the stipends, including those without major league service, a significant number who have earned millions during their careers plan not to opt in, sources said. The union reported in its most recent LM-2 financial disclosure in March that it had $415 million in U.S. Treasury securities, cash and other investments at the end of 2025. The stipends are pre-tax. In order to combat potential losses, the league has itself built a war chest considerably larger than the union's -- around $2.25 billion, or nearly $75 million per team.\n\nAfter two days of bargaining in Phoenix that came nowhere close to producing an out-of-nowhere last-minute deal, MLBPA interim executive director Bruce Meyer and MLB commissioner Rob Manfred expressed a desire to return to the bargaining table soon. During the last lockout, the parties did not meet for six weeks and ultimately struck a deal March 10, 2022.\n\nEven with more bargaining ahead, the prospect of an agreement this time looks murkier. One potential inflection point -- pushing back a lucrative national-TV payday in 2028 by a year due to a clause first reported by The Athletic that adds a season to the deal when at least 60 regular-season games are missed -- will not stop the league from continuing its pursuit of a cap-and-floor system, Manfred said Thursday.\n\n\"Anyone who thinks that our bargaining posture is going to be driven by the provision in some of our broadcast agreements that they can be extended for a year, they're making a terrible miscalculation,\" Manfred told \"Mad Dog Unleashed.\" \"The reform that we're trying to achieve with a salary cap and floor is many multiples more important than the TV contract being extended a year.\n\n\"The fact of the matter is, we think our rights are valuable. But to extract the full value of those rights, we need to solve the competitive-balance problem with a salary cap-and-floor system in order to get the value we should get in the next deal.\""
     },
     {
-      "story_id": "50578253",
-      "headline": "Price tag for Tassie's new AFL stadium goes up, again",
-      "summary": "The estimated cost of a new 23,000-seat waterfront venue, set to eventually become the home of the Tasmania Devils, has risen again.",
-      "image": "https://a.espncdn.com/photo/2025/1001/r1553786_1296x729_16-9.jpg",
-      "published_utc": "2026-11-24T04:50:48Z",
-      "competition_id": "afl",
-      "competition_name": "AFL",
-      "byline": "AAP",
-      "source": "ESPN",
-      "link": "https://www.espn.com/afl/story/_/id/50578253/afl-tasmania-stadium-cost-blowout-macquarie-point",
-      "stream_url": "",
-      "body": "Tasmania's new AFL stadium has suffered another cost blowout, causing the premier to break a promise to cap the state's spend as critics fear the end price will be far higher.\n\nThe cost estimate for the 23,000-seat roofed venue at Macquarie Point in Hobart has increased from $1.13 billion to $1.23 billion.\n\nOn top of the figure is $132 million for broader precinct infrastructure, project delivery costs of $183 million and unspecified contingencies, taking the total to $1.54 billion.\n\nPremier Jeremy Rockliff previously pledged to cap Tasmania's contribution to the build at $875 million as part of a deal to get the project through parliament.\n\nBut he conceded on Tuesday the state would have to cover the slated $100 million increase via extra borrowings.\n\n\"The previous cost estimate, which we announced ... some 14 months ago, there's been a lot of water under the bridge since that point,\" Mr Rockliff said.\n\nThe premier confirmed the project wouldn't head back to parliament for the approval of the necessary extra funding, despite previous assurances it would.\n\nThe latest estimate reflects increases in the cost of construction, sustained high oil and materials prices, higher labour costs and its complexity, the state government said.\n\nThe stadium is expected to be ready for the 2031 AFL season and was a condition of the Tasmania Devils being granted a licence to enter into the national competition in 2028.\n\nIt initially had a price tag of $715 million.\n\nMr Rockliff said the state had reached out to the federal government and AFL for extra money on top of their $240 million and $15 million contributions.\n\nAnti-stadium group Our Place Hobart said the new cost estimate failed to take into account other factors, including the interest bill and the exact cost of contingencies.\n\nGreens leader Rosalie Woodruff described the ongoing cost increases as a deep betrayal of Tasmanians.\n\n\"Who knows where the final price for the stadium will end up?\" she said.\n\n\"What we do know is there's been now a fifth major cost blowout and there's not yet a contract price locked in for this massive project.\"\n\nFederal independent MP Andrew Wilkie fears the stadium will end up costing $2 billion.\n\n\"Once you add the cost of the debt over a decade, the total cost to the Tasmanian taxpayer is closer to $3.5 billion,\" he said.\n\nDevils chief executive Brendon Gale said the question of any additional funding from the AFL was a matter for the sport's governing body.\n\n\"The politicians can politic. We'll get on with building our club,\" he said.\n\n\"People have their views and are entitled to them. But based on my experience, people never look back. These types of projects transform cities and states.\"\n\nThe release of updated costs came ahead of schedule after the government bowed to political pressure to make the figures public before the end of the parliamentary year.\n\nIn mid-October, BESIX Watpac was announced as the preferred builder. A final contract is set to be signed by the end of 2026.\n\nBESIX Watpac recently built a 30,000-seat roofed stadium in Christchurch in New Zealand which cost about $540 million.\n\nMr Rockliff said the final contract price for the Hobart stadium was unlikely to differ from the $1.23 billion estimate.\n\nThe stadium has been deeply divisive in Tasmania amid rising state debt, a stretched health system and other under-pressure services.\n\nThe AFL and federal government have been contacted for comment."
-    },
-    {
       "story_id": "50647195",
       "headline": "The four WNBA players who will shape free agency",
       "summary": "When free agency opens in 2027, all eyes will be on Napheesa Collier, Kelsey Plum, Kelsey Mitchell and Jackie Young.",
@@ -9544,18 +9544,18 @@
       "body": ""
     },
     {
-      "story_id": "50675196",
-      "headline": "Fantasy football Week 13 inactives: Who's in and who's out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756468_1296x729_16-9.jpg",
-      "published_utc": "2026-12-06T20:21:49Z",
+      "story_id": "50706750",
+      "headline": "Cam Ward sparks Titans with an 83-yard TD on first play in a 27-20 win over Commanders",
+      "summary": "\u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873102.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-06T21:14:33Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Michael F. Florio",
+      "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+      "link": "http://www.espn.com/nfl/recap?gameId=401873102",
       "stream_url": "",
-      "body": "Biggest injury concerns for Week 13\nPlayers with early starts\nACTIVE\n\nMichael Penix Jr, QB, Falcons (back): Penix was a late-week addition to the injury report and questionable for Week 13. However, he is indeed active today. While that may help Atlanta's pass catchers, Penix should be avoided in fantasy football. He has managed just one TD pass alongside nine interceptions over his past four games.\n\nJoe Burrow, QB, Bengals (ankle): \u202fBurrow practiced in full this week and, while he was listed as questionable, he is active for today's game. \u202fThat news makes him a \"must start\" in all fantasy football formats.\n\nDon't forget to check these out: Mike Clay's Playbook | Week 13 Buzz\n\nWeek 13 Rankings | Matchup rankings for Week 13\n\nOfficial Sunday inactives should begin coming in approximately 90 minutes before the scheduled kickoff times: around 11:30 a.m. ET for the early games and 2:30 p.m. ET for the late-afternoon games.\n\nRefresh often for the latest information.\n\nHarold Fannin Jr., TE, Browns (concussion): Fannin has cleared the league's concussion protocol and is active. Fannin has scored double-digit fantasy points in five straight games. He also averaged nearly 15 fantasy PPG with QB Shedeur Sanders last season and scored 12.2 with him under center in Week 9. He remains a \"must start\" fantasy TE.\n\nKC Concepcion, WR, Browns (hamstring): Concepcion had been limited at practice to start the week but is off the injury report and active for Week 13. He has surpassed 11 fantasy points in three straight games (and four of his past five). The last time Sanders started at quarterback, Concepcion went for 88 yards and a touchdown, resulting in 18.8 fantasy points. He's a WR3/flex option whom fantasy managers should look to start this week.\n\nDenzel Boston, WR, Browns (quad): After not practicing and sitting out last week, Boston did not return to practice this week. However, he is active and will play today. That takes away any streaming appeal for Jerry Jeudy. Boston is a low-floor, high-upside flex option.\n\nChristian Watson, WR, Packers (concussion): Watson was limited in practice to start the week, but has cleared the league's concussion protocol. He is active for Week 13. He is a \"must start\" whenever he suits up.\n\nMatthew Golden, WR, Packers (ankle): Golden was limited at practice this week but is active for Week 13. If he plays for Green Bay, he should be started in all fantasy lineups.\n\nJosh Jacobs, RB, Packers (finger): Jacobs was a game-time decision for Week 13, but he is active for the Packers. Fantasy managers should start him in a fantastic matchup against the Saints, who allow the third-most RB fantasy points.\n\nJustin Herbert, QB, Chargers (concussion): After missing last week's game, Herbert returned to practice in full. He is active for Week 13 against the Buccaneers. His presence should help Ladd McConkey and the entire Chargers offense, but Herbert himself can be benched in one-QB leagues.\n\nMalik Nabers, WR, Giants (heel): Nabers did not practice to start the week, but is active for Week 13. While not practicing brings some added risk, Nabers is worth getting in your lineups as a WR1 in a game where the Giants likely will have to throw more than normal. Isaiah Likely remains a top TE play. Malachi Fields is more volatile with Nabers active, but he is still a big-play threat and a WR3 option.\n\nBrock Purdy, QB, 49ers (ankle): Purdy practiced this week (albeit in a limited capacity) and is active for Week 13.\u202fHe should be started in fantasy lineups whenever he's on the field. His presence also raises the value of all 49ers.\n\nMike Evans, WR, 49ers (Achilles): Evans had not practiced to start the week but returned Friday and is active for Week 13. Evans played last week but was able to turn his eight targets into just two catches for 39 yards. Consider him to be a \"high risk/high reward\" WR2 option. Deebo Samuel Sr. was ruled out for Week 13.\n\nCarnell Tate, WR, Titans (shoulder/neck): Tate was limited in practice this week but is active today. Over the past two weeks, Tate has averaged 99.5 yards per game. His ascension has meant great things for the top-five pick in this year's NFL draft. He should be started as a WR2.\n\nAustin Ekeler, RB, Commanders (ankle/knee): Ekeler was limited on Wednesday and did not practice on Thursday. However, he was removed from the injury report and is active today. Consider him to be a deeper-league flex option. Still, Jacory Croskey-Merritt\u202fis the preferred play in this backfield.\n\nINACTIVE\n\nTee Higgins, WR, Bengals (hamstring): Higgins was able to return to the practice field this week but, despite reports that he would play, he is inactive for Week 13. It's difficult to trust any of the Bengals receivers beyond Ja'Marr Chase.\n\nIf you do pivot to anyone here, Mike Gesicki would be the preferred play. However, we could see more involvement by Bengals RBs. Both Chase Brown (who should be viewed as an RB2) and Samaje Perine (who is an flex option with upside) are in play this week.\n\nPlayers with late starts\n\nJonathon Brooks, RB, Panthers (groin): Brooks has been practicing in full and is ready to return this week. While there were visions of Brooks stealing Carolina's lead gig this summer, Chuba Hubbard is the clear-cut starter here. Brooks is purely an insurance back with some upside and worth stashing on your bench, if you have the room.\n\nRJ Harvey, RB, Broncos (knee): Harvey was activated from the IR and is active in Week 13. He is a deep-league option who could handle passing-down work. Regardless, Jonah Coleman is an RB1.\n\nJordan Addison, WR, Vikings (thumb): Addison entered the day as a game-time decision and is active for Week 13. The Vikings have yet to put up big passing numbers with Kirk Cousins even as Justin Jefferson and T.J. Hockenson have seen a lot of volume. Ideally, fantasy managers should take a wait-and-see approach with Addison to see how he fits into Minnesota's mix.\n\nRomeo Doubs, WR, Patriots (shoulder): Doubs, who has not played since Week 6, was limited at practice but is active today. Doubs could bring upside to a team that is in need of playmakers. However, given that the Patriots are without Drake Maye and the Bills have not allowed any passing scores since Week 6, don't expect too much here -- at least not initially. Especially with Jeremy Fowler reporting that the Patriots will \"manage his snaps\" today.\n\nSaquon Barkley, RB, Eagles (stinger): Barkley has been limited at practice but is off the injury report and active for Week 13. It's commendable how Barkley continues to tough it out. However, all his injuries have certainly dinged his 2026 fantasy value. He's an RB2 (given the expected lower-than-normal volume) but is still worth getting into starting lineups. Will Shipley is also off the practice report and will handle the RB2 role.\n\nDeVonta Smith, WR, Eagles (glute/elbow): Smith is active today. He's an obvious start in fantasy -- you saw the upside last week. He will not go for 200 yards and two scores every week, but his downfield ability, paired with Joe Milton III's arm, always gives him the chance to post huge fantasy numbers.\n\nPlayers on Sunday night\nDavid Montgomery, RB, Texans (foot): Despite being limited at practice to start the week, Montgomery is\u202fnow off the injury report and will play in Week 13. However, fantasy managers should look to sit him this week, if possible. The Steelers have allowed the second-fewest rushing yards per game and just two rushing scores since Week 7. With Woody Marks handling more of the passing-game work, Montgomery can be avoided this week.\n\nMarvin Harrison Jr., WR, Texans (hamstring): Harrison did not practice on Thursday after being limited on Wednesday. While that is typically concerning, he did return to full status on Friday and is expected to play. Even if he suits up, he is no more than a big-play-reliant flex option for those diving deeper. Meanwhile, Kayshon Boutte\u202fhas not practiced and is out. Tank Dell, who is questionable with a shoulder injury, is also expected to play.\n\nDK Metcalf, WR, Steelers (groin): Metcalf appeared on Thursday's injury report after being limited at practice. A midweek addition to the report is often worrisome, but Metcalf was removed from the final injury report and will play in Week 13. He is a big-play-reliant option against a Texans defense that has slowly been improving but still allows the sixth-most WR fantasy points. Michael Pittman Jr. was also limited at practice this week. If Metcalf sits, fantasy managers should try to look to other teams for replacement options -- though that might be difficult, given the Sunday night kickoff.\n\nPlayers on Monday night\nJadarian Price, RB, Seahawks (torn ACL): Price got hurt during a noncontact drill in Thursday's practice and is done for the season. Zach Charbonnet will get the majority of backfield touches for Seattle against a not-so-great Dallas defense.\n\nRuled out before Sunday\nCarson Beck, WR, Cardinals (back): Beck will not play in Week 13. Kedon Slovis will start for the Cardinals. Against a tough Eagles defense, Trey McBride is the only Cardinals player who should be started -- and even his value has taken a hit. Feel free to stream the Eagles D/ST this week.\n\nColston Loveland, TE, Bears (knee): Loveland has avoided the IR, although he is considered week-to-week. Sam Roush will serve as the Bears' TE1 and is in play as a streaming option this week. Luther Burden III should get the biggest usage bump with Loveland sidelined.\n\nDeshaun Watson, QB, Browns (knee): Watson's season is over and he'll likely miss all of next season as well. Shedeur Sanders will start for the Browns moving forward. Sanders is worth adding in two-QB formats as the Browns have a very favorable fantasy schedule for the QB position.\n\nBhayshul Tuten, RB, Jaguars (ankle/foot): Tuten did not practice this week and is out\u202ffor Week 13. HC Liam Coen has previously said the emphasis is getting him healthy for the stretch run. Chris Rodriguez Jr. becomes an RB2/flex option. He won't provide the same receiving numbers as Tuten but his ground work -- especially near the goal line -- is enough to start him this week.\n\nParker Washington, WR, Jaguars (shoulder): Washington did not practice and is also out for Week 13. Just like with Tuten, the Jaguars know they need their star players for any late-season success, which is why they don't seem likely to push Washington to play. Josh Cameron will once again be a flex option in a game where Jacksonville could have to throw more due to the matchup with a strong Chicago offense.\n\nBrenton Strange, TE, Jaguars (concussion): Strange did not practice this week and is also out. The short-handed Jaguars will likely rely more on Jakobi Meyers and Cameron in the passing game. Consider Meyers as a WR2 who should be started. Perhaps Brian Thomas Jr. could also see more work, but history suggests that is unlikely.\n\nTyler Shough, QB, Saints (shoulder): Shough is expected to miss multiple weeks. The good news is that he has avoided the IR, at least for now. Spencer Rattler will replace him as the starter. Some streaming options for those in need this week are Cam Ward, Sam Darnold and Joe Milton III.\n\nCam Skattebo, RB, Giants (calf): Skattebo did not practice this week and is\u202fout for Week 13. Devin Singletary will be the lead runner as the team has declared it will not activate Tyrone Tracy Jr. this week. The 49ers have allowed the second-most RB catches per game, so volume might have Singletary in play this week.\n\nDallas Goedert, TE, Eagles (shoulder): Goedert is out for Week 13. Some TE replacement options for those in need are Chig Okonkwo, Tucker Kraft, Greg Dulcich, Sam Roush and Kyle Pitts Sr.\n\nDrew Lock, QB, Seahawks (elbow): Lock has been placed on IR and Seahawks HC Mike Macdonald said that it \"doesn't look good\" about Lock's chances to return this season. That should put any \"bench Sam Darnold\" talk to bed.\n\nAntonio Williams, WR, Commanders (knee): Williams underwent surgery on his right knee this week and is expected to miss multiple weeks. It's disappointing because Williams showed breakout potential. While he \"has a chance\" to return this season, fantasy managers in roster crunches can drop him in one-and-done leagues. This creates more opportunity for Stefon Diggs, however, new Washington WR Brandon Aiyuk will not be activated."
+      "body": "NASHVILLE, Tenn. -- \u2014 Cam Ward hit Carnell Tate for an 83-yard catch-and-run touchdown on the opening play, and the Tennessee Titans never trailed in beating Washington 27-20 Sunday to dent the Commanders' playoff push.\n\n\r\nThe Titans (2-10) also snapped a five-game skid and a six-game home long streak at Nissan Stadium where they had been 2-20 going back to the start of the 2024 season. This victory gave first-year coach Robert Saleh his first home win.\n\n\r\nWard threw for 285 yards and finished with two TD passes, and he ran 3 yards for another score. His second TD pass with 3:34 left helped seal the win. Tate had 174 yards receiving by halftime for the most by an NFL rookie in a half since at least the 2000 season and finished with 187 yards.\n\n\r\nTony Pollard also had a career-high 37 carries for 105 yards, and Joey Slye kicked a pair of field goals.\n\n\r\nThe Commanders (5-6-1) lost Jayden Daniels in the first half to an injured left ankle. They are in second place in the NFC East, trailing the New York Giants by two games. This loss snapped a three-game winning streak for Washington.\n\n\r\nA Tennessee defense that had given up at least 37 points in each of the past four games had three sacks. The third by Jermaine Johnson forced Marcus Mariota into a fumble recovered by Kevin Winston Jr. with 8:39 left near midfield with the Titans up 20-17.\n\n\r\nDaniels appeared to roll his left ankle on the Commanders' third play of the game, and he missed a three-and-out by Mariota before returning just after Mariota's 35-yard pass to Dyami Brown. Daniels was sacked to end that drive and didn't play another snap.\n\n\r\nMariota made the most of his first game back in Tennessee against the team that drafted him No. 2 overall in 2015.\n\n\r\nHe guided the Commanders to 13 straight points, and Jacory Croskey-Merritt's 3-yard TD pulled Washington within 13-10 midway through the third quarter. Mariota also scrambled 20 yards for a TD early in the fourth making it 20-17. He helped set up Drew Stevens' second field goal to make it 27-20.\n\n\r\nThe Titans ran out the clock.\n\n\r\nTennessee played without five starters sidelined by injuries, including left tackle Dan Moore Jr. and left guard Chandler Zavala. The Titans did get back rookie Fernando Carmona Jr., who started the first three games at right guard. Tennessee wound up scoring on its first possession for a sixth straight game and led 10-0 after the first quarter and 13-3 at halftime.\n\n\r\nRare big opening play for the Titans\r\nThe opening TD was the longest throw of Ward\u2019s young career and longest reception for the rookie Tate. This was just the third time the Titans scored on their first play from scrimmage since 2000 joining DeMarco Murray\u2019s 75-yard TD run in Week 10 of 2016 and Steve McNair\u2019s 68-yard pass to Kevin Dyson in Week 11 of 2001.\n\n\r\nInjuries\r\nTitans LB Anthony Hill Jr. and DL Solomon Thomas both were evaluated, and cleared, from the concussion protocol. DE Truman Jones hurt a hamstring. LT JC Latham visited the medical tent in the final minutes.\n\n\r\nUp next\r\nThe Commanders host Houston next.\n\n\r\nTennessee visits Detroit.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
     }
   ],
   "shows": [
