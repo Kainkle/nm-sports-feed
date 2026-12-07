@@ -1,868 +1,6 @@
 {
-  "generated_utc": "2026-12-06T23:55:31.633098+00:00",
+  "generated_utc": "2026-12-07T00:05:48.714969+00:00",
   "events": [
-    {
-      "event_id": "espn:soccer:401878749",
-      "sport": "soccer",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "start_utc": "2026-12-03T20:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:367",
-        "name": "Tottenham Hotspur",
-        "abbrev": "TOT",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-        "logo_dark": null,
-        "aliases": [
-          "Spurs",
-          "TOT",
-          "Tottenham Hotspur"
-        ],
-        "color": "ffffff"
-      },
-      "away": {
-        "id": "espn:370",
-        "name": "Fulham",
-        "abbrev": "FUL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-        "logo_dark": null,
-        "aliases": [
-          "FUL",
-          "Fulham"
-        ],
-        "color": "ffffff"
-      },
-      "source": "espn:soccer/eng.1",
-      "source_status": "post/Full Time",
-      "venue": "Tottenham Hotspur Stadium",
-      "detail": "FT",
-      "game_number": 1,
-      "highlight_video_id": "DWj6G0JWc_k",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401916292",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-03T23:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:84",
-        "name": "Indiana Hoosiers",
-        "abbrev": "IU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-        "logo_dark": null,
-        "aliases": [
-          "Hoosiers",
-          "IU",
-          "Indiana",
-          "Indiana Hoosiers"
-        ],
-        "color": "970310"
-      },
-      "away": {
-        "id": "espn:2710",
-        "name": "Western Illinois Leathernecks",
-        "abbrev": "WIU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
-        "logo_dark": null,
-        "aliases": [
-          "Leathernecks",
-          "W Illinois",
-          "WIU",
-          "Western Illinois",
-          "Western Illinois Leathernecks"
-        ],
-        "color": "4e1e8a"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Simon Skjodt Assembly Hall",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020448",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:10",
-        "name": "Toronto Maple Leafs",
-        "abbrev": "TOR",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
-        "aliases": [
-          "Maple Leafs",
-          "TOR",
-          "Toronto",
-          "Toronto Maple Leafs"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:13",
-        "name": "Florida Panthers",
-        "abbrev": "FLA",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
-        "aliases": [
-          "FLA",
-          "Florida",
-          "Florida Panthers",
-          "Panthers"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Scotiabank Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020449",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:9",
-        "name": "Ottawa Senators",
-        "abbrev": "OTT",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
-        "aliases": [
-          "OTT",
-          "Ottawa",
-          "Ottawa Senators",
-          "Senators"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:1",
-        "name": "New Jersey Devils",
-        "abbrev": "NJD",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
-        "aliases": [
-          "Devils",
-          "NJD",
-          "New Jersey",
-          "New Jersey Devils"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Canadian Tire Centre",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020450",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:17",
-        "name": "Detroit Red Wings",
-        "abbrev": "DET",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
-        "aliases": [
-          "DET",
-          "Detroit",
-          "Detroit Red Wings",
-          "Red Wings"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:21",
-        "name": "Colorado Avalanche",
-        "abbrev": "COL",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
-        "aliases": [
-          "Avalanche",
-          "COL",
-          "Colorado",
-          "Colorado Avalanche"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Little Caesars Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020451",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:3",
-        "name": "New York Rangers",
-        "abbrev": "NYR",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
-        "aliases": [
-          "NYR",
-          "New York",
-          "New York Rangers",
-          "Rangers"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:28",
-        "name": "San Jose Sharks",
-        "abbrev": "SJS",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
-        "aliases": [
-          "SJS",
-          "San Jose",
-          "San Jose Sharks",
-          "Sharks"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Madison Square Garden",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020453",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:12",
-        "name": "Carolina Hurricanes",
-        "abbrev": "CAR",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
-        "aliases": [
-          "CAR",
-          "Carolina",
-          "Carolina Hurricanes",
-          "Hurricanes"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:29",
-        "name": "Columbus Blue Jackets",
-        "abbrev": "CBJ",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
-        "aliases": [
-          "Blue Jackets",
-          "CBJ",
-          "Columbus",
-          "Columbus Blue Jackets"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Lenovo Center",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020452",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T00:30:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:4",
-        "name": "Philadelphia Flyers",
-        "abbrev": "PHI",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
-        "aliases": [
-          "Flyers",
-          "PHI",
-          "Philadelphia",
-          "Philadelphia Flyers"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:2",
-        "name": "New York Islanders",
-        "abbrev": "NYI",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NYI_dark.svg",
-        "aliases": [
-          "Islanders",
-          "NYI",
-          "New York",
-          "New York Islanders"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Xfinity Mobile Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910086",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-04T00:30Z",
-      "status": "final",
-      "home": {
-        "id": "espn:14",
-        "name": "Miami Heat",
-        "abbrev": "MIA",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "logo_dark": null,
-        "aliases": [
-          "Heat",
-          "MIA",
-          "Miami",
-          "Miami Heat"
-        ],
-        "color": "98002e"
-      },
-      "away": {
-        "id": "espn:27",
-        "name": "Washington Wizards",
-        "abbrev": "WSH",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "logo_dark": null,
-        "aliases": [
-          "WSH",
-          "Washington",
-          "Washington Wizards",
-          "Wizards"
-        ],
-        "color": "e31837"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Kaseya Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020454",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:18",
-        "name": "Nashville Predators",
-        "abbrev": "NSH",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
-        "aliases": [
-          "NSH",
-          "Nashville",
-          "Nashville Predators",
-          "Predators"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:16",
-        "name": "Chicago Blackhawks",
-        "abbrev": "CHI",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg",
-        "aliases": [
-          "Blackhawks",
-          "CHI",
-          "Chicago",
-          "Chicago Blackhawks"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Bridgestone Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020455",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:20",
-        "name": "Calgary Flames",
-        "abbrev": "CGY",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
-        "aliases": [
-          "CGY",
-          "Calgary",
-          "Calgary Flames",
-          "Flames"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:7",
-        "name": "Buffalo Sabres",
-        "abbrev": "BUF",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
-        "aliases": [
-          "BUF",
-          "Buffalo",
-          "Buffalo Sabres",
-          "Sabres"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Scotiabank Saddledome",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020456",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T01:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:22",
-        "name": "Edmonton Oilers",
-        "abbrev": "EDM",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/EDM_dark.svg",
-        "aliases": [
-          "EDM",
-          "Edmonton",
-          "Edmonton Oilers",
-          "Oilers"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:15",
-        "name": "Washington Capitals",
-        "abbrev": "WSH",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
-        "aliases": [
-          "Capitals",
-          "WSH",
-          "Washington",
-          "Washington Capitals"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Rogers Place",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910087",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-04T01:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:4",
-        "name": "Chicago Bulls",
-        "abbrev": "CHI",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bulls",
-          "CHI",
-          "Chicago",
-          "Chicago Bulls"
-        ],
-        "color": "ce1141"
-      },
-      "away": {
-        "id": "espn:5",
-        "name": "Cleveland Cavaliers",
-        "abbrev": "CLE",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "logo_dark": null,
-        "aliases": [
-          "CLE",
-          "Cavaliers",
-          "Cleveland",
-          "Cleveland Cavaliers"
-        ],
-        "color": "860038"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "United Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401873096",
-      "sport": "football",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "start_utc": "2026-12-04T01:15Z",
-      "status": "final",
-      "home": {
-        "id": "espn:14",
-        "name": "Los Angeles Rams",
-        "abbrev": "LAR",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-        "logo_dark": null,
-        "aliases": [
-          "LAR",
-          "Los Angeles",
-          "Los Angeles Rams",
-          "Rams"
-        ],
-        "color": "003594"
-      },
-      "away": {
-        "id": "espn:12",
-        "name": "Kansas City Chiefs",
-        "abbrev": "KC",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-        "logo_dark": null,
-        "aliases": [
-          "Chiefs",
-          "KC",
-          "Kansas City",
-          "Kansas City Chiefs"
-        ],
-        "color": "e31837"
-      },
-      "source": "espn:football/nfl",
-      "source_status": "post/Final",
-      "venue": "SoFi Stadium",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "Aqp5ymHFC0o",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "tvmaze:1349:s2026e48",
-      "sport": "wrestling",
-      "competition_id": "tna",
-      "competition_name": "TNA",
-      "start_utc": "2026-12-04T02:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "tvmaze:1349",
-        "name": "TNA iMPACT!",
-        "abbrev": "IMP",
-        "logo": "https://static.tvmaze.com/uploads/images/original_untouched/613/1533807.jpg",
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "away": {
-        "id": "wrestling:tna",
-        "name": "TNA",
-        "abbrev": "TNA",
-        "logo": null,
-        "logo_dark": null,
-        "aliases": [],
-        "color": null
-      },
-      "source": "tvmaze:tna",
-      "source_status": "calendar",
-      "venue": "",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": "TNA iMPACT!"
-    },
-    {
-      "event_id": "nhl:2026020457",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T03:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:55",
-        "name": "Seattle Kraken",
-        "abbrev": "SEA",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
-        "aliases": [
-          "Kraken",
-          "SEA",
-          "Seattle",
-          "Seattle Kraken"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:25",
-        "name": "Dallas Stars",
-        "abbrev": "DAL",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
-        "aliases": [
-          "DAL",
-          "Dallas",
-          "Dallas Stars",
-          "Stars"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Climate Pledge Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020458",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T03:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:54",
-        "name": "Vegas Golden Knights",
-        "abbrev": "VGK",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg",
-        "aliases": [
-          "Golden Knights",
-          "VGK",
-          "Vegas",
-          "Vegas Golden Knights"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:68",
-        "name": "Utah Mammoth",
-        "abbrev": "UTA",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
-        "aliases": [
-          "Mammoth",
-          "UTA",
-          "Utah",
-          "Utah Mammoth"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "T-Mobile Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "nhl:2026020459",
-      "sport": "hockey",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "start_utc": "2026-12-04T03:00:00Z",
-      "status": "final",
-      "home": {
-        "id": "nhl:26",
-        "name": "Los Angeles Kings",
-        "abbrev": "LAK",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
-        "aliases": [
-          "Kings",
-          "LAK",
-          "Los Angeles",
-          "Los Angeles Kings"
-        ],
-        "color": null
-      },
-      "away": {
-        "id": "nhl:30",
-        "name": "Minnesota Wild",
-        "abbrev": "MIN",
-        "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg",
-        "aliases": [
-          "MIN",
-          "Minnesota",
-          "Minnesota Wild",
-          "Wild"
-        ],
-        "color": null
-      },
-      "source": "nhl",
-      "source_status": "OFF/OK",
-      "venue": "Crypto.com Arena",
-      "detail": "",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401910089",
-      "sport": "basketball",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "start_utc": "2026-12-04T03:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:22",
-        "name": "Portland Trail Blazers",
-        "abbrev": "POR",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "logo_dark": null,
-        "aliases": [
-          "POR",
-          "Portland",
-          "Portland Trail Blazers",
-          "Trail Blazers"
-        ],
-        "color": "e03a3e"
-      },
-      "away": {
-        "id": "espn:26",
-        "name": "Utah Jazz",
-        "abbrev": "UTAH",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "logo_dark": null,
-        "aliases": [
-          "Jazz",
-          "UTAH",
-          "Utah",
-          "Utah Jazz"
-        ],
-        "color": "4e008e"
-      },
-      "source": "espn:basketball/nba",
-      "source_status": "post/Final",
-      "venue": "Moda Center",
-      "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
     {
       "event_id": "espn:racing:600057451",
       "sport": "racing",
@@ -5569,7 +4707,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-06T21:05Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:7",
         "name": "Denver Broncos",
@@ -5599,9 +4737,9 @@
         "color": "008e97"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Empower Field at Mile High",
-      "detail": "1:57 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5647,7 +4785,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "State Farm Stadium",
-      "detail": "3:29 - 4th Quarter",
+      "detail": "1:12 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5693,7 +4831,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "U.S. Bank Stadium",
-      "detail": "12:52 - 4th Quarter",
+      "detail": "8:38 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5739,7 +4877,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Gillette Stadium",
-      "detail": "11:33 - 4th Quarter",
+      "detail": "8:04 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5831,7 +4969,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Delta Center",
-      "detail": "10:14 - 4th Quarter",
+      "detail": "6:13 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5877,7 +5015,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "T-Mobile Center",
-      "detail": "3:40 - 2nd Half",
+      "detail": "0:00 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5923,7 +5061,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Rocket Arena",
-      "detail": "3:58 - 2nd Quarter",
+      "detail": "48.3 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5969,7 +5107,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Madison Square Garden",
-      "detail": "8:35 - 2nd Quarter",
+      "detail": "5:01 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6013,7 +5151,7 @@
       "source": "espn:soccer/usa.1",
       "source_status": "in/First Half",
       "venue": "BC Place",
-      "detail": "14'",
+      "detail": "24'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6073,7 +5211,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-07T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:16",
         "name": "Chicago Blackhawks",
@@ -6103,7 +5241,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "United Center",
       "detail": "",
       "game_number": 1,
@@ -7150,6 +6288,483 @@
       "card": ""
     },
     {
+      "event_id": "espn:soccer:401915290",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T17:45Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:510",
+        "name": "Viking FK",
+        "abbrev": "VFK",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
+        "logo_dark": null,
+        "aliases": [
+          "VFK",
+          "Viking FK"
+        ],
+        "color": "000080"
+      },
+      "away": {
+        "id": "espn:142",
+        "name": "Feyenoord Rotterdam",
+        "abbrev": "FEY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "logo_dark": null,
+        "aliases": [
+          "FEY",
+          "Feyenoord",
+          "Feyenoord Rotterdam"
+        ],
+        "color": "ef2f24"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Viking Stadion",
+      "detail": "Tue, December 8th at 12:45 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915372",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T17:45Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:102",
+        "name": "Villarreal",
+        "abbrev": "VIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "logo_dark": null,
+        "aliases": [
+          "VIL",
+          "Villarreal"
+        ],
+        "color": "ffff00"
+      },
+      "away": {
+        "id": "espn:21922",
+        "name": "Sabah FK",
+        "abbrev": "SAB",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+        "logo_dark": null,
+        "aliases": [
+          "SAB",
+          "Sabah",
+          "Sabah FK"
+        ],
+        "color": "000000"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Estadio de la Cer\u00e1mica",
+      "detail": "Tue, December 8th at 12:45 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915289",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:887",
+        "name": "AEK Athens",
+        "abbrev": "AEK",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+        "logo_dark": null,
+        "aliases": [
+          "AEK",
+          "AEK Athens"
+        ],
+        "color": "ffff00"
+      },
+      "away": {
+        "id": "espn:432",
+        "name": "Galatasaray",
+        "abbrev": "GAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+        "logo_dark": null,
+        "aliases": [
+          "GAL",
+          "Galatasaray"
+        ],
+        "color": "aa0031"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "OPAP Arena",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915288",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:104",
+        "name": "AS Roma",
+        "abbrev": "ROMA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+        "logo_dark": null,
+        "aliases": [
+          "AS Roma",
+          "ROMA"
+        ],
+        "color": "990a2c"
+      },
+      "away": {
+        "id": "espn:2250",
+        "name": "Sporting CP",
+        "abbrev": "SCP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+        "logo_dark": null,
+        "aliases": [
+          "SCP",
+          "Sporting",
+          "Sporting CP"
+        ],
+        "color": "008127"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Olimpico",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915286",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:362",
+        "name": "Aston Villa",
+        "abbrev": "AVL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+        "logo_dark": null,
+        "aliases": [
+          "AVL",
+          "Aston Villa"
+        ],
+        "color": "660e36"
+      },
+      "away": {
+        "id": "espn:160",
+        "name": "Paris Saint-Germain",
+        "abbrev": "PSG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "logo_dark": null,
+        "aliases": [
+          "PSG",
+          "Paris Saint-Germain"
+        ],
+        "color": "011F68"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Villa Park",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915285",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:83",
+        "name": "Barcelona",
+        "abbrev": "BAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "logo_dark": null,
+        "aliases": [
+          "BAR",
+          "Barcelona"
+        ],
+        "color": "990000"
+      },
+      "away": {
+        "id": "espn:382",
+        "name": "Manchester City",
+        "abbrev": "MNC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+        "logo_dark": null,
+        "aliases": [
+          "MNC",
+          "Man City",
+          "Manchester City"
+        ],
+        "color": "99c5ea"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Spotify Camp Nou",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915284",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:132",
+        "name": "Bayern Munich",
+        "abbrev": "MUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bayern",
+          "Bayern Munich",
+          "MUN"
+        ],
+        "color": "dc052d"
+      },
+      "away": {
+        "id": "espn:494",
+        "name": "Slavia Prague",
+        "abbrev": "SLP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
+        "logo_dark": null,
+        "aliases": [
+          "SLP",
+          "Slavia Prague"
+        ],
+        "color": "dc1f26"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Allianz Arena",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915371",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:360",
+        "name": "Manchester United",
+        "abbrev": "MAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "logo_dark": null,
+        "aliases": [
+          "MAN",
+          "Man Utd",
+          "Manchester United"
+        ],
+        "color": "da020e"
+      },
+      "away": {
+        "id": "espn:11420",
+        "name": "RB Leipzig",
+        "abbrev": "RBL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+        "logo_dark": null,
+        "aliases": [
+          "RB Leipzig",
+          "RBL"
+        ],
+        "color": "ffffff"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Old Trafford",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:soccer:401915287",
+      "sport": "soccer",
+      "competition_id": "uefa.champions",
+      "competition_name": "Champions League",
+      "start_utc": "2026-12-08T20:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:114",
+        "name": "Napoli",
+        "abbrev": "NAP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "logo_dark": null,
+        "aliases": [
+          "NAP",
+          "Napoli"
+        ],
+        "color": "0677d2"
+      },
+      "away": {
+        "id": "espn:570",
+        "name": "Club Brugge",
+        "abbrev": "BRU",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+        "logo_dark": null,
+        "aliases": [
+          "BRU",
+          "Club Brugge"
+        ],
+        "color": "0081ff"
+      },
+      "source": "espn:soccer/uefa.champions",
+      "source_status": "pre/Scheduled",
+      "venue": "Stadio Diego Armando Maradona",
+      "detail": "Tue, December 8th at 3:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401906764",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-08T23:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:248",
+        "name": "Houston Cougars",
+        "abbrev": "HOU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+        "logo_dark": null,
+        "aliases": [
+          "Cougars",
+          "HOU",
+          "Houston",
+          "Houston Cougars"
+        ],
+        "color": "c8102e"
+      },
+      "away": {
+        "id": "espn:333",
+        "name": "Alabama Crimson Tide",
+        "abbrev": "ALA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+        "logo_dark": null,
+        "aliases": [
+          "ALA",
+          "Alabama",
+          "Alabama Crimson Tide",
+          "Crimson Tide"
+        ],
+        "color": "9e1b32"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Madison Square Garden",
+      "detail": "Tue, December 8th at 6:30 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401920684",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-08T23:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:2599",
+        "name": "St. John's Red Storm",
+        "abbrev": "SJU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+        "logo_dark": null,
+        "aliases": [
+          "Red Storm",
+          "SJU",
+          "St John's",
+          "St. John's",
+          "St. John's Red Storm"
+        ],
+        "color": "d10000"
+      },
+      "away": {
+        "id": "espn:2681",
+        "name": "Wagner Seahawks",
+        "abbrev": "WAG",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2681.png",
+        "logo_dark": null,
+        "aliases": [
+          "Seahawks",
+          "WAG",
+          "Wagner",
+          "Wagner Seahawks"
+        ],
+        "color": "00483A"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Carnesecca Arena",
+      "detail": "Tue, December 8th at 6:30 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "nhl:2026020486",
       "sport": "hockey",
       "competition_id": "nhl",
@@ -7380,6 +6995,192 @@
       "card": ""
     },
     {
+      "event_id": "espn:basketball:401937079",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-09T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:1",
+        "name": "Atlanta Hawks",
+        "abbrev": "ATL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "logo_dark": null,
+        "aliases": [
+          "ATL",
+          "Atlanta",
+          "Atlanta Hawks",
+          "Hawks"
+        ],
+        "color": "c8102e"
+      },
+      "away": {
+        "id": "espn:2",
+        "name": "Boston Celtics",
+        "abbrev": "BOS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "logo_dark": null,
+        "aliases": [
+          "BOS",
+          "Boston",
+          "Boston Celtics",
+          "Celtics"
+        ],
+        "color": "008348"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "State Farm Arena",
+      "detail": "Tue, December 8th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401920431",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:258",
+        "name": "Virginia Cavaliers",
+        "abbrev": "UVA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+        "logo_dark": null,
+        "aliases": [
+          "Cavaliers",
+          "UVA",
+          "Virginia",
+          "Virginia Cavaliers"
+        ],
+        "color": "232d4b"
+      },
+      "away": {
+        "id": "espn:2065",
+        "name": "Bethune-Cookman Wildcats",
+        "abbrev": "BCU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png",
+        "logo_dark": null,
+        "aliases": [
+          "BCU",
+          "Bethune",
+          "Bethune-Cookman",
+          "Bethune-Cookman Wildcats",
+          "Wildcats"
+        ],
+        "color": "7b1831"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "John Paul Jones Arena",
+      "detail": "Tue, December 8th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921883",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:135",
+        "name": "Minnesota Golden Gophers",
+        "abbrev": "MINN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+        "logo_dark": null,
+        "aliases": [
+          "Golden Gophers",
+          "MINN",
+          "Minnesota",
+          "Minnesota Golden Gophers"
+        ],
+        "color": "5e0a2f"
+      },
+      "away": {
+        "id": "espn:356",
+        "name": "Illinois Fighting Illini",
+        "abbrev": "ILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+        "logo_dark": null,
+        "aliases": [
+          "Fighting Illini",
+          "ILL",
+          "Illinois",
+          "Illinois Fighting Illini"
+        ],
+        "color": "ff5f05"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+      "detail": "Tue, December 8th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401920688",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:41",
+        "name": "UConn Huskies",
+        "abbrev": "CONN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+        "logo_dark": null,
+        "aliases": [
+          "CONN",
+          "Huskies",
+          "UConn",
+          "UConn Huskies"
+        ],
+        "color": "0c2340"
+      },
+      "away": {
+        "id": "espn:2400",
+        "name": "Mississippi Valley State Delta Devils",
+        "abbrev": "MVSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+        "logo_dark": null,
+        "aliases": [
+          "Delta Devils",
+          "MVSU",
+          "Miss Valley St",
+          "Mississippi Valley State",
+          "Mississippi Valley State Delta Devils"
+        ],
+        "color": "005328"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "M&T Bank Center at Gampel Pavilion",
+      "detail": "Tue, December 8th at 7:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "nhl:2026020489",
       "sport": "hockey",
       "competition_id": "nhl",
@@ -7418,6 +7219,52 @@
       "source_status": "FUT/OK",
       "venue": "PPG Paints Arena",
       "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921135",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T00:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:2641",
+        "name": "Texas Tech Red Raiders",
+        "abbrev": "TTU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+        "logo_dark": null,
+        "aliases": [
+          "Red Raiders",
+          "TTU",
+          "Texas Tech",
+          "Texas Tech Red Raiders"
+        ],
+        "color": "da291c"
+      },
+      "away": {
+        "id": "espn:2437",
+        "name": "Omaha Mavericks",
+        "abbrev": "OMA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+        "logo_dark": null,
+        "aliases": [
+          "Mavericks",
+          "OMA",
+          "Omaha",
+          "Omaha Mavericks"
+        ],
+        "color": "e3193e"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "United Supermarkets Arena",
+      "detail": "Tue, December 8th at 7:30 PM EST",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7556,6 +7403,272 @@
       "source_status": "FUT/OK",
       "venue": "Grand Casino Arena",
       "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "tvmaze:2266:s20e49",
+      "sport": "wrestling",
+      "competition_id": "wwe",
+      "competition_name": "WWE",
+      "start_utc": "2026-12-09T01:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "tvmaze:2266",
+        "name": "WWE NXT",
+        "abbrev": "NXT",
+        "logo": "https://static.tvmaze.com/uploads/images/original_untouched/624/1560269.jpg",
+        "logo_dark": null,
+        "aliases": [],
+        "color": null
+      },
+      "away": {
+        "id": "wrestling:wwe",
+        "name": "WWE",
+        "abbrev": "WWE",
+        "logo": null,
+        "logo_dark": null,
+        "aliases": [],
+        "color": null
+      },
+      "source": "tvmaze:wwe",
+      "source_status": "calendar",
+      "venue": "",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": "WWE NXT"
+    },
+    {
+      "event_id": "espn:basketball:401906871",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T01:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:251",
+        "name": "Texas Longhorns",
+        "abbrev": "TEX",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "logo_dark": null,
+        "aliases": [
+          "Longhorns",
+          "TEX",
+          "Texas",
+          "Texas Longhorns"
+        ],
+        "color": "af5c37"
+      },
+      "away": {
+        "id": "espn:2296",
+        "name": "Jackson State Tigers",
+        "abbrev": "JKST",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+        "logo_dark": null,
+        "aliases": [
+          "JKST",
+          "Jackson St",
+          "Jackson State",
+          "Jackson State Tigers",
+          "Tigers"
+        ],
+        "color": "123297"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Moody Center",
+      "detail": "Tue, December 8th at 8:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921884",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T01:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:213",
+        "name": "Penn State Nittany Lions",
+        "abbrev": "PSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+        "logo_dark": null,
+        "aliases": [
+          "Nittany Lions",
+          "PSU",
+          "Penn State",
+          "Penn State Nittany Lions"
+        ],
+        "color": "061440"
+      },
+      "away": {
+        "id": "espn:158",
+        "name": "Nebraska Cornhuskers",
+        "abbrev": "NEB",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+        "logo_dark": null,
+        "aliases": [
+          "Cornhuskers",
+          "NEB",
+          "Nebraska",
+          "Nebraska Cornhuskers"
+        ],
+        "color": "e31937"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Bryce Jordan Center",
+      "detail": "Tue, December 8th at 8:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401906786",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T02:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:150",
+        "name": "Duke Blue Devils",
+        "abbrev": "DUKE",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "logo_dark": null,
+        "aliases": [
+          "Blue Devils",
+          "DUKE",
+          "Duke",
+          "Duke Blue Devils"
+        ],
+        "color": "00539b"
+      },
+      "away": {
+        "id": "espn:61",
+        "name": "Georgia Bulldogs",
+        "abbrev": "UGA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bulldogs",
+          "Georgia",
+          "Georgia Bulldogs",
+          "UGA"
+        ],
+        "color": "ba0c2f"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Madison Square Garden",
+      "detail": "Tue, December 8th at 9:00 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401937080",
+      "sport": "basketball",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "start_utc": "2026-12-09T02:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:29",
+        "name": "Memphis Grizzlies",
+        "abbrev": "MEM",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "logo_dark": null,
+        "aliases": [
+          "Grizzlies",
+          "MEM",
+          "Memphis",
+          "Memphis Grizzlies"
+        ],
+        "color": "5d76a9"
+      },
+      "away": {
+        "id": "espn:24",
+        "name": "San Antonio Spurs",
+        "abbrev": "SA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "logo_dark": null,
+        "aliases": [
+          "SA",
+          "San Antonio",
+          "San Antonio Spurs",
+          "Spurs"
+        ],
+        "color": "000000"
+      },
+      "source": "espn:basketball/nba",
+      "source_status": "pre/Scheduled",
+      "venue": "FedExForum",
+      "detail": "Tue, December 8th at 9:30 PM EST",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401917563",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-09T02:30Z",
+      "status": "scheduled",
+      "home": {
+        "id": "espn:301",
+        "name": "San Diego Toreros",
+        "abbrev": "USD",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/301.png",
+        "logo_dark": null,
+        "aliases": [
+          "San Diego",
+          "San Diego Toreros",
+          "Toreros",
+          "USD"
+        ],
+        "color": "2f99d4"
+      },
+      "away": {
+        "id": "espn:30",
+        "name": "USC Trojans",
+        "abbrev": "USC",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "logo_dark": null,
+        "aliases": [
+          "Trojans",
+          "USC",
+          "USC Trojans"
+        ],
+        "color": "9d2235"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "pre/Scheduled",
+      "venue": "Jenny Craig Pavilion",
+      "detail": "Tue, December 8th at 9:30 PM EST",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9218,22 +9331,280 @@
       "replay_candidates": [],
       "replay_poster": "",
       "card": ""
+    },
+    {
+      "event_id": "nhl:2026020531",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-14T19:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:9",
+        "name": "Ottawa Senators",
+        "abbrev": "OTT",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
+        "aliases": [
+          "OTT",
+          "Ottawa",
+          "Ottawa Senators",
+          "Senators"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:7",
+        "name": "Buffalo Sabres",
+        "abbrev": "BUF",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
+        "aliases": [
+          "BUF",
+          "Buffalo",
+          "Buffalo Sabres",
+          "Sabres"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Canadian Tire Centre",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020532",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-15T00:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:4",
+        "name": "Philadelphia Flyers",
+        "abbrev": "PHI",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
+        "aliases": [
+          "Flyers",
+          "PHI",
+          "Philadelphia",
+          "Philadelphia Flyers"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:13",
+        "name": "Florida Panthers",
+        "abbrev": "FLA",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
+        "aliases": [
+          "FLA",
+          "Florida",
+          "Florida Panthers",
+          "Panthers"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Xfinity Mobile Arena",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020533",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-15T00:30:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:8",
+        "name": "Montr\u00e9al Canadiens",
+        "abbrev": "MTL",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
+        "aliases": [
+          "Canadiens",
+          "MTL",
+          "Montr\u00e9al",
+          "Montr\u00e9al Canadiens"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:22",
+        "name": "Edmonton Oilers",
+        "abbrev": "EDM",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/EDM_dark.svg",
+        "aliases": [
+          "EDM",
+          "Edmonton",
+          "Edmonton Oilers",
+          "Oilers"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Centre Bell",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020534",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-15T02:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:21",
+        "name": "Colorado Avalanche",
+        "abbrev": "COL",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
+        "aliases": [
+          "Avalanche",
+          "COL",
+          "Colorado",
+          "Colorado Avalanche"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:68",
+        "name": "Utah Mammoth",
+        "abbrev": "UTA",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
+        "aliases": [
+          "Mammoth",
+          "UTA",
+          "Utah",
+          "Utah Mammoth"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "Ball Arena",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "nhl:2026020535",
+      "sport": "hockey",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "start_utc": "2026-12-15T03:00:00Z",
+      "status": "scheduled",
+      "home": {
+        "id": "nhl:28",
+        "name": "San Jose Sharks",
+        "abbrev": "SJS",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
+        "aliases": [
+          "SJS",
+          "San Jose",
+          "San Jose Sharks",
+          "Sharks"
+        ],
+        "color": null
+      },
+      "away": {
+        "id": "nhl:23",
+        "name": "Vancouver Canucks",
+        "abbrev": "VAN",
+        "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+        "logo_dark": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
+        "aliases": [
+          "Canucks",
+          "VAN",
+          "Vancouver",
+          "Vancouver Canucks"
+        ],
+        "color": null
+      },
+      "source": "nhl",
+      "source_status": "FUT/OK",
+      "venue": "SAP Center at San Jose",
+      "detail": "",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
     }
   ],
   "stories": [
     {
-      "story_id": "50708715",
-      "headline": "Shedeur Sanders pays homage to dad Deion with high step in Browns' win",
-      "summary": "Shedeur Sanders paid homage to his father Deion Sanders with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756571_1296x729_16-9.jpg",
-      "published_utc": "2026-12-06T23:50:44Z",
+      "story_id": "50679596",
+      "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756518_608x342_16-9.png",
+      "published_utc": "2026-12-07T00:04:08Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Daniel Oyefusi",
+      "byline": "Cameron Wolfe",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
+      "link": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "stream_url": "",
-      "body": "CLEVELAND -- Shedeur Sanders helped lead the Browns to an upset win over the Cincinnati Bengals at home on Sunday with an elite dual-threat performance -- and an uncanny resemblance to his father, Pro Football Hall of Famer Deion Sanders, along the way.\n\nWith 8:53 remaining in the second quarter, Sanders ripped off a 27-yard scramble along the Browns' sideline, high-stepping for several yards before he went out of bounds. The scramble was part of a 75-yard rushing effort for Sanders, who led the Browns on the ground in their 27-10 win over the Bengals.\n\nSanders, who completed 14 of 21 passes for 209 yards with two touchdowns, joined Josh Allen, Lamar Jackson and Jalen Hurts as the only quarterbacks in the last five seasons to record 200 passing yards, 75 rushing yards, two passing touchdowns and zero interceptions in a game.\n\n\"How many yards rushing did he have? What the s---?\" Browns coach Todd Monken said after the game. \"What a great job he did there making plays. I'm not sure about the high-step along the sideline s---, but I'm happy for him. Let's just start with what's really important. And that is for our team and for him, the expectation of a position. That's what we talk about all the time. It does not matter. Next man up. If you're in the NFL, you're elite. You're elite. I don't care what anybody else says. I don't care what anybody talks about. You put on this uniform, and you're an NFL player; you're elite.\n\n\"And now it's our job to coach the hell out of them, to get the best out of every player, to build their confidence up and then put them in the best position to be successful. At times we did that today; at times we didn't. He made a bunch of plays, and I think he's only going to continue to get better, and we're going to count on that. He's going to have get better and we're going to have to get better around him.\"\n\nSanders said the high-stepping run and homage to his father was not planned.\n\n\"I would say it's not like I predetermined things I do,\" he said. \"When moments happen, that's just when moments happen. That's just when things just come out and things flourish. Then looking back at it, I'm like, 'Dang, Dad did have a tough year this year. Dad had a tough year this year.' So I'm sure that made him smile, but it wasn't nothing predetermined. You don't know what happens in certain moments, just you come out. So, I was just having fun, honestly.\"\n\nSunday marked Sanders' second start of the season -- he started in a Week 9 loss to the New Orleans Saints -- and his first start since quarterback Deshaun Watson sustained a season-ending knee injury in the Browns' Week 12 loss to the Las Vegas Raiders. Sanders threw two touchdown passes with zero interceptions for the second time this season after registering one such game in seven starts as a rookie last season.\n\n\"People think I was just saying it, like, I'd seen the growth,\" Monken said. \"I'd seen it in the New Orleans game where he really hadn't had any reps, and he's still a young player, [a] developing player. Yeah, there were some things early that I know we all wish we had back or we'd executed better; we'd had our eyes in a different spot. But there's just something about him. He's got an aura about him. He loves to play the game, loves his teammates.\"\n\nThe Browns (7-5) kept pace in the AFC wild-card race and moved one game behind the first-place Bengals (8-4) in the AFC North with their victory. Cleveland will host the Atlanta Falcons and their former head coach Kevin Stefanski next Sunday.\n\nThe win for Sanders was the first this season in what could be an audition to be the Browns' starting quarterback in 2027, but Sanders said after the game he wasn't thinking about what his performance could mean for the future.\n\n\"When you think about things in that magnitude, that's when you're looking for a lot,\" he said. \"All I'm looking to be is a better version of myself every day. That's it. That's all I can ask for. Whatever happens, happens. You're not in control of that, so why even think about things you aren't in control of?\""
+      "body": "True fashion is weatherproof, and with a Week 13 NFL slate defined by heavy rain we saw some cool jacket flexes by top NFL stars.\n\nCincinnati Bengals QB Joe Burrow caught our eye with a clean black Chrome Hearts bomber varsity jacket. Chicago Bears QB Caleb Williams styled a long brown leather trench coat through the chaos of storm that gave Neo from \"The Matrix\" or \"Candyman\" vibes.\n\nOn the other side, Jacksonville Jaguars CB/WR Travis Hunter braved the weather in style, rocking a light wash LP denim set paired with a brown Louis Vuitton toiletry bag.\n\nWashington Commanders QB Jayden Daniels flashed an olive Louis Vuitton jacket that made a strong case as an addition to any holiday wish list.\n\nCommon theme? All Heisman Trophy winners putting on a show now on Sundays, and setting the standard for the next Heisman winner to be announced Saturday night on ABC.\n\nHere are other fits that caught our eye in Week 13:\n\nSunday's best\nHouston Texans safety Calen Bullock could arguably win teammate of the week for his \"Sunday Night Football\" fit. Bullock rocked the jersey of Texans kicker Ka'imi Fairbairn while arriving. Meanwhile, Pittsburgh Steelers defensive tackle Cameron Heyward repped the Harry Potter series on his shirt.\n\nChristian Gonzalez got into the holiday spirit with a festive twist on his game-day attire. The New England Patriots cornerback sported a red-and-navy Toyotathon Christmas sweater layered over a black hoodie, pairing it with gray cargo sweatpants, a black beanie and sneakers adorned with multicolor beads.\n\nRome Odunze paired a red Amiri varsity-style jacket with a crisp white dress shirt, black tie and dark denim. The Chicago Bears receiver added a playful touch to the outfit with a black-and-white cow-print belt.\n\nThursday night drip\n\nChiefs tight end Travis Kelce arrived in a pinstripe suit with a white tank underneath. His teammates Patrick Mahomes and Chris Jones donned similar suits themselves.\n\nMeanwhile, Chiefs running back Kenneth Walker III's look was inspired by Built's marshmallow-and-chocolate protein bar. The fit pairs an ivory ultrasuede and tan shearling jacket with chocolate-brown leather pants."
+    },
+    {
+      "story_id": "47539505",
+      "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
+      "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+      "image": "https://a.espncdn.com/photo/2026/0107/r1597642_608x342_16-9.jpg",
+      "published_utc": "2026-12-07T00:03:22Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "ESPN",
+      "source": "ESPN",
+      "link": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
+      "stream_url": "",
+      "body": "For some athletes, there's no such thing as a day off.\n\nBaltimore Orioles legend Cal Ripken Jr. had perfect attendance during a 17-season stretch of his 21-year career, amounting to 2,632 games played without missing one.\n\nIn 2026, the Colorado Avalanche's Brent Burns played in his 1,000th consecutive game. He joins Phil Kessel as the only NHL players to reach the milestone.\n\nCheck out leaders in consecutive games played across MLB, the NFL, NBA and NHL below:\n\n*Active\n\nMLB\n\nCal Ripken Jr., 2,632\nLou Gehrig, 2,130\nEverett Scott, 1,307\nSteve Garvey, 1,207\nMiguel Tejada, 1,152\n\nNFL\n\nJeff Feagles, 352\nBrett Favre, 299\nJJ Jansen*, 289\nJim Marshall, 282\nJon Weeks*, 272\n\nNBA\n\nA.C. Green, 1,192\nRandy Smith, 906\nJohnny \"Red\" Kerr, 844\nMichael Cage, 736\nDolph Schayes, 706\n\nNHL\n\nPhil Kessel, 1,064\nBrent Burns*, 1,036\nKeith Yandle, 989\nDoug Jarvis, 964\nGarry Unger, 914\n\nCheck out the ESPN homepage for the latest news, features and more."
+    },
+    {
+      "story_id": "50708850",
+      "headline": "Sunderland punish 10-man Newcastle 1-0",
+      "summary": "Sunderland emerge victorious from the Tyne-Wear derby after Amar Dedic's poor challenges leaves the Magpies reduced to 10 men.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY/dm_261206_EPL_Highlight_Sunderland_punish_10man_Newcastle_10_2026127_AUS_ONLY.jpg",
+      "published_utc": "2026-12-06T23:56:52Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50708850/sunderland-punish-10-man-newcastle-1-0",
+      "stream_url": "",
+      "body": ""
     },
     {
       "story_id": "50708126",
@@ -9248,34 +9619,6 @@
       "link": "http://www.espn.com/soccer/report/_/gameId/401937600",
       "stream_url": "",
       "body": "FRISCO, Texas -- Dante Polvara and Simon Becher scored shortly after a red card for Osaze Urhoghide as St. Louis City SC beat FC Dallas 2-0 on Sunday in the MLS playoffs to advance to its first Western Conference final.\n\nNo. 3 seed St. Louis City will either travel to play the West's top-seeded Vancouver Whitecaps on Saturday or host the fourth-seeded San Jose Earthquakes depending on the outcome of the other semifinal matchup in the West on Sunday.\n\nRoman B\u00fcrki saved three shots for St. Louis City to notch his second straight clean sheet in his sixth postseason start. B\u00fcrki, 36, bagged his first shutout last time out, helping to eliminate LAFC 1-0 in a first-round rubber match.\n\nIt was a scoreless match until Urhoghide received a red-card in the 65th minute, leaving Dallas a man short.\n\nDaniel De Sousa Britto had a save but couldn't corral the ball on Timo Baumgartl's free kick off the foul, and Polvara was in the right place to bang in the ricochet for the lead in the 68th minute.\n\nBecher scored off assists from Lukas MacNaughton and Conrad Wallem nine minutes later for a 2-0 lead.\n\nDaniel totaled three saves in his third postseason start for second-seeded Dallas. The 32-year old had one clean sheet in these playoffs after posting a shutout for the San Jose Earthquakes in 2023 in his only other playoff appearance.\n\nB\u00fcrki had the lone save in a scoreless first half for St Louis, which is looking to add an MLS Cup to its trophy cabinet after winning the U.S. Open Cup earlier this year.\n\nThe two clubs played to a 1-1 draw in Dallas in April during the regular season, and a 3-3 draw in St. Louis to close out August.\n\nInformation from The Associated Press was used in this recap."
-    },
-    {
-      "story_id": "50708428",
-      "headline": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
-      "summary": "Australian soccer official and Manchester City board member Simon Pearce was found to have \"lied consistently\" to the independent commission which ruled the Premier League giants were guilty of a disguised funding scheme.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756616_1296x729_16-9.jpg",
-      "published_utc": "2026-12-06T23:41:37Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "AAP",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort",
-      "stream_url": "",
-      "body": "Australian soccer official and Manchester City board member Simon Pearce was found to have \"lied consistently\" to the independent commission which ruled the Premier League giants were guilty of a disguised funding scheme.\n\nEnglishman Pearce, the Sydney-based Melbourne City vice-chairman and a founding board member of the Australian Professional Leagues (APL), was the \"principal guiding hand\" behind the alleged \u00a3900 million scheme, the commission said.\n\nCity were found to have inflated revenues and disguised costs over a nine-season period through a series of \"sham\" arrangements, with the commission concluding they \"clearly intended to circumvent Premier League rules.\"\n\nThe commission's full 958-page decision was published on Sunday, revealing City chief executive Ferran Soriano had \"sought to mislead\" it about his knowledge of and understanding of how sponsorship fees were funded when he gave evidence.\n\nIt added former PR executive Pearce \"lied consistently and repeatedly\" in his evidence and said he was the main architect of the disguised funding scheme, adding he'd been instrumental in its daily operation and in convincing Abu Dhabi sponsors to participate.\n\nThe commission also concluded Pearce was \"a wholly unreliable witness on whose evidence we could by and large place no weight.\"\n\nPearce was one of eight senior figures at the club who were aware of the scheme, the commission said, while it added there was \"no direct evidence\" the club's Emirati owner, Sheikh Mansour, knew.\n\nThe Premier League confirmed the appeal hearing in the case would begin \"shortly\" with a decision expected next year.\n\nManchester City responded by saying the publication of the full decision \"reveals publicly for the first time the body of evidence that the club provided to the Premier League Commission, which was wrongly rejected.\"\n\nIt added: \"Until now, the club has been constrained from publicly sharing its evidence due to the restrictions of the Premier League process.\n\n\"The full ruling clearly shows that Abu Dhabi-based sponsors, and their shareholder, the Government of Abu Dhabi, confirmed, and provided contemporaneous evidence, to the Premier League's Commission, that the club's owner did not fund their sponsorships.\n\n\"Rather, the documents reveal that part of the funding for the sponsorship contracts signed by these sponsors was provided by the Government of Abu Dhabi, in-line with its long established, and publicly stated, strategic objective to promote tourism and investment in Abu Dhabi, through major cultural and sporting initiatives, events and associations.\n\n\"All payments in question were therefore permissible under the Premier League's rules and appropriately accounted for.\n\n\"Today's publication serves to reinforce the club's firm position that, on multiple grounds, the ruling contains clear material errors, of law, principle and fact, and is unsafe.\n\n\"MCFC will continue to respect due process and is necessarily restricted in what it can say further until all proceedings are complete.\""
-    },
-    {
-      "story_id": "50708498",
-      "headline": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
-      "summary": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/22e03359-3c8c-431f-b6bd-35a647a8f9ef/22e03359-3c8c-431f-b6bd-35a647a8f9ef.jpg",
-      "published_utc": "2026-12-06T23:29:26Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50708498/game-highlights",
-      "stream_url": "",
-      "body": ""
     },
     {
       "story_id": "50708144",
@@ -9376,18 +9719,46 @@
       "body": "If you've ever worn a UFC light heavyweight championship belt, watch out for Navajo Stirling.\n\nHis two most recent victories have come against former 205-pound champions, both knockouts. After a first-round finish of Jan Blachowicz in August, the New Zealander knocked out Ji\u0159\u00ed Proch\u00e1zka in Saturday's UFC Fight Night main event in Qatar.\n\nAs a result, Stirling leapfrogs Proch\u00e1zka in the ESPN divisional rankings, rising to No. 3 at light heavyweight. After his fourth straight knockout overall, Stirling (12-0) is right behind the division's champion, Carlos Ulberg, Stirling's training partner at City Kickboxing in Auckland. The No. 1 ranking belongs to former champion Magomed Ankalaev, who called out Stirling after Saturday's fight.\n\nThe weekend's UFC fights also led to changes in the featherweight and men's flyweight top 10s. Aljamain Sterling lost a 145-pound fight to Kevin Vallejos and drops four spots to No. 7, right below Vallejos. At 125 pounds, Kyoji Horiguchi moves up one position to No. 6 after beating Asu Almabayev, who remains 10th.\n\nHere are the ESPN pound-for-pound MMA rankings and a list of current UFC champions in all weight classes.\n\nResults are current; rankings as of Nov. 24. To be eligible for the rankings, a fighter must have competed over the past 12 months or must have an upcoming fight booked. Fighters who have been dropped for inactivity can be reinstated only after they compete.\n\nHEAVYWEIGHT (up to 265 pounds)\n\nLIGHT HEAVYWEIGHT (up to 205 pounds)\n\nMIDDLEWEIGHT (up to 185 pounds)\n\nWELTERWEIGHT (up to 170 pounds)\n\nLIGHTWEIGHT (up to 155 pounds)\n\nFEATHERWEIGHT (up to 145 pounds)\n\nMEN'S BANTAMWEIGHT (up to 135 pounds)\n\nMEN'S FLYWEIGHT (up to 125 pounds)\n\nWOMEN'S BANTAMWEIGHT (up to 135 pounds)\n\nWOMEN'S FLYWEIGHT (up to 125 pounds)\n\nSTRAWWEIGHT (up to 115 pounds)"
     },
     {
-      "story_id": "50708457",
-      "headline": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-      "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/fffd14c8-e6b5-4a24-9d7b-d753a2e098a1/fffd14c8-e6b5-4a24-9d7b-d753a2e098a1.jpg",
-      "published_utc": "2026-12-06T23:50:32Z",
+      "story_id": "50707586",
+      "headline": "Week 13 winners and losers: Carnell Tate and Rome Odunze deliver; Joe Burrow flops",
+      "summary": "Carnell Tate and Rome Odunze propelled fantasy teams in Week 13, while Joe Burrow led the biggest disappointments.",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756595_1296x729_16-9.jpg",
+      "published_utc": "2026-12-07T00:03:46Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Turron Davenport",
+      "byline": "Matt Bowen and Tristan H. Cockcroft",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
+      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50707586/nfl-week-13-fantasy-football-winners-losers-injuries-rankings-more",
       "stream_url": "",
-      "body": "NASHVILLE, Tenn. -- Tennessee Titans quarterback Cam Ward entered his postgame news conference through a different door from normal. Maybe it was because the Titans' 27-20 win over the Washington Commanders was a different result from usual at Nissan Stadium.\n\nIt was just the Titans' second home win in two seasons.\n\n\"Every door in the building is a winning door this week,\" Ward said as he walked to the podium.\n\nWard and the Titans have faced heavy criticism after starting the season 1-10 under coach Robert Saleh. There were questions about whether Ward should be the quarterback of the future. The Titans decided to shift their philosophy toward a more tailored fit to Ward after their 26-20 win over the Indianapolis Colts in Week 6 -- giving the second-year quarterback the chance to show he can be a franchise guy.\n\nSaleh seems to be pretty convinced after Ward's 285 passing yards and two touchdowns against the Commanders.\n\n\"Cam's it, man,\" Saleh said. \"I know I've been saying it since training camp, and it hasn't always been great early in the season, but if I'm a Titans fan, I'm super excited about our quarterback.\"\n\nTitans general manager Mike Borgonzi told NFL Network's Cameron Wolfe that Ward will be their quarterback next season as well.\n\n\"That was always the plan,\" Ward said when asked after the game whether Borgonzi told him he's the guy.\n\nWard was pleased with his standout performance, but he's more focused on helping the Titans get wins, something they've done only five times in two seasons with him at quarterback.\n\n\"I take it one day at a time,\" said Ward, the No. 1 pick of the 2025 draft. \"The building knows who I am as a quarterback, and I know who I am in a quarterback. They took me that high in the draft for a reason. The biggest thing for myself is that I'm just trying to win football games. I don't care if it's 27-20 or if it's 2-0.\"\n\nWard and rookie receiver Carnell Tate can be an integral part of the Titans turning things around. The young quarterback and receiver had their best showing as a duo Sunday with Tate's 187 receiving yards setting the Titans/Oilers record for most in a single game by a rookie.\n\nTate got started immediately when he hauled in a pass from Ward on the first offensive play from scrimmage and took it 83 yards for the touchdown. The receiver whose speed was questioned after running a 4.5-second time in the 40-yard dash at the combine reached 21.2 mph as he outran the Commanders' defense to the end zone.\n\nWard and Tate combined for three explosive plays. According to the Elias Sports Bureau, Tate's 174 receiving yards in the first half were the most in a half by a rookie since 1978, tying Hall of Famer Jerry Rice's Dec. 9, 1985, second-half performance for the San Francisco 49ers.\n\nFittingly, when the game was on the line on third-and-5 after the two-minute warning, Titans offensive coordinator Brian Daboll relied on Ward and Tate to get the first down by calling a screen play to seal the victory. Tate delivered with a 13-yard gain.\n\n\"No other point in the game I would rather want the ball than when the game's on the line to go out there and make a play and show the team what I could do for them,\" Tate said.\n\n\"That connection between Cam and Carnell,\" Saleh said. \"Get used to it, it's going to be a hell of a connection for a long time.\""
+      "body": "The Tennessee Titans' young combination of QB Cam Ward and WR Carnell Tate was one of the biggest stories of Week 13 in the NFL, as the duo helped lead the Titans over the Washington Commanders. Both shined in fantasy and eclipsed 26 points in the process.\n\nOn the flip side, Joe Burrow and the Cincinnati Bengals were largely shut down by the Cleveland Browns, and Burrow was limited to his fewest fantasy points in a game this season. If there's a silver lining, it's that Ja'Marr Chase still managed a big day, bouncing back from a quiet Week 12.\n\nThe fantasy playoffs are just about here, making this one of the most fun times of the season. So, who were the big winners and losers around the league in Week 13? Matt Bowen and Tristan H. Cockcroft offer their analysis.\n\nJump to a topic:\n\nRanking winners | Ranking losers\n\nBiggest injuries and what's next\n\nRanking fantasy winners of Week 13\n1. Carnell Tate, WR, and Cam Ward, QB, Tennessee Titans\nTate scored a career-best 30.7 points in Sunday's win over the Commanders (his second straight game with 22 or more points), catching six of nine targets for 187 yards and a touchdown. Big throws here from Ward, too. The Titans quarterback had 26.1 points, finishing with 285 yards passing and two touchdowns, plus he rushed for seven yards and another score. With 22 or more points in four of his last five games, Ward will be in my QB1 ranks for the Week 14 matchup versus Detroit, while managers can play Tate as a WR2. -- Bowen\n\n2. Rome Odunze, WR, Chicago Bears\nHe's thriving when QB Caleb Williams gets significant time to throw, as they connected for a pair of scramble-drill touchdowns to pad Odunze's season-best 29.9 fantasy point total. It's a critical part of their QB-WR connection, as Williams has amassed nine of his 15 passing attempts for the season when he has at least three seconds to throw, while Odunze's 28 receptions and five touchdowns are league-leading totals when his quarterback gets at least that much time. Consider Odunze back to fantasy WR2 status while TE Colston Loveland is sidelined. -- Cockcroft\n\n3. Brock Purdy, QB; Keenan Allen, WR, San Francisco 49ers\nPurdy scored 29.32 points in the road win over the Giants (his fourth straight game with 22 or more points), throwing for 308 yards and four touchdowns, plus he added 10 yards rushing on four carries. Allen saw a bump in usage with Deebo Samuel Sr. out (shoulder), catching all seven of his targets for 99 yards and a touchdown, which resulted in season-high 22.9 points. With a tougher matchup versus the Rams defense in Week 14, Purdy will stay in the QB1 mix, while Allen has flex value if Samuel is still down. -- Bowen\n\n4. Jordan Love, QB, Matthew Golden, WR, and Christian Watson, WR, Green Bay Packers\nLove used the vertical passing game on Sunday to throw for 344 yards and three touchdowns versus the Saints, finishing with 23.76 points. Golden had 25.6 points, catching six of nine targets for 136 yards and a touchdown, while Watson (20.3 points) brought in four of seven for 103 yards and a score. Looking at the Week 14 game versus a Bills defense playing really good football, Love should be viewed as a fringe QB1 with Watson as a lower-tier WR1 and Golden in the upper WR2 range. -- Bowen\n\n5. Shedeur Sanders, QB, Cleveland Browns\nIs Sanders -- gasp -- a fantasy starter? Well ... perhaps not quite yet, but if he's going to attempt double-digit carries every week, as he has in both of his 2026 starts, he could warrant matchups or superflex appeal. Sanders has now scored 20-plus fantasy points in three of his nine career NFL starts, including both of those that came in 2026. He's a risk/reward superflex against the Atlanta Falcons, who have afforded quarterbacks 17.8 fantasy points per game, in Week 14. -- Cockcroft\n\nRanking fantasy losers of Week 13\n1. Joe Burrow, QB, Cincinnati Bengals\nHis 10.24 fantasy points were his fewest in a game all season, and the lone positive was that at least he maintained elite chemistry with Ja'Marr Chase, who accounted for 12 of Burrow's 24 completions and 172 of 306 yards. Outside of that, Burrow was sacked five times, contacted 17 times, intercepted once and forced to settle for a field goal in a first-and-goal at the Cleveland Browns' one-yard line to conclude the second quarter. Tee Higgins' (hamstring) absence is having a decidedly adverse impact upon the offense, and his status for Week 14 against the Kansas City Chiefs will go a long way towards determining how close Burrow belongs to the top of the quarterback rankings. -- Cockcroft\n2. Malik Nabers, WR, New York Giants\nThis was not a good fantasy day for Nabers, whose 4.7 fantasy points were his fewest since Week 2, but he's still enough of a focal point in the offense to warrant regular WR2 status. That said, Nabers might be the only Giant worthy of a weekly lineup spot, with certain matchup-driven exceptions. That's because for the third consecutive week, Giants QB Jameis Winston converted a goal line carry for a touchdown. His role is representative of the Giants' creativity but also detracts from fantasy-relevant scoring opportunities for the team's quarterbacks and running backs. -- Cockcroft\n\n3. Mike Evans, WR, San Francisco 49ers\nHis 9.4 fantasy points represent the second straight week he has been held beneath 10. Evans did, however, run a season-high 28 routes, and he might have had a chance at a touchdown had Giants CB Paulson Adebo not committed a pass interference penalty against him in the end zone. Evans should remain a fantasy WR2 despite a challenging Week 14 matchup against the Los Angeles Rams. -- Cockcroft\n\n4. Trevor Lawrence, QB, Jacksonville Jaguars\nLawrence rushed for 46 yards and a touchdown in Sunday's loss to the Bears, but he really struggled as a thrower versus the Bears defense in rough weather conditions at Soldier Field (rain/wind). Lawrence completed only 47.4% of his passes, finishing with 149 yards, and he threw three interceptions versus a Bears defense that played a lot of zone coverage. Lawrence will look to rebound in the Week 14 game versus Pittsburgh. ---Bowen\n\n5. D'Andre Swift, RB, Chicago Bears\nA week after scoring 29.2 points versus the Lions on Thanksgiving, Swift had a rough afternoon versus the Jags' defense, checking-in with only 3.5 points. Swift didn't factor into the pass game (one target, zero receptions), and he rushed for just 35 yards on 12 carries, while Kyle Monangai played the role of the closer in this one, finishing with 68 total yards on 13 touches. With a positive Week 14 matchup versus the Dolphins up next, Swift fits as an RB2, but Monangai's usage caps his ceiling. -- Bowen\n\n6. Omarion Hampton, RB, Los Angeles Chargers\nAfter scoring 15.9 PPG over his last three, Hampton finished with only 4.9 points in Sunday's loss to the Bucs. However, even with the lower numbers versus Tampa's run front (49 yards rushing), Hampton still saw 16 carries, and he's now had at least 15 touches in four straight games. That's a positive with a much more favorable matchup in Week 14 versus the Raiders. He'll stay in my RB2 ranks for that one. -- Bowen\n\n7. Chris Olave, WR, New Orleans Saints\nAfter exceeding 15 fantasy points in seven of his first 11 games, Olave scored 1.9 points in Week 13, his fewest in any non-injury shortened game. The Saints employed an exceedingly run-heavy game plan -- they attempted 41 carries compared to 24 throws in a game they lost, 33-30 -- but Rattler's accuracy also hindered Olave's results. Olave has averaged 12.6 fantasy points in games started by Rattler, and 15.8 in those started by anyone else. Downgrade him to a borderline WR2/3 for Week 14 against the Carolina Panthers. -- Cockcroft\n\nInjury impact\n\nJahmyr Gibbs, RB, Detroit Lions\n\nWhat we know: Gibbs injured his knee or lower leg on a fourth-quarter rushing attempt, limping to the sidelines before being carted to the locker room. He was later spotted warming up on the sidelines but did not re-enter the game.\n\nWhat's next: That Gibbs had the appearance of preparing to play at least alleviates any panic that he suffered a serious, long-term injury, though he will certainly now need to be monitored throughout the practice week. Before getting hurt, he cleared the 350 fantasy point hurdle for the season, in what was only his 12th game of the season. Gibbs is fantasy football's No. 1 player, and the Lions' offense would take a huge step backwards if the team has to turn to Sione Vaki and/or Jacob Saylors at running back. -- Cockcroft\n\nJayden Daniels, QB, Washington Commanders\n\nWhat we know: Daniels injured his ankle on the opening drive of the game versus Tennessee, and he was carted to the locker room. Listed as questionable, Daniels returned (briefly) in the second quarter, before exiting to the locker room again. He was later ruled out of the game.\n\nWhat's next: Marcus Mariota relieved Daniels on Sunday, finishing with 19.5 points. Mariota threw for 240 yards, plus he rushed for 59 yards and a touchdown on five carries. If Daniels can't go in Week 14 versus an up and down Houston defense, Mariota (with his ability to create dual-threat numbers) fits as a Superflex starter. -- Bowen\n\nMichael Penix Jr., QB, Atlanta Falcons\n\nWhat we know: Penix, who was questionable this week with a back injury, left in the first quarter after suffering a shoulder injury versus the Lions. Penix went to the locker room, and he was later declared out for the game.\n\nWhat's next: Andy Dalton stepped in for Penix on Sunday, throwing for 253 yards and a touchdown -- with two interceptions. The turnovers count, but Dalton did find his top targets, as he delivered the ball to Drake London (eight receptions, 88 yards, one touchdown) and Bijan Robinson (six receptions, 74 yards). If Penix is out for the Week 14 game versus Cleveland, Dalton can do enough to keep this Falcons pass game competitive. -- Bowen"
+    },
+    {
+      "story_id": "41679163",
+      "headline": "Which player has the most career points in NHL history?",
+      "summary": "Wayne Gretzky leads the list of NHL players with the most career points. Check out other top performers now.",
+      "image": "https://a.espncdn.com/photo/2024/0419/r1321382_608x342_16-9.jpg",
+      "published_utc": "2026-12-06T23:54:40Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "Keith Jenkins",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nhl/story/_/id/41679163/which-player-most-career-points-nhl-history",
+      "stream_url": "",
+      "body": "Wayne Gretzky owns a laundry list of NHL records, including the mark for the most career points. A player earns a point by either scoring a goal or getting an assist, which is credited to up to two players who pass the puck toward a teammate who scores. Gretzky's 894 career goals plus his 1,963 career assists give him a grand total of 2,857 points over his illustrious 20-year career. That's nearly 1,000 more than any other player.\n\nShop the latest NHL gear from Fanatics\n\nTake a look at the players with the most career points in NHL history below:\n\n*Denotes active player\n\nWayne Gretzky, 2,857 (894 goals + 1,963 assists)\nJaromir Jagr, 1,921 (766 goals + 1,155 assists)\nMark Messier, 1,887 (694 goals + 1,193 assists)\nGordie Howe, 1,850 (801 goals + 1,049 assists)\nRon Francis, 1,798 (549 goals + 1,249 assists)\n*Sidney Crosby, 1,782 (663 goals + 1,119 assists)\nMarcel Dionne, 1,771 (731 goals + 1,040 assists)\nSteve Yzerman, 1,755 (692 goals + 1,063 assists)\nMario Lemieux, 1,723 (690 goals + 1,033 assists)\n*Alex Ovechkin, 1,696 (931 goals + 765 assists)\nJoe Sakic, 1,641 (625 goals + 1,016 assists)\nPhil Esposito, 1,590 (717 goals + 873 assists)\nRay Bourque, 1,579 (410 goals + 1,169 assists)\nJoe Thornton, 1,539 (430 goals + 1,109 assists)\nMark Recchi, 1,533 (577 goals + 956 assists)\n\nCheck out the ESPN NHL hub page for the scores, standings, stats, schedules and more."
+    },
+    {
+      "story_id": "50708428",
+      "headline": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
+      "summary": "Australian soccer official and Manchester City board member Simon Pearce was found to have \"lied consistently\" to the independent commission which ruled the Premier League giants were guilty of a disguised funding scheme.",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756616_1296x729_16-9.jpg",
+      "published_utc": "2026-12-06T23:41:37Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "AAP",
+      "source": "ESPN",
+      "link": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort",
+      "stream_url": "",
+      "body": "Australian soccer official and Manchester City board member Simon Pearce was found to have \"lied consistently\" to the independent commission which ruled the Premier League giants were guilty of a disguised funding scheme.\n\nEnglishman Pearce, the Sydney-based Melbourne City vice-chairman and a founding board member of the Australian Professional Leagues (APL), was the \"principal guiding hand\" behind the alleged \u00a3900 million scheme, the commission said.\n\nCity were found to have inflated revenues and disguised costs over a nine-season period through a series of \"sham\" arrangements, with the commission concluding they \"clearly intended to circumvent Premier League rules.\"\n\nThe commission's full 958-page decision was published on Sunday, revealing City chief executive Ferran Soriano had \"sought to mislead\" it about his knowledge of and understanding of how sponsorship fees were funded when he gave evidence.\n\nIt added former PR executive Pearce \"lied consistently and repeatedly\" in his evidence and said he was the main architect of the disguised funding scheme, adding he'd been instrumental in its daily operation and in convincing Abu Dhabi sponsors to participate.\n\nThe commission also concluded Pearce was \"a wholly unreliable witness on whose evidence we could by and large place no weight.\"\n\nPearce was one of eight senior figures at the club who were aware of the scheme, the commission said, while it added there was \"no direct evidence\" the club's Emirati owner, Sheikh Mansour, knew.\n\nThe Premier League confirmed the appeal hearing in the case would begin \"shortly\" with a decision expected next year.\n\nManchester City responded by saying the publication of the full decision \"reveals publicly for the first time the body of evidence that the club provided to the Premier League Commission, which was wrongly rejected.\"\n\nIt added: \"Until now, the club has been constrained from publicly sharing its evidence due to the restrictions of the Premier League process.\n\n\"The full ruling clearly shows that Abu Dhabi-based sponsors, and their shareholder, the Government of Abu Dhabi, confirmed, and provided contemporaneous evidence, to the Premier League's Commission, that the club's owner did not fund their sponsorships.\n\n\"Rather, the documents reveal that part of the funding for the sponsorship contracts signed by these sponsors was provided by the Government of Abu Dhabi, in-line with its long established, and publicly stated, strategic objective to promote tourism and investment in Abu Dhabi, through major cultural and sporting initiatives, events and associations.\n\n\"All payments in question were therefore permissible under the Premier League's rules and appropriately accounted for.\n\n\"Today's publication serves to reinforce the club's firm position that, on multiple grounds, the ruling contains clear material errors, of law, principle and fact, and is unsafe.\n\n\"MCFC will continue to respect due process and is necessarily restricted in what it can say further until all proceedings are complete.\""
     },
     {
       "story_id": "50708131",
@@ -9402,34 +9773,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50708131/fc-dallas-vs-st-louis-city-sc-game-highlights",
       "stream_url": "",
       "body": ""
-    },
-    {
-      "story_id": "50708062",
-      "headline": "Arsenal held to 1-1 draw by Tottenham in London derby",
-      "summary": "Gabriel Magalh\u00e3es' 74th-minute header rescues a late point for the Gunners against a spirited Tottenham side in the north London derby.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_EPL_Highlight_Arsenal_held_to_11_draw_by_Tottenham_in_London_derby_2026712_AUS_ONLY/dm_261206_EPL_Highlight_Arsenal_held_to_11_draw_by_Tottenham_in_London_derby_2026712_AUS_ONLY.jpg",
-      "published_utc": "2026-12-06T22:57:33Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50708062/arsenal-held-1-1-draw-tottenham-london-derby",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50708107",
-      "headline": "Crosby scores twice, including OT winner as Penguins beat Sharks, 3-2",
-      "summary": "\u2014 Sidney Crosby scored twice, including the deciding goal at 3:05 of overtime and the Pittsburgh Penguins beat the San Jose Sharks 3-2 on Sunday.",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892871.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-06T23:03:32Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892871",
-      "stream_url": "",
-      "body": "PITTSBURGH -- \u2014 Sidney Crosby scored twice, including the deciding goal at 3:05 of overtime and the Pittsburgh Penguins beat the San Jose Sharks 3-2 on Sunday.\n\n\r\nCrosby was on a breakaway when he beat Yaroslav Askarov to the glove side for the game-winning goal.\n\n\r\nCrosby tied the game, 2-2, at 7:37 of the third period and continued a five-game point streak with a power-play goal. Rutger McGroarty also scored in back-to-back games for the first time in his career for the Penguins, who have won four of their last six games following a stretch where they lost 10 of 12 overall.\n\n\r\nSergei Murashov stopped 29 shots for the Penguins.\n\n\r\nIvar Stenberg continued a career-long six-game point streak with a power-play goal, while Will Smith also scored for the Sharks. It\u2019s the fourth straight game the Sharks scored a power-play goal.\n\n\r\nMacklin Celebrini had two assists and passed Steve Yzerman for the eighth-most career points by a player 20 or younger. Celebrini\u2019s five-game goal streak ended, but his six-game point streak continued.\n\n\r\nMason Marchment took warm-ups, but was a late scratch with a lower-body injury.\n\n\r\nAskarov made 30 saves for the Sharks, who've lost seven of their last 10 games.\n\n\r\nEvgeni Malkin extended a four-game point streak for Pittsburgh with two assists and tied Gary Roberts for the second-most points among skaters 40 or older in franchise history.\n\n\r\nErik Karlsson had two assists and tied Brian Leetch for ninth-most multipoint games by a defenseman in NHL history and passed Denis Potvin for 10th-most by a defenseman.\n\n\r\nUp next\r\nSharks: Host Seattle on Tuesday.\n\n\r\nPenguins: Finish a three-game homestand Tuesday against Chicago.\n\n\r\n------\n\n\r\nAP NHL: https://apnews.com/hub/nhl"
     },
     {
       "story_id": "50701117",
@@ -9530,32 +9873,32 @@
       "body": ""
     },
     {
-      "story_id": "50703785",
-      "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756474_608x342_16-9.jpg",
-      "published_utc": "2026-12-06T23:21:37Z",
+      "story_id": "50708715",
+      "headline": "Shedeur Sanders pays homage to dad Deion with high step in Browns' win",
+      "summary": "Shedeur Sanders paid homage to his father Deion Sanders with an impromptu high step as part of his 75-yard rushing effort in the Browns' victory.",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756571_1296x729_16-9.jpg",
+      "published_utc": "2026-12-06T23:50:44Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "NFL Nation",
+      "byline": "Daniel Oyefusi",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+      "link": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
       "stream_url": "",
-      "body": "The Sunday slate for Week 13 of the 2026 NFL season began with some surprising results.\n\nIn a rainy game at Soldier Field, the Bears forced four turnovers in a comfortable win over the Jaguars. Niners quarterback Brock Purdy threw for four touchdowns in his return from injury, defeating the Giants. And Browns quarterback Shedeur Sanders led the team with 75 rushing yards in a crucial divisional win over the Bengals.\n\nOur NFL Nation reporters react to all the action, answering lingering questions coming out of each game. Fantasy football analysts Matt Bowen and Tristan Cockcroft also have fantasy takeaways from each matchup.\n\nLet's get to it with the biggest lessons from Sunday.\n\nJump to:\n\nJAX-CHI | LAC-TB | GB-NO\n\nCIN-CLE | DET-ATL\n\nSF-NYG | WSH-TEN\n\nCatch up on Thursday:\n\nKC-LAR\n\nChicago 27, Jacksonville 9\nCatch up on the action: Box score | Recap\n\nBears\nWhat did the Bears' defense prove against the Jaguars? This was a study in situational resilience. The Bears struggled against the run early -- Trevor Lawrence's legs provided Jacksonville's best offense -- before flipping the game with three second-half interceptions. Chicago held the Jaguars' No. 4 scoring offense to 3-of-16 on third down and 149 passing yards and forced four turnovers. On a day when the Bears' offense struggled early, the gritty efforts of the defense, including Jaylon Johnson's breakout performance (two picks along with his first-career sack), carried Chicago to back-to-back 10-win seasons.\n\nKey stat to know: Caleb Williams sparked the Bears' offense with the deep ball. He connected with Rome Odunze on a 49-yard touchdown and with Zavion Thomas on a 32-yard TD in less than a two-minute span. He then hit Odunze for a 44-yard touchdown late in the fourth quarter, marking Williams' fifth career game with multiple touchdowns of 20-plus air yards. That's the most by any quarterback since he entered the league in 2024. -- Courtney Cronin\n\nNext game: at Dolphins (Sunday, 1 p.m. ET)\n\nJaguars\nAre the Jaguars in trouble? Without their three best offensive players -- running back Bhayshul Tuten, receiver Parker Washington and tight end Brenton Strange -- the Jaguars compounded things with a litany of mistakes. They had three interceptions thrown by Trevor Lawrence, two dropped passes by Jakobi Meyers, and a muffed punt and fumbled kickoff return by Alijah Huzzie. The defense also hurt the cause with three dropped interceptions (two by cornerback Montaric Brown). With Pittsburgh, Houston and Dallas over the next three weeks -- and no clear indication when Washington (shoulder), Tuten (left foot) or Strange (concussion) will be back -- their AFC South lead could slip away.\n\nWhat to make of the QB performance: It was a struggle for the second time in three weeks. Lawrence threw three interceptions for the first time since Week 12 of 2025. One interception was due to his arm being hit as he released the ball, but the other two were poor decisions. The Bears' pass rush battered him all day. Was it partly due to not having his top three options? Absolutely, but Lawrence failed to raise his level in their toughest test of the season. -- Michael DiRocco\n\nBest quote from the locker room: Meyers on the Jaguars' self-inflicted mistakes: \"If you punch yourself in the face, I'm sure you wouldn't like that one too much.\"\n\nNext game: vs. Steelers (Monday, 8:15 p.m. ET)\n\nFantasy football takeaway: Bears WR Rome Odunze is thriving when QB Caleb Williams gets significant time to throw, as they connected for a pair of scramble-drill touchdowns to pad Odunze's season-best 29.9 fantasy point total. It's a critical part of their QB-WR connection, and Odunze will play a larger part in the offense while TE Colston Loveland is sidelined. Consider Odunze back to fantasy WR2 status. -- Cockcroft\n\nTampa Bay 20, L.A. Chargers 12\nCatch up on the action: Box score | Recap\n\nBuccaneers\nDo the Bucs have the stingiest defense in the NFL? Tampa Bay came into the game leading the NFL in interceptions and total takeaways, and it added two interceptions in the second quarter alone. The Buccaneers kept the Chargers out of the end zone and pressured quarterback Justin Herbert on 49% of his dropbacks, the highest pressure rate by them in a game since 2024 (63%), per ESPN Research. It was also the highest pressure rate against Herbert since the Chargers' wild-card playoff loss to the Patriots (53%) last season.\n\nWhat to make of the QB performance: This was arguably Baker Mayfield's best game of the season. He finished the first half going 14-of-17 for 185 yards, a touchdown and a 131.6 QB rating. He was perfect on throws of 10 or more air yards in the first half (7-of-7 for 114 yards) -- a first for a Bucs QB since ESPN started tracking air yards in 2006 and tied for the best of anyone this season. He also dove over the pile for a TD on fourth-and-1. -- ESPN staff\n\nNext game: at Ravens (Sunday, 1 p.m. ET)\n\nChargers\nWhat do the Chargers have left to play for? Pride. With the Browns' win, and an 11th loss by the Chargers, they are officially out of the playoffs. There's a lot to unpack after this game -- and after this season -- for an L.A. team that never seemed to find its footing this season. With this loss, it now has a 21% chance to land the No. 1 pick in the draft. So now the Chargers are playing for their jobs while focusing on building for the future. Will that future include a coaching/coordinator change? Only time will tell. But an interesting draft class will be awaiting a team with glaring needs.\n\nWhat to make of the QB performance: Herbert was back on the field Sunday after missing last week (concussion), but he struggled mightily. He went 17-of-28 for 189 yards, and his two picks made for his fourth multiple-interception game of the year. He now has 13 interceptions through the 11 games, already tying his interception total from last season. -- ESPN staff\n\nNext game: at Raiders (Sunday, 4:05 p.m. ET)\n\nFantasy football takeaway: Chargers WR Ladd McConkey's season has been immensely frustrating because of the struggles of this offense and his own injuries. But he has 23 targets and 43.7 fantasy points across the past three weeks, his best three-game stretch all year. He's a risk/reward lineup option, though the latter seems likely to ring louder in favorable matchups over the next two weeks (at Raiders in Week 14, vs. 49ers in Week 15). -- Cockcroft\n\nGreen Bay 33, New Orleans 20\nCatch up on the action: Box score | Recap\n\nPackers\nWhat does beating the Saints prove? Not a ton. It took the Packers until the third quarter to pull away from a three-win team. To be sure, they looked explosive in doing so after a blah first half in which they ran only 19 plays and managed 10 points. Coming off two losses in which they combined for 23 points, at least the Packers found some mojo with their deep passing game. They improved to 7-5, which keeps them in the hunt for a wild-card spot, but they did little to make anyone think they can beat a top-tier opponent like the Bills, who are coming to Lambeau Field next week.\n\nTrend to watch: After connecting with WR Matthew Golden for 53 yards, QB Jordan Love hit Christian Watson for a 57-yard TD, marking Love's sixth completion of 50-plus yards this season. It's also the second time this season Love has had multiple completions of 50-plus yards in the same game. He now has an NFL-best three touchdowns on passes at least 40 yards downfield this season. -- Rob Demovsky\n\nNext game: vs. Bills (Sunday, 8:20 p.m. ET)\n\nSaints\nThe Saints looked better vs. Packers, but does it matter at 3-9? The Saints have often pointed out how many close games they've been in this season, but they've been on the losing side of most of them. That happened again Sunday, when they showed significant improvement in the run game, started faster, and played well in the passing game despite using backup quarterback Spencer Rattler. Saints owner Gayle Benson already said she is not making in-season changes, so those improvements feel too little, too late. With fans already showing their dissatisfaction by selling their tickets to Packers fans and calling for the staff to be fired, improvements at this stage don't mean much.\n\nWhat to make of the QB performance: Rattler, starting in place of the injured Tyler Shough, finished the game 12-of-24 for 114 yards, two touchdowns, one interception and another turnover (a botched snap that led to a Packers touchdown). He was aided by the Saints' best rushing performance in several years, but he didn't do enough to keep pace with the Packers' passing game. -- Katherine Terrell\n\nNext game: at Panthers (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: Packers QB Jordan Love used the vertical passing game to throw for 344 yards and three touchdowns, finishing with 23.76 points. Love has now scored 21 or more points in three of his past five starts, and he should be viewed as a matchup-based starter moving forward. With a Week 14 game versus a Bills defense that's playing really well, we will have Love ranked as a fringe QB1. -- Bowen\n\nCleveland 27, Cincinnati 10\nCatch up on the action: Box score | Recap\n\nBrowns\nDid Shedeur Sanders inspire enough confidence that the Browns can still make a playoff push? In his second start of the season, the quarterback showed marked improvement with a clean and efficient performance. He displayed his accuracy on a 66-yard catch-and-run touchdown by receiver KC Concepcion in the first quarter, and Sanders led Cleveland with 75 rushing yards off smart scrambles. His performance, combined with a swarming effort from Cleveland's defense (five sacks on Joe Burrow), allowed the Browns to win their first game of the season by more than one score. If Sanders maintains this level of play, the Browns should stay in the playoff race over the final month of the season.\n\nTrend to watch: Defensive end Jared Verse, who was acquired in the Myles Garrett trade, has sacks in the past two games after recording none in his first 10 appearances with the Browns. He had a team-high 1.5 sacks Sunday as Burrow was pressured a season-high 19 times. -- Daniel Oyefusi\n\nNext game: vs. Falcons (Sunday, 1 p.m. ET)\n\nBengals\nIs Cincinnati's offense balanced enough to withstand a sluggish passing game? No. The Bengals have designed the team to lean on quarterback Joe Burrow. And even on a day when Ja'Marr Chase was heavily involved (12 catches, 172 yards), it wasn't enough. In three straight rain games, it has become apparent the run game isn't giving Cincinnati what it needs to put teams away. The Bengals, who notched their lowest point total of the season Sunday, were chasing the game. But that still doesn't excuse a rushing attack that totaled just 61 yards on 17 carries.\n\nWhat to make of the QB performance: There were very few bright spots for Burrow for myriad reasons -- constant pressure, a very good plan from Cleveland's defense and another rainy game without wide receiver Tee Higgins. But even then, the intermediate pass game struggled before things really got out of reach in the fourth quarter. Burrow was sacked five times and hit 18 times. -- Ben Baby\n\nNext game: vs. Chiefs (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: Is Browns QB Shedeur Sanders -- gasp -- a fantasy starter? Well, perhaps not quite yet, but if he has double-digit carries, as he has in both of his 2026 starts, there could be some matchups and/or superflex appeal. Sanders now has three games of 20-plus fantasy points in his nine career NFL starts. He's a risk/reward superflex against the Falcons in Week 14. -- Cockcroft\n\nDetroit 20, Atlanta 12\nCatch up on the action: Box score | Recap\n\nLions\nIs Lions RB Jahmyr Gibbs the NFL's top RB? Despite a slow start, an injury scare of his own and the loss of LT Penei Sewell to injury, Gibbs continued to build his case for MVP and as the NFL's top RB. In a head-to-head matchup against Bijan Robinson, Gibbs accounted for 125 scrimmage yards and a TD compared to Robinson's 92 scrimmage yards. Gibbs, who was returning to his home state, was showered with MVP chants after a third-quarter scoring drive in which he accounted for 75 scrimmage yards and a 3-yard touchdown.\n\nWhat to make of the QB performance: The first half was a weird one for the Lions, who entered the break with a 7-2 lead, but quarterback Jared Goff helped the Lions pull away in Atlanta. He finished the day 19-for-29 for 258 yards, including a 38-yard touchdown to wide receiver Isaac TeSlaa and zero interceptions. -- Eric Woodyard\n\nNext game: vs. Titans (Sunday, 1 p.m. ET)\n\nFalcons\nWhat will the Falcons do at quarterback the rest of the season? If Michael Penix Jr. is healthy, he will start. The Falcons still believe they need to see more, and there isn't much left to play for. But it wouldn't be outlandish to say Penix is playing for the starting role in 2027. That became even more apparent when the Falcons signed Daniel Jones last week. He's on the practice squad right now, but eventually Atlanta will want to see whether Jones is a scheme fit by getting him more reps in practice. And if Penix is not healthy, perhaps we;ll see Jones before the end of the season.\n\nMost surprising performance: In a matchup with fellow all-world running back Jahmyr Gibbs, Bijan Robinson turned in his worst rushing performance of the season with just 18 yards on 15 carries (he added six catches for 74 yards). Robinson's lowest rushing total of 2026 heading into Sunday was 61 (Week 6 against the Bears). -- Marc Raimondi\n\nNext game: at Browns (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: Falcons QB Andy Dalton threw for 253 yards and a touchdown -- with two interceptions. The turnovers don't help, but he did find his top targets, delivering the ball to Drake London (eight receptions, 88 yards, one touchdown) and Bijan Robinson (six receptions, 74 yards). If Penix can't go for the Week 14 game versus Cleveland, Dalton can do enough to keep this Falcons' pass game competitive. -- Bowen\n\nSan Francisco 33, N.Y. Giants 23\nCatch up on the action: Box score | Recap\n\n49ers\nWhat did QB Brock Purdy do for his MVP chances on Sunday? Purdy returned Sunday after missing Week 12 (ankle) and flying into New Jersey late on Saturday after the birth of his second child. He delivered another win as the 49ers inched closer to clinching a playoff spot and the NFC West division. Purdy wasn't perfect, missing some throws and reads he usually makes. But his overall performance -- 25-of-34 for 308 yards with four touchdown passes and no interceptions -- should firmly put him right back at or near the top of MVP ballots. The crowd in New Jersey could be heard chanting \"MVP\" in the fourth quarter.\n\nTrend to watch: Through the first 10 weeks, the 49ers' defense was fourth in the NFL in not allowing conversions of third-and-10 or longer (3-of-37 for 8.1%). Over the past three weeks, they have allowed eight conversions on 13 third-and-10-plus attempts (61.5%). The inability to get off the field in those situations has helped make the past two games much closer. -- Nick Wagoner\n\nBest quote from the locker room: Coach Kyle Shanahan on the importance of stacking another win in the NFC as they chase the top seed for the playoffs: \"I think they're all important regardless of who we go against, especially with some of the records in the NFC. It's a tight race for everybody, not only to win your division, but to try to get a home game. I don't think anyone's going to be able to let up.\"\n\nNext game: vs. Rams (Sunday, 4:25 p.m. ET)\n\nGiants\nDid the Giants prove they can hold their own against the best of the NFL? New York did prove it can compete against anyone, despite being short-handed and without invaluable pass rusher Abdul Carter. Two weeks after beating one of the AFC's best teams (Jacksonville), the Giants gave the NFC's best team (San Francisco) all it could handle deep into the fourth quarter. Quarterback J.J. McCarthy showed he can make big plays (two 40-plus-yard plays to Darnell Mooney and two TD passes). Guard Jon Runyan said during the week the Giants viewed themselves as a \"playoff team, a Super Bowl contender.\" Despite this loss, he might be right because the Giants are all but a lock to win the NFC East after the Commanders lost to the Titans.\n\nKey stat to know: McCarthy has a 137.5 QB rating on third downs. He started 6-of-6 on third downs against the 49ers, stretching into the third quarter. It allowed the Giants to move the chains and slow the 49ers offense. The only problem is that McCarthy threw incomplete on his final two third-down throws, and his last throw of the day (on first down) was an interception. -- Jordan Raanan\n\nNext game: at Seahawks (Sunday, 4:25 p.m. ET)\n\nFantasy football takeaway: For the third consecutive week, Giants QB Jameis Winston converted a goal-line carry for a touchdown. His role is representative of the team's creativity offensively, but also detracts from fantasy-relevant scoring opportunities for the team's quarterbacks and running backs. Outside of WR Malik Nabers, there isn't a Giants skill player worth starting in fantasy, except in the most favorable matchup circumstances. -- Cockcroft\n\nTennessee 27, Washington 20\nCatch up on the action: Box score | Recap\n\nTitans\nHas Titans QB Cam Ward emerged after win over the Commanders? Ward still has room for improvement, but it's pretty safe to say he is coming into his own after a 272-yard passing performance and win. He showed touch on a couple of deep passes to Carnell Tate, one of which was a surgical over-the-shoulder pass that traveled 40 air yards. Ward's feel for the pocket has gotten better as well, as shown by his ability to escape the pass rush on multiple occasions. He also had his fifth rushing touchdown of the season. The \"he only does well in garbage time\" crowd will have trouble discrediting Ward's performance. His fourth-quarter touchdown pass to Elic Ayomanor, with the pass rush closing in, sealed the game.\n\nMost surprising performance: Tate exploded for an 83-yard catch-and-run touchdown on the Titans' first offensive play from scrimmage. His top speed was 21.2 mph -- not bad for a player who was knocked for his speed in the predraft process. The rookie's breakout day continued with big plays for 30 and 44 yards, resulting in 174 receiving yards in the first half -- tied for the most in a half by a rookie since Jerry Rice in 1978, per Elias Sports Bureau. -- Turron Davenport\n\nNext game: at Lions (Sunday, 1 p.m. ET)\n\nCommanders\nHow does this impact the Commanders' playoff hopes? It's hard to think about the postseason after a loss to a team that entered 1-10. Washington did not resemble a playoff team in any fashion, with a defense that couldn't stop Tennessee when needed and allowed too many big passing plays. The offense struggled for a second consecutive game and hasn't shown the improvement desired -- or hoped for -- late in the season. It has taken a step back the past two weeks, a bad sign with five games left -- and now there are questions about QB Jayden Daniels' ankle.\n\nMost surprising performance: First-half offense. Washington's passing game showed no rhythm for a second consecutive game, and the Commanders received no help from the run game -- again. The Titans' defense, which allowed an average of 33.6 points the past six weeks, held the Commanders to 126 yards and three points. Tennessee pressured Washington on 29% of its dropbacks. -- John Keim\n\nBest quote from the locker room: \"Kick in the balls,\" guard Sam Cosmi said when asked about the loss. \"That's what it feels like.\"\n\nNext game: vs. Texans (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: Titans rookie WR Carnell Tate scored a career-best 30.7 points (his second straight game with 22 or more points), catching 6-of-9 targets for 187 yards and a touchdown. With the elevated level of play we are seeing from QB Cam Ward, Tate should be viewed as a solid WR2 with his upcoming schedule (@DET, IND, @LV). -- Bowen"
+      "body": "CLEVELAND -- Shedeur Sanders helped lead the Browns to an upset win over the Cincinnati Bengals at home on Sunday with an elite dual-threat performance -- and an uncanny resemblance to his father, Pro Football Hall of Famer Deion Sanders, along the way.\n\nWith 8:53 remaining in the second quarter, Sanders ripped off a 27-yard scramble along the Browns' sideline, high-stepping for several yards before he went out of bounds. The scramble was part of a 75-yard rushing effort for Sanders, who led the Browns on the ground in their 27-10 win over the Bengals.\n\nSanders, who completed 14 of 21 passes for 209 yards with two touchdowns, joined Josh Allen, Lamar Jackson and Jalen Hurts as the only quarterbacks in the last five seasons to record 200 passing yards, 75 rushing yards, two passing touchdowns and zero interceptions in a game.\n\n\"How many yards rushing did he have? What the s---?\" Browns coach Todd Monken said after the game. \"What a great job he did there making plays. I'm not sure about the high-step along the sideline s---, but I'm happy for him. Let's just start with what's really important. And that is for our team and for him, the expectation of a position. That's what we talk about all the time. It does not matter. Next man up. If you're in the NFL, you're elite. You're elite. I don't care what anybody else says. I don't care what anybody talks about. You put on this uniform, and you're an NFL player; you're elite.\n\n\"And now it's our job to coach the hell out of them, to get the best out of every player, to build their confidence up and then put them in the best position to be successful. At times we did that today; at times we didn't. He made a bunch of plays, and I think he's only going to continue to get better, and we're going to count on that. He's going to have get better and we're going to have to get better around him.\"\n\nSanders said the high-stepping run and homage to his father was not planned.\n\n\"I would say it's not like I predetermined things I do,\" he said. \"When moments happen, that's just when moments happen. That's just when things just come out and things flourish. Then looking back at it, I'm like, 'Dang, Dad did have a tough year this year. Dad had a tough year this year.' So I'm sure that made him smile, but it wasn't nothing predetermined. You don't know what happens in certain moments, just you come out. So, I was just having fun, honestly.\"\n\nSunday marked Sanders' second start of the season -- he started in a Week 9 loss to the New Orleans Saints -- and his first start since quarterback Deshaun Watson sustained a season-ending knee injury in the Browns' Week 12 loss to the Las Vegas Raiders. Sanders threw two touchdown passes with zero interceptions for the second time this season after registering one such game in seven starts as a rookie last season.\n\n\"People think I was just saying it, like, I'd seen the growth,\" Monken said. \"I'd seen it in the New Orleans game where he really hadn't had any reps, and he's still a young player, [a] developing player. Yeah, there were some things early that I know we all wish we had back or we'd executed better; we'd had our eyes in a different spot. But there's just something about him. He's got an aura about him. He loves to play the game, loves his teammates.\"\n\nThe Browns (7-5) kept pace in the AFC wild-card race and moved one game behind the first-place Bengals (8-4) in the AFC North with their victory. Cleveland will host the Atlanta Falcons and their former head coach Kevin Stefanski next Sunday.\n\nThe win for Sanders was the first this season in what could be an audition to be the Browns' starting quarterback in 2027, but Sanders said after the game he wasn't thinking about what his performance could mean for the future.\n\n\"When you think about things in that magnitude, that's when you're looking for a lot,\" he said. \"All I'm looking to be is a better version of myself every day. That's it. That's all I can ask for. Whatever happens, happens. You're not in control of that, so why even think about things you aren't in control of?\""
     },
     {
-      "story_id": "50705255",
-      "headline": "Charlotte rolls past Cincinnati into club's first conference final",
-      "summary": "Allan Saint-Maximin, Rodolfo Aloko and Pep Biel scored goals in the second half as Charlotte FC beat FC Cincinnati 3-1 on Sunday in the Eastern Conference semifinals of the MLS Cup playoffs.",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756449_1296x729_16-9.jpg",
-      "published_utc": "2026-12-06T19:52:57Z",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "byline": "ESPN News Services",
+      "story_id": "50708498",
+      "headline": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
+      "summary": "San Jose Sharks vs. Pittsburgh Penguins: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/22e03359-3c8c-431f-b6bd-35a647a8f9ef/22e03359-3c8c-431f-b6bd-35a647a8f9ef.jpg",
+      "published_utc": "2026-12-06T23:29:26Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
       "source": "ESPN",
-      "link": "http://www.espn.com/soccer/report/_/gameId/401937455",
+      "link": "https://www.espn.com/video/clip/_/id/50708498/game-highlights",
       "stream_url": "",
-      "body": "CHARLOTTE, N.C. -- Allan Saint-Maximin, Rodolfo Aloko and Pep Biel scored goals in the second half as Charlotte FC beat FC Cincinnati 3-1 on Sunday in the Eastern Conference semifinals of the MLS Cup playoffs.\n\nThe result gives Charlotte and manager Dean Smith a first conference final appearance in the team's history after beginning play in MLS as an expansion team in 2022.\n\nNo. 5 seed Charlotte will now travel to play the third-seeded New England Revolution on Saturday in the Eastern Conference final. Charlotte will be aiming for its first appearance in a Cup final, while the Revolution have lost all five of their previous trips to the Cup final.\n\nNinth-seeded Cincinnati swept overall top seed Nashville SC in the first round but suffered a big blow early when Evander left with a calf injury in the 23rd minute and was replaced by Tom Barlow. Evander led Cincinnati with 31 goal contributions, tied with Biel for fourth most in the league.\n\nSaint-Maximin ended a scoreless duel in the 64th minute when assists from Liel Abada and Andrew Privett set up his second goal in his third playoff appearance.\n\nThings got worse for Cincinnati in the 73rd minute when Julian Malatini was shown a second yellow card leaving the club short-handed from there.\n\nAloko made it 2-0 a minute later with an assist from Morrison Agyemang.\n\nBiel scored from a beautiful strike outside the penalty area in the 89th minute for a three-goal lead with assists from Saint-Maximin and Harry Toffolo.\n\nCincinnati avoided the shutout in the fourth minute of stoppage time when Ayoub Jabbari set up K\u00e9vin Denkey for his second playoff goal in seven appearances.\n\nKahlina finished with one save in each half for Charlotte in his 11th postseason start.\n\nRoman Celantano did not have a save for Cincinnati after he kept clean sheets in a pair of 1-0 victories over Nashville and entered with seven shutouts in 16 postseason starts.\n\nThe two clubs played to a 2-2 draw in Charlotte in May and tied 3-3 in Cincinnati in September.\n\nInformation from The Associated Press was used in this recap."
+      "body": ""
     }
   ],
   "shows": [
@@ -10708,164 +11051,6 @@
       ],
       "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/10/Watch-NJPW-Full-Show-Online.jpg",
       "source_url": "https://watch-wrestling.eu/njpw-world-tag-league-2026-yamanashi-aimesse-yamanashi-12-1-2026/691dd1114b49ffd5fab7f350ed544f90"
-    },
-    {
-      "id": "ww:wwe-raw-2k26-live-full-show",
-      "title": "WWE Raw 11/30/26 \u2013 November 30, 2026",
-      "date": "2026-11-30",
-      "replay_url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/1/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/1/1",
-          "label": "VidFrame FHD@60fps \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/2/1",
-          "label": "VidFrame SD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/3/1",
-          "label": "VidQ FHD@60fps \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/4/1",
-          "label": "VidQ SD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/6/1",
-          "label": "OK.ru FHD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/7/1",
-          "label": "Other Hosts \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/7/2",
-          "label": "Other Hosts \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/7/3",
-          "label": "Other Hosts \u2014 VOE.sx (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/1",
-          "label": "Dailymotion FHD \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/2",
-          "label": "Dailymotion FHD \u2014 Part 2",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/5/3",
-          "label": "Dailymotion FHD \u2014 Part 3",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/1",
-          "label": "VidFrame FHD (Live replay) \u2014 Part 1",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/2",
-          "label": "VidFrame FHD (Live replay) \u2014 Part 2",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/3",
-          "label": "VidFrame FHD (Live replay) \u2014 Part 3",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/4",
-          "label": "VidFrame FHD (Live replay) \u2014 Part 4",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/5",
-          "label": "VidFrame FHD (Live replay) \u2014 Part 5",
-          "part": true,
-          "live": true
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/wareww/11-30-2026/select-post-1/8/6",
-          "label": "VidFrame FHD (Live replay) \u2014 last part",
-          "part": true,
-          "live": true
-        }
-      ],
-      "poster": "https://watch-wrestling.eu/wp-content/uploads/2024/12/WWE-Raw-Netflix-2025.jpg",
-      "source_url": "https://watch-wrestling.eu/wwe-raw-2k26-live-full-show/"
-    },
-    {
-      "id": "ww:6e0bd8752436984d0fa2148ba4f4736d",
-      "title": "MARIGOLD  TRUE VICTORY2026 11/30/2026",
-      "date": "2026-11-30",
-      "replay_url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/2/1",
-      "replay_candidates": [
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/2/1",
-          "label": "OK.ru HD \u2014 Full Show",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/3/1",
-          "label": "Other Hosts \u2014 Abyss (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/3/2",
-          "label": "Other Hosts \u2014 StreamW (HD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/3/3",
-          "label": "Other Hosts \u2014 NetU (SD)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/1/1",
-          "label": "Dailymotion HD \u2014 Part 1",
-          "part": true,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwsnemow/11-30-2026/select-post-1/1/2",
-          "label": "Dailymotion HD \u2014 Part 2",
-          "part": true,
-          "live": false
-        }
-      ],
-      "poster": "https://watch-wrestling.eu/wp-content/uploads/2024/05/Marigold-wrestling.jpg",
-      "source_url": "https://watch-wrestling.eu/marigold-true-victory2026-11-30-2026/6e0bd8752436984d0fa2148ba4f4736d"
     }
   ],
   "replays": [
