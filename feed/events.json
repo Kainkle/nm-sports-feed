@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T02:44:08.112062+00:00",
+  "generated_utc": "2026-12-08T02:54:20.642452+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057451",
@@ -4992,7 +4992,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-08T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:3",
         "name": "New York Rangers",
@@ -5022,7 +5022,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Madison Square Garden",
       "detail": "",
       "game_number": 1,
@@ -5162,7 +5162,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "7:57 - 4th Quarter",
+      "detail": "6:21 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5244,7 +5244,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "3:07 - 3rd Quarter",
+      "detail": "11:04 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5290,7 +5290,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Smoothie King Center",
-      "detail": "8:37 - 3rd Quarter",
+      "detail": "5:01 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5336,7 +5336,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "detail": "11:03 - 2nd Half",
+      "detail": "9:07 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5380,9 +5380,9 @@
         "color": "002a5c"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Lumen Field",
-      "detail": "0:49 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "Ik3JITcwWeU",
       "replay_url": "",
@@ -10228,6 +10228,12 @@
           "live": true
         },
         {
+          "url": "https://dailywrestling.cc/embed/wareww/12-07-2026/select-post-1/4/4",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 4",
+          "part": true,
+          "live": true
+        },
+        {
           "url": "https://dailywrestling.cc/embed/wareww/12-07-2026/select-post-1/5/1",
           "label": "Dailymotion FHD (Live replay) \u2014 Part 1",
           "part": true,
@@ -10242,6 +10248,12 @@
         {
           "url": "https://dailywrestling.cc/embed/wareww/12-07-2026/select-post-1/5/3",
           "label": "Dailymotion FHD (Live replay) \u2014 Part 3",
+          "part": true,
+          "live": true
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-07-2026/select-post-1/5/4",
+          "label": "Dailymotion FHD (Live replay) \u2014 Part 4",
           "part": true,
           "live": true
         }
