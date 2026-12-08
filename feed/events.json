@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T00:42:22.409540+00:00",
+  "generated_utc": "2026-12-08T00:52:23.057883+00:00",
   "events": [
     {
       "event_id": "espn:racing:600057451",
@@ -5070,7 +5070,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Gainbridge Fieldhouse",
-      "detail": "10:18 - 2nd Quarter",
+      "detail": "5:54 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5114,9 +5114,9 @@
         "color": "970310"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Carver-Hawkeye Arena",
-      "detail": "4:03 - 1st Half",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5130,7 +5130,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-08T00:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:28",
         "name": "Toronto Raptors",
@@ -5160,9 +5160,9 @@
         "color": "008ca8"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "Mon, December 7th at 7:30 PM EST",
+      "detail": "7:30 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9824,6 +9824,20 @@
   ],
   "stories": [
     {
+      "story_id": "50717780",
+      "headline": "NBA disputes Jontay Porter's claims that league knew about gambling addiction",
+      "summary": "The NBA disputes Jontay Porter's claims it knew about his gambling addiction and how much he was betting before he participated in a prop-fixing scheme, with a league spokesperson telling ESPN Porter \"violated the NBA's most fundamental integrity rule.\"",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/d51c3775629e4e5bb7a24a72679e030b7/d51c3775629e4e5bb7a24a72679e030b7.jpg",
+      "published_utc": "2026-12-08T00:46:50Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "David Purdum",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50717780/nba-disputes-porter-claims-league-knew-gambling",
+      "stream_url": "",
+      "body": "The NBA disputes Jontay Porter's claims that the league knew about his gambling addiction and how much he was betting before he returned to the league and participated in a prop-fixing scheme.\n\nPorter was banned from the NBA in the spring of 2024 for manipulating his performance to benefit bettors who had wagered on his statistics. In an interview that aired Sunday, he told 60 Minutes that he wagered roughly $500 million over three years while he was out of the NBA and said the league knew that he had a gambling problem two years before he signed with the Raptors in December 2023.\n\n\"Jontay Porter violated the NBA's most fundamental integrity rule and was banned by the NBA and pleaded guilty to a federal crime for that conduct,\" an NBA spokesperson told ESPN in a statement. \"It is not accurate that we were aware of Jontay's gambling addiction or of the overall volume and frequency of the bets he placed prior to his misconduct.\"\n\nJontay Porter's older brother, Brooklyn Nets forward Michael Porter Jr., appeared on 60 Minutes and recalled receiving a call from the NBA while he was with the Denver Nuggets.\n\n\"I remember that moment very specifically. I think it was an off day for me in Denver, and I got a call from the NBA,\" Michael Porter recalled. \"I was just told that there was some suspicious activity going on with my brother.\n\n\"And I think at this point he was not employed by the NBA, but he was gambling on my games. I think the NBA took it as like, am I giving him information on my team.\"\n\nMichael Porter said he had no idea about Jontay's gambling and that he didn't believe his younger brother would ever \"bring that into my life at all.\"\n\nSportsbooks flagged an unexpected spike in betting interest on Jontay Porter, a little-known, fringe NBA player, ahead of a Toronto Raptors game against the Sacramento Kings on March 20, 2024.\n\nHe pleaded guilty to conspiracy to commit wire fraud in July 2024 and admitted in court to removing himself from two games during the 2023-24 season as part of the gambling scheme. Porter told 60 Minutes that he was in debt to two men who approached him about removing himself from games so they could bet on the unders on his statistics. The men have since pleaded guilty to charges related to the conspiracy and are awaiting sentencing.\n\nPorter also is awaiting sentencing. Conspiracy to commit wire fraud carries a maximum sentence of 20 years in prison, but he is expected to receive a lesser sentence.\n\nPorter's case was the first in a string of recent gambling scandals involving NBA players and coaches. Current and past players including Terry Rozier, Malik Beasley and Ed Davis have been charged in cases involving alleged performance-manipulation.\n\nIn October, the NBA and its partner sportsbooks put restrictions on what type of bets are offered on reserve players. Sportsbooks no longer allow bettors to place prop bets on the under on players who are expected to play fewer than 12 minutes in a game. Bettors also are not allowed to include the under on the same player's statistics in multiple legs of parlays."
+    },
+    {
       "story_id": "50716806",
       "headline": "Messi struggled to find 'joy' on pitch in difficult end to Miami season",
       "summary": "Lionel Messi said Monday he struggled to find the happiness in playing football following the death of his father Jorge Messi in August, while looking back on a difficult 2026 campaign with Inter Miami CF.",
@@ -9836,20 +9850,6 @@
       "link": "https://www.espn.com/soccer/story/_/id/50716806/messi-joy-struggling-end-miami-season",
       "stream_url": "",
       "body": "Lionel Messi said Monday he struggled to find the happiness in playing football following the death of his father Jorge Messi in August, while looking back on a difficult 2026 campaign with Inter Miami CF.\n\nJorge Messi died on Aug. 8, at a hospital in the central Argentina city of Rosario. He was 68.\n\n\"The second half of the year was really hard for me because of the personal situation I had to go through, and I was never able to be 100% focused on playing football,\" Messi told ESPN in a one-on-one interview Monday. \"It was very hard to find again the happiness and joy I've always had playing on the pitch.\n\n\"My second half of the year was very difficult, and obviously I didn't find my best version either. Physically, the same sort of thing happened. I had to travel to Argentina a couple of times because of my dad, and I was never in 100% condition. But honestly, it was something that went far beyond football. Obviously, as is normal, it took its toll on me personally.\"\n\nDefending MLS Cup champions Miami qualified for the 2027 Concacaf Champions Cup after finishing the MLS regular season in second place and won the Campeones Cup before falling in the first round of the playoffs to the Columbus Crew.\n\nInter Miami was also eliminated from the Concacaf Champions Cup and Leagues Cup in the first round of both competitions.\n\n\"Honestly, it was a very average year. We were very consistent throughout the year, but never a 100% reliable team,\" Messi said of the team's struggles. \"We won, we lost, like most MLS teams generally. Apart from Nashville, who was the most consistent and the best all year, we were a team that struggled to string wins together. At one point we did, but we also lost a lot, especially at home, where we dropped a lot of points.\n\n\"We started with an elimination that hit us hard because we weren't expecting it. It was a competition we had high hopes for, and we went out in the first round. That's how the year began.\"\n\nInter Miami underwent three coaching changes throughout the 2026 campaign, kicking off the year with Javier Mascherano, seeing Guillermo Hoyos come in as interim manager and concluding with Cristian Gonzalez at the helm.\n\nDespite the changes, Messi, who also played eight games at the World Cup over the summer, said the players were at fault for the results.\n\n\"When a new coach arrives, we try to adapt to each other, and to adapt quickly to the group and what he wants. Kily Gonzalez, in fact, I don't think had many games. But the mistakes went beyond the coaches, you know?\" Messi said. \"Because we kept making mistakes, as a team and individually, that went beyond a game plan, a manager, a way of playing. I think this year was much more down to us than to the coaches we had. We have to be aware of that and do a lot of self-criticism for the start of next year.\"\n\nStill, Messi managed to record 26 goals and 17 assists to win his second consecutive MLS Golden Boot and earn a nomination for the MVP award, which if he wins could be his third consecutive victory.\n\n\"When we arrived, that was the idea, wasn't it? [to make history]. To keep competing at the highest level, to try to change the club's history, this very recent history the club has, and to keep winning titles,\" Messi said. \"We hoped to win more this year and honestly to have a chance of reaching the finals, given how we'd prepared and the squad we have. But, well, things happen for a reason, and as I said before, it was a very uneven year, and I think finishing that way was partly a consequence of that.\"\n\nInter Miami and Messi now look forward to the 2027 sprint season, a one-time shortened competition featuring 14 intra-conference matches to adjust the calendar before MLS shifts to a summer-to-spring format."
-    },
-    {
-      "story_id": "50716443",
-      "headline": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
-      "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
-      "published_utc": "2026-12-08T00:31:32Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Vincent Goodwill",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-      "stream_url": "",
-      "body": "The New York Knicks players won't visit the White House, but that didn't stop owner James Dolan from making his own trip and giving President Donald Trump a championship ring while many assistant coaches are still waiting for theirs.\n\nDolan presented Trump with a championship ring and special Finals jersey in a ceremony at the White House on Monday.\n\n\"On behalf of the New York Knicks, it is an honor to present President Trump, a native New Yorker and longtime fan, with a 2026 championship ring and jersey,\" an MSG Knicks spokesperson said.\n\nThe Finals jersey has Nos. 45 and 47 on the back, signifying Trump's terms as president.\n\nSeveral Knicks staffers and assistant coaches have not yet received their championship rings, with many staffers not getting sized for the rings until early October, sources told ESPN.\n\nThe assistant coaches who have received them were given less expensive Tier 2 rings, while the players and head coach Mike Brown received the pricier Tier 1 rings.\n\nTrump was given a Tier 1 ring.\n\nThe Athletic first reported that not all of the assistant coaches have received their rings.\n\nDolan invited Trump to attend the NBA Finals last June, and Trump appeared with Dolan in a suite at Madison Square Garden for Game 3. New York beat the San Antonio Spurs in five games to win the franchise's first NBA title in 53 years.\n\nLast month, Knicks players voted against making a trip to the White House when they're scheduled to visit Washington, D.C., later this week.\n\nNo NBA team has visited Trump at the White House during either of his terms, but the Knicks were the first one in the league to present him with the same hardware the players received. Trump has received championship rings from the Los Angeles Dodgers, New England Patriots and Florida Panthers."
     },
     {
       "story_id": "50717757",
@@ -9978,6 +9978,20 @@
       "body": "Port Adelaide hope a \"lasting deterrent\" has been set after a Victorian man was the first person convicted for online racist abuse of an AFL player.\n\nThe Power's Jase Burgoyne was abused online by a man using a fake Instagram profile after a match last year.\n\nThe man on Monday was found guilty in the Broadmeadows Magistrates Court of using a carriage service to harass. He was convicted and fined $750, Port said.\n\nThe AFL Players' Association said it was the first conviction for online racial abuse of an AFL player.\n\n\"This is an important moment in time for our members, who have long been subjected to this type of abhorrent behaviour,\" the association's chief executive James Gallagher said in a statement.\n\nBurgoyne and Port reported the abuse to the AFL integrity department the day after the Power's game against West Coast on July 13 last year.\n\nBurgoyne, 23, was praised by his club and the AFL for pursuing legal action.\n\n\"To see the perpetrator held to account and issued with a conviction is a line in the sand moment,\" AFL chief executive Andrew Dillon said in a statement.\n\n\"The racial abuse players receive is cowardly and unacceptable.\"\n\nPort's CEO Matthew Richardson said the conviction was a clear message.\n\n\"There is nowhere to hide. Sophisticated tracking technology now exists to identify those who try to sit behind an anonymous account,\" he said in a statement.\n\n\"And this case proves it. A fake profile will not protect you.\"\n\nRichardson said the court finding made plain that racism had no place in society.\n\n\"A conviction has been recorded and we hope it stands as a lasting deterrent,\" he said.\n\n\"Port Adelaide will never stay silent on racism.\n\n\"We will keep calling it out, we will keep backing our players and we will keep pursuing accountability on their behalf, every single time.\""
     },
     {
+      "story_id": "50716443",
+      "headline": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
+      "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+      "published_utc": "2026-12-08T00:31:32Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "Vincent Goodwill",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+      "stream_url": "",
+      "body": "The New York Knicks players won't visit the White House, but that didn't stop owner James Dolan from making his own trip and giving President Donald Trump a championship ring while many assistant coaches are still waiting for theirs.\n\nDolan presented Trump with a championship ring and special Finals jersey in a ceremony at the White House on Monday.\n\n\"On behalf of the New York Knicks, it is an honor to present President Trump, a native New Yorker and longtime fan, with a 2026 championship ring and jersey,\" an MSG Knicks spokesperson said.\n\nThe Finals jersey has Nos. 45 and 47 on the back, signifying Trump's terms as president.\n\nSeveral Knicks staffers and assistant coaches have not yet received their championship rings, with many staffers not getting sized for the rings until early October, sources told ESPN.\n\nThe assistant coaches who have received them were given less expensive Tier 2 rings, while the players and head coach Mike Brown received the pricier Tier 1 rings.\n\nTrump was given a Tier 1 ring.\n\nThe Athletic first reported that not all of the assistant coaches have received their rings.\n\nDolan invited Trump to attend the NBA Finals last June, and Trump appeared with Dolan in a suite at Madison Square Garden for Game 3. New York beat the San Antonio Spurs in five games to win the franchise's first NBA title in 53 years.\n\nLast month, Knicks players voted against making a trip to the White House when they're scheduled to visit Washington, D.C., later this week.\n\nNo NBA team has visited Trump at the White House during either of his terms, but the Knicks were the first one in the league to present him with the same hardware the players received. Trump has received championship rings from the Los Angeles Dodgers, New England Patriots and Florida Panthers."
+    },
+    {
       "story_id": "50717705",
       "headline": "Lionel Messi struggling to find his 'desire' again after tough 2026",
       "summary": "Lionel Messi tells ESPN's Lizzy Becherano how struggles on and off the pitch have left him needing to find his love for the game again.",
@@ -9990,20 +10004,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50717705/lionel-messi-struggling-find-desire-again-tough-2026",
       "stream_url": "",
       "body": ""
-    },
-    {
-      "story_id": "50715365",
-      "headline": "Fantasy adds and NBA bets to make for Monday: Big night coming for Bam?",
-      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756930_2_1296x729_16-9.jpg",
-      "published_utc": "2026-12-07T18:54:35Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Andre Snellings",
-      "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50715365/fantasy-basketball-tips-nba-betting-picks-today",
-      "stream_url": "",
-      "body": "This week's schedule is dominated by the Emirates NBA Cup championship, with the semifinals on Tuesday and the championship game on Friday. There are no NBA games on Wednesday at all, and Monday's schedule is unusually light as well with only four games on tap.\n\nOne of tonight's games features the hottest team in the NBA against a team with a superstar returning from injury. The Miami Heat have won 11 of their last 12 games and, after an 0-4 start, have ascended to the second seed in the Eastern Conference. It isn't clear whether they will have superstar Giannis Antetokounmpo in uniform as he deals with a toe injury. The Heat will travel to the Midwest to face the Indiana Pacers, who are slowly working Tyrese Haliburton back into the lineup after his month-long injury hiatus. Haliburton started and played 16 minutes last Tuesday before sitting out again on Wednesday, and this will be his second game back.\n\nOut West, eyes will be focused on whether we might get another superstar return from injury with Stephen Curry listed as questionable for tonight's game. Curry has been sidelined since injuring his abdomen on Nov. 11. It has been announced that when Curry returns, he is expected to have a minutes restriction of 30 minutes, which isn't much beneath his typical workload. Stay tuned throughout the day for updates on Curry's status.\n\nIn the same game, Jalen Green is expected to make his debut for the New Orleans Pelicans tonight when they host the Golden State Warriors. Green was traded from the Phoenix Suns to the Pelicans late last week in exchange for Dejounte Murray. Green's skill set as a scoring wing seemingly fits better with the Pelicans than it did next to Devin Booker and Dillon Brooks on the Suns, but it isn't clear whether he will start or come off the bench for his new team. We will start to see what Green's role will look like in New Orleans, beginning tonight.\n\nThese and many other storylines will be on display in our four-game slate tonight. As always, we'll dig deeper into the matchups to identify some fantasy streaming options and betting angles of interest on this week-starting Monday.\n\nFantasy stream team\nAvailable in at least 50% of ESPN leagues.\n\nT.J. McConnell, PG, Indiana Pacers (rostered in 7.6% of ESPN leagues)\nHaliburton isn't the only Pacers point guard working his way back from injury. McConnell has been dealing with a hamstring injury that cost him a week at the end of November before he returned to play 12 minutes on Nov. 28. McConnell also played in the Dec. 1 game when Haliburton returned, and McConnell scored 14 points with 6 assists and 2 steals in 18 minutes of action. With Haliburton still on minutes restriction (he played only 16 minutes in his return game), McConnell should have the minutes and role to post solid numbers off the bench tonight.\n\nAllen Graves, SF, Toronto Raptors (4.0%)\nGraves has started the last six games for the injury-depleted Raptors and has shown positive signs that the game is slowing down for him less than two months into his rookie season. Graves dropped a 20-point/10-rebound double-double in his first start on Nov. 20, and is coming off a career-high 25 points with eight rebounds in his last outing against the San Antonio Spurs last Wednesday. The Raptors are expected to have Scottie Barnes back in their lineup on Monday after a one-game absence and RJ Barrett has been upgraded to questionable after missing the last seven games, so it is possible that Graves' role could decrease. But as well as he has played, it is likely that Graves still gets solid minutes and opportunity on Monday.\n\nDay'Ron Sharpe, C, Brooklyn Nets (49.4%)\nThis might very well be Sharpe's last mention in this space as his rostership creeps up towards the 50% threshold. I've been beating the drum for weeks that Sharpe is playing well enough to be an everyday fantasy flex starters in most fantasy leagues. Since Nov. 1, Sharpe has proven himself to be a nightly points-rebounds double-double threat that can also dish about five assists while notching more than a block and a steal per game as well.\n\nDre's best bets\nBam Adebayo Double-Double, Yes (-113)\n\nAdebayo has posted a points-rebounds double-double in four of his last six games, averaging 19.3 PPG and 10.8 RPG in that stretch. However, one of those double-doubles was actually a triple-double (with 12 assists) and Adebayo has another nine-assist effort in that span as well. With Antetokounmpo questionable to play tonight, Adebayo could be in for an even larger role than usual against the Pacers. And the Pacers have struggled in the paint, allowing the third-most rebounds (16.6 RPG) and the eighth-most points (22.6 PPG) to opposing centers this season.\n\nMichael Porter Jr. OVER 21.5 points (-102)\n\nPorter has locked in as a scorer of late, averaging 27.3 PPG in his last three games against the Oklahoma City Thunder (twice) and the Charlotte Hornets. Porter averaged more than 24 PPG last season, and when he's featured in the offense as he has been of late the points come in bunches. Tonight, he'll face a Chicago Bulls squad that struggles defending the wing. The Bulls rank in the bottom-10 in the league in points allowed to both opposing shooting guards and opposing small forwards, so Porter should have good opportunities tonight.\n\nGolden State Warriors -3.5 at New Orleans Pelicans (-117)\n\nCurry is questionable to play, but according to Shams Charania, the Warriors' star is expected to return for the game. If Curry plays near the 30-minute limit that he reportedly will have upon his return, it changes the Warriors' upside. The Warriors were in the midst of an eight-game winning streak when Curry got injured, winning six of those games by 12 or more points. Even if there is some re-acclimation time required, the Warriors should still have an advantage against a Pelicans squad that has lost six of their last eight games overall and seven of their last eight games at home.\n\nProjections and Injury Reports\nBasketball Power Index by ESPN Analytics. Injury aggregation by Rotowire.com. Odds provided by DraftKings Sportsbook\n\nMiami Heat at Indiana Pacers\n\n7 p.m. ET\n\nLine: Heat +2.5 (-118) | Pacers -2.5 (-103)\n\nMoney line: Heat +110 | Pacers -130\n\nTotal: 235.5 (-112 O, -108 U)\n\nBPI Projection: Pacers by 4.7, straight up 65%, 237.2 total points.\nInjury Report:\n\nHeat: Giannis Antetokounmpo (GTD); Pelle Larsson (GTD)\n\nPacers: Ben Sheppard (OUT); Quenton Jackson (OUT); Johnny Furphy (OUT)\n\nCharlotte Hornets at Toronto Raptors\n\n7:30 p.m. ET\n\nLine: Hornets +6.5 (-116) | Raptors -6.5 (-104)\n\nMoney line: Hornets +196 | Raptors -237\n\nTotal: 208.5 (-110 O, -110 U)\n\nBPI Projection: Raptors by 5.6, straight up 67%, 214.9 total points.\nInjury Report:\n\nHornets: Coby White (GTD); Kon Knueppel (OUT)\n\nRaptors: RJ Barrett (GTD); Trayce Jackson-Davis (OUT); Kawhi Leonard (OUT)\n\nBrooklyn Nets at Chicago Bulls\n\n8 p.m. ET\n\nLine: Nets +2.5 (-102) | Bulls -2.5 (-119)\n\nMoney line: Nets +125 | Bulls -148\n\nTotal: 228.5 (-110 O, -110 U)\n\nBPI Projection: Bulls by 4.4, straight up 64%, 238.0 total points.\nInjury Report:\n\nNets: Nolan Traore (OUT); Egor Demin (GTD); Moritz Wagner (OUT)\n\nBulls: Norman Powell (GTD); Caleb Wilson (OUT)\n\nGolden State Warriors at New Orleans Pelicans\n\n8 p.m. ET\n\nLine: Warriors -3.5 (-105) | Pelicans +3.5 (-116)\n\nMoney line: Warriors -155 | Pelicans +130\n\nTotal: 232.5 (-112 O, -108 U)\n\nBPI Projection: Warriors by 1.2, straight up 54%, 232.2 total points.\nInjury Report:\n\nWarriors: Jimmy Butler III (OUT); Kristaps Porzingis (OUT); Stephen Curry (GTD); Gary Payton II (OUT); Moses Moody (OUT)\n\nPelicans: Bennedict Mathurin (GTD); Karlo Matkovic (GTD); Julian Reese (OUT); Dejounte Murray (GTD)"
     },
     {
       "story_id": "50679596",
