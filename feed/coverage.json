@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-10T15:02:51.584523+00:00",
+  "generated_utc": "2026-12-10T15:12:44.205041+00:00",
   "window_days": 2,
-  "total_events": 154,
+  "total_events": 164,
   "competitions": [
     {
       "competition": "aew",
@@ -238,15 +238,15 @@
       "competition": "ncaam",
       "name": "College Basketball",
       "sport": "basketball",
-      "events": 25,
+      "events": 35,
       "date_range": [
         "2026-12-08",
         "2026-12-12"
       ],
-      "explicit_status": 25,
+      "explicit_status": 35,
       "status_coverage_pct": 100,
-      "both_logos": 21,
-      "logo_coverage_pct": 84,
+      "both_logos": 31,
+      "logo_coverage_pct": 89,
       "live_now": 0
     },
     {
@@ -416,13 +416,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "espn:basketball/mens-college-basketball",
-      "date": "2026-12-08",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?dates=20261208: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
@@ -443,13 +437,13 @@
     "total": 24,
     "by_competition": {
       "afl": 2,
-      "eng.1": 2,
+      "eng.1": 3,
       "f1": 2,
       "mlb": 2,
-      "nba": 3,
-      "nfl": 3,
+      "nba": 2,
+      "nfl": 2,
       "nhl": 2,
-      "uefa.champions": 2,
+      "uefa.champions": 3,
       "ufc": 2,
       "usa.1": 2,
       "wnba": 2
