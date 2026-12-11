@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T03:51:39.203451+00:00",
+  "generated_utc": "2026-12-11T04:02:03.938852+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401915290",
@@ -2443,7 +2443,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Benchmark International Arena",
       "detail": "",
       "game_number": 1,
@@ -3695,7 +3695,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Gillette Stadium",
-      "detail": "8:06 - 4th Quarter",
+      "detail": "4:16 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "omFKl2HN2Cg",
       "replay_url": "",
@@ -3869,7 +3869,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "2:12 - 3rd Quarter",
+      "detail": "10:45 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3883,7 +3883,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-11T02:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:3101",
         "name": "Utah Tech Trailblazers",
@@ -3913,9 +3913,9 @@
         "color": null
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Burns Arena",
-      "detail": "1:31 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3929,7 +3929,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-11T02:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:304",
         "name": "Idaho State Bengals",
@@ -3961,9 +3961,9 @@
         "color": "003767"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Reed Gym",
-      "detail": "2:52 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4055,7 +4055,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Chase Center",
-      "detail": "8:53 - 2nd Quarter",
+      "detail": "4:25 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4101,7 +4101,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "crypto.com Arena",
-      "detail": "10:19 - 2nd Quarter",
+      "detail": "6:43 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4147,7 +4147,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Golden 1 Center",
-      "detail": "5:57 - 2nd Quarter",
+      "detail": "2:13 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4239,7 +4239,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Intuit Dome",
-      "detail": "6:28 - 1st Quarter",
+      "detail": "2:24 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9384,26 +9384,50 @@
       "replay_candidates": [
         {
           "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/1/1",
-          "label": "Source 1 \u2013 Mstream (Thunder) \u2014 Live FHD (CH 51)",
-          "part": false,
-          "live": false
-        },
-        {
-          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/1/2",
-          "label": "Source 1 \u2013 Mstream (Thunder) \u2014 Live SD (CH 52)",
+          "label": "VidFrame FHD@60fps \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
           "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/2/1",
-          "label": "Source 2 \u2013 Mstream (Alpha) \u2014 Live FHD (CH 53)",
+          "label": "VidQ FHD@60fps \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/2/2",
-          "label": "Source 2 \u2013 Mstream (Alpha) \u2014 Live SD (CH 54)",
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/4/1",
+          "label": "OK.ru FHD \u2014 Full Show",
           "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/5/1",
+          "label": "Other Hosts \u2014 Abyss (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/5/2",
+          "label": "Other Hosts \u2014 StreamW (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/5/3",
+          "label": "Other Hosts \u2014 VOE.sx (SD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/3/1",
+          "label": "Dailymotion FHD \u2014 Part 1",
+          "part": true,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/gniltserwant/12-10-2026/select-post-1/3/2",
+          "label": "Dailymotion FHD \u2014 Part 2",
+          "part": true,
           "live": false
         }
       ],
