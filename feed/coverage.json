@@ -1,18 +1,18 @@
 {
-  "generated_utc": "2026-12-10T23:50:57.300382+00:00",
+  "generated_utc": "2026-12-11T00:01:03.013847+00:00",
   "window_days": 2,
-  "total_events": 164,
+  "total_events": 200,
   "competitions": [
     {
       "competition": "aew",
       "name": "AEW",
       "sport": "wrestling",
-      "events": 1,
+      "events": 2,
       "date_range": [
         "2026-12-10",
-        "2026-12-10"
+        "2026-12-13"
       ],
-      "explicit_status": 1,
+      "explicit_status": 2,
       "status_coverage_pct": 100,
       "both_logos": 0,
       "logo_coverage_pct": 0,
@@ -74,27 +74,29 @@
       "competition": "eng.1",
       "name": "Premier League",
       "sport": "soccer",
-      "events": 0,
-      "date_range": null,
-      "explicit_status": 0,
-      "status_coverage_pct": 0,
-      "both_logos": 0,
-      "logo_coverage_pct": 0,
-      "live_now": 0,
-      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
+      "events": 4,
+      "date_range": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "explicit_status": 4,
+      "status_coverage_pct": 100,
+      "both_logos": 4,
+      "logo_coverage_pct": 100,
+      "live_now": 0
     },
     {
       "competition": "esp.1",
       "name": "La Liga",
       "sport": "soccer",
-      "events": 3,
+      "events": 6,
       "date_range": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-09",
+        "2026-12-12"
       ],
-      "explicit_status": 3,
+      "explicit_status": 6,
       "status_coverage_pct": 100,
-      "both_logos": 3,
+      "both_logos": 6,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -115,14 +117,14 @@
       "competition": "ger.1",
       "name": "Bundesliga",
       "sport": "soccer",
-      "events": 1,
+      "events": 6,
       "date_range": [
         "2026-12-11",
-        "2026-12-11"
+        "2026-12-12"
       ],
-      "explicit_status": 1,
+      "explicit_status": 6,
       "status_coverage_pct": 100,
-      "both_logos": 1,
+      "both_logos": 6,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -143,14 +145,14 @@
       "competition": "ita.1",
       "name": "Serie A",
       "sport": "soccer",
-      "events": 3,
+      "events": 4,
       "date_range": [
-        "2026-12-07",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "explicit_status": 3,
+      "explicit_status": 4,
       "status_coverage_pct": 100,
-      "both_logos": 3,
+      "both_logos": 4,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -210,14 +212,14 @@
       "competition": "nba",
       "name": "NBA",
       "sport": "basketball",
-      "events": 20,
+      "events": 24,
       "date_range": [
-        "2026-12-08",
-        "2026-12-12"
+        "2026-12-09",
+        "2026-12-13"
       ],
-      "explicit_status": 20,
+      "explicit_status": 24,
       "status_coverage_pct": 100,
-      "both_logos": 20,
+      "both_logos": 24,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -225,42 +227,44 @@
       "competition": "ncaaf",
       "name": "College Football",
       "sport": "football",
-      "events": 0,
-      "date_range": null,
-      "explicit_status": 0,
-      "status_coverage_pct": 0,
-      "both_logos": 0,
-      "logo_coverage_pct": 0,
-      "live_now": 0,
-      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
+      "events": 1,
+      "date_range": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "explicit_status": 1,
+      "status_coverage_pct": 100,
+      "both_logos": 1,
+      "logo_coverage_pct": 100,
+      "live_now": 0
     },
     {
       "competition": "ncaam",
       "name": "College Basketball",
       "sport": "basketball",
-      "events": 35,
+      "events": 47,
       "date_range": [
         "2026-12-08",
-        "2026-12-12"
+        "2026-12-13"
       ],
-      "explicit_status": 35,
+      "explicit_status": 47,
       "status_coverage_pct": 100,
-      "both_logos": 31,
-      "logo_coverage_pct": 89,
+      "both_logos": 43,
+      "logo_coverage_pct": 91,
       "live_now": 1
     },
     {
       "competition": "nfl",
       "name": "NFL",
       "sport": "football",
-      "events": 2,
+      "events": 1,
       "date_range": [
-        "2026-12-08",
+        "2026-12-11",
         "2026-12-11"
       ],
-      "explicit_status": 2,
+      "explicit_status": 1,
       "status_coverage_pct": 100,
-      "both_logos": 2,
+      "both_logos": 1,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -268,14 +272,14 @@
       "competition": "nhl",
       "name": "NHL",
       "sport": "hockey",
-      "events": 77,
+      "events": 81,
       "date_range": [
-        "2026-12-07",
-        "2026-12-18"
+        "2026-12-09",
+        "2026-12-19"
       ],
-      "explicit_status": 77,
+      "explicit_status": 81,
       "status_coverage_pct": 100,
-      "both_logos": 77,
+      "both_logos": 81,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -339,14 +343,16 @@
       "competition": "ufc",
       "name": "UFC",
       "sport": "mma",
-      "events": 0,
-      "date_range": null,
-      "explicit_status": 0,
-      "status_coverage_pct": 0,
-      "both_logos": 0,
-      "logo_coverage_pct": 0,
-      "live_now": 0,
-      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
+      "events": 1,
+      "date_range": [
+        "2026-12-12",
+        "2026-12-12"
+      ],
+      "explicit_status": 1,
+      "status_coverage_pct": 100,
+      "both_logos": 1,
+      "logo_coverage_pct": 100,
+      "live_now": 0
     },
     {
       "competition": "urc",
@@ -365,14 +371,16 @@
       "competition": "usa.1",
       "name": "MLS",
       "sport": "soccer",
-      "events": 0,
-      "date_range": null,
-      "explicit_status": 0,
-      "status_coverage_pct": 0,
-      "both_logos": 0,
-      "logo_coverage_pct": 0,
-      "live_now": 0,
-      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
+      "events": 2,
+      "date_range": [
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "explicit_status": 2,
+      "status_coverage_pct": 100,
+      "both_logos": 2,
+      "logo_coverage_pct": 100,
+      "live_now": 0
     },
     {
       "competition": "volleyball",
@@ -404,12 +412,12 @@
       "competition": "wwe",
       "name": "WWE",
       "sport": "wrestling",
-      "events": 3,
+      "events": 2,
       "date_range": [
-        "2026-12-08",
+        "2026-12-09",
         "2026-12-12"
       ],
-      "explicit_status": 3,
+      "explicit_status": 2,
       "status_coverage_pct": 100,
       "both_logos": 0,
       "logo_coverage_pct": 0,
@@ -437,12 +445,12 @@
       "f1": 2,
       "mlb": 2,
       "nba": 3,
-      "nfl": 3,
+      "nfl": 2,
       "nhl": 2,
       "uefa.champions": 2,
       "ufc": 2,
       "usa.1": 2,
-      "wnba": 2
+      "wnba": 3
     }
   }
 }
