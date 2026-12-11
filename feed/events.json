@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-11T03:01:03.963369+00:00",
+  "generated_utc": "2026-12-11T03:11:07.918792+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401915290",
@@ -2627,7 +2627,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Canada Life Centre",
       "detail": "",
       "game_number": 1,
@@ -3232,7 +3232,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Barclays Center",
-      "detail": "4:02 - OT",
+      "detail": "12.0 - OT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3370,7 +3370,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Fiserv Forum",
-      "detail": "10:51 - 4th Quarter",
+      "detail": "6:52 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3416,7 +3416,146 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "American Airlines Center",
-      "detail": "3:22 - 3rd Quarter",
+      "detail": "11:36 - 4th Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401927394",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-11T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:47",
+        "name": "Howard Bison",
+        "abbrev": "HOW",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bison",
+          "HOW",
+          "Howard",
+          "Howard Bison"
+        ],
+        "color": "003a63"
+      },
+      "away": {
+        "id": "espn:2350",
+        "name": "Loyola Chicago Ramblers",
+        "abbrev": "LUC",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+        "logo_dark": null,
+        "aliases": [
+          "LUC",
+          "Loyola Chicago",
+          "Loyola Chicago Ramblers",
+          "Ramblers"
+        ],
+        "color": "9d1244"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Burr Gymnasium",
+      "detail": "3:04 - 2nd Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401920852",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-11T01:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:2900",
+        "name": "St. Thomas Tommies",
+        "abbrev": "STMN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
+        "logo_dark": null,
+        "aliases": [
+          "STMN",
+          "St Thomas",
+          "St. Thomas",
+          "St. Thomas Tommies",
+          "Tommies"
+        ],
+        "color": "000000"
+      },
+      "away": {
+        "id": "espn:2427",
+        "name": "UNC Asheville Bulldogs",
+        "abbrev": "UNCA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bulldogs",
+          "UNC Asheville",
+          "UNC Asheville Bulldogs",
+          "UNCA"
+        ],
+        "color": "003da5"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "post/Final",
+      "venue": "Lee & Penny Anderson Arena",
+      "detail": "Final",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401911341",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-11T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:2046",
+        "name": "Austin Peay Governors",
+        "abbrev": "APSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+        "logo_dark": null,
+        "aliases": [
+          "APSU",
+          "Austin Peay",
+          "Austin Peay Governors",
+          "Governors"
+        ],
+        "color": "8e0b0b"
+      },
+      "away": {
+        "id": "espn:2005",
+        "name": "Air Force Falcons",
+        "abbrev": "AF",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+        "logo_dark": null,
+        "aliases": [
+          "AF",
+          "Air Force",
+          "Air Force Falcons",
+          "Falcons"
+        ],
+        "color": "003594"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "F&M Bank Arena",
+      "detail": "0:08 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3473,52 +3612,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:basketball:401927394",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-11T01:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:47",
-        "name": "Howard Bison",
-        "abbrev": "HOW",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bison",
-          "HOW",
-          "Howard",
-          "Howard Bison"
-        ],
-        "color": "003a63"
-      },
-      "away": {
-        "id": "espn:2350",
-        "name": "Loyola Chicago Ramblers",
-        "abbrev": "LUC",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
-        "logo_dark": null,
-        "aliases": [
-          "LUC",
-          "Loyola Chicago",
-          "Loyola Chicago Ramblers",
-          "Ramblers"
-        ],
-        "color": "9d1244"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "Burr Gymnasium",
-      "detail": "7:38 - 2nd Half",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:basketball:401921100",
       "sport": "basketball",
       "competition_id": "ncaam",
@@ -3565,99 +3658,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:basketball:401920852",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-11T01:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:2900",
-        "name": "St. Thomas Tommies",
-        "abbrev": "STMN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
-        "logo_dark": null,
-        "aliases": [
-          "STMN",
-          "St Thomas",
-          "St. Thomas",
-          "St. Thomas Tommies",
-          "Tommies"
-        ],
-        "color": "000000"
-      },
-      "away": {
-        "id": "espn:2427",
-        "name": "UNC Asheville Bulldogs",
-        "abbrev": "UNCA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bulldogs",
-          "UNC Asheville",
-          "UNC Asheville Bulldogs",
-          "UNCA"
-        ],
-        "color": "003da5"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "Lee & Penny Anderson Arena",
-      "detail": "0:23 - 2nd Half",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401911341",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-11T01:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:2046",
-        "name": "Austin Peay Governors",
-        "abbrev": "APSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
-        "logo_dark": null,
-        "aliases": [
-          "APSU",
-          "Austin Peay",
-          "Austin Peay Governors",
-          "Governors"
-        ],
-        "color": "8e0b0b"
-      },
-      "away": {
-        "id": "espn:2005",
-        "name": "Air Force Falcons",
-        "abbrev": "AF",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-        "logo_dark": null,
-        "aliases": [
-          "AF",
-          "Air Force",
-          "Air Force Falcons",
-          "Falcons"
-        ],
-        "color": "003594"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "F&M Bank Arena",
-      "detail": "3:18 - 2nd Half",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:football:401873109",
       "sport": "football",
       "competition_id": "nfl",
@@ -3695,7 +3695,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Gillette Stadium",
-      "detail": "10:04 - 3rd Quarter",
+      "detail": "6:09 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "omFKl2HN2Cg",
       "replay_url": "",
@@ -3869,7 +3869,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "3:41 - 2nd Quarter",
+      "detail": "1:36 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3913,9 +3913,9 @@
         "color": null
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Burns Arena",
-      "detail": "Halftime",
+      "detail": "17:33 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3961,9 +3961,9 @@
         "color": "003767"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Reed Gym",
-      "detail": "Halftime",
+      "detail": "17:50 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4161,7 +4161,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-11T03:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:25",
         "name": "California Golden Bears",
@@ -4191,9 +4191,9 @@
         "color": "215732"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Haas Pavilion",
-      "detail": "Thu, December 10th at 10:00 PM EST",
+      "detail": "12:28 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9039,32 +9039,32 @@
   ],
   "stories": [
     {
-      "story_id": "50747927",
-      "headline": "Anaheim Ducks vs. Montreal Canadiens: Game Highlights",
-      "summary": "Anaheim Ducks vs. Montreal Canadiens: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/77f7ba9e-b157-4d91-81f9-5b8774d3343e/77f7ba9e-b157-4d91-81f9-5b8774d3343e.jpg",
-      "published_utc": "2026-12-11T02:59:57Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50747927/game-highlights",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50747882",
-      "headline": "Josh Giddey top scores, comes up clutch vs. Magic",
-      "summary": "Bulls guard Josh Giddey leads scoring for Chicago, with a clutch late bucket helping secure a 106-101 victory over the Orlando Magic.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM.jpg",
-      "published_utc": "2026-12-11T02:57:35Z",
+      "story_id": "50747922",
+      "headline": "Cleveland Cavaliers vs. Miami Heat: Game Highlights",
+      "summary": "Cleveland Cavaliers vs. Miami Heat: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/a4888016-dd29-4311-9f60-784f88535641/a4888016-dd29-4311-9f60-784f88535641.jpg",
+      "published_utc": "2026-12-11T03:06:21Z",
       "competition_id": "nba",
       "competition_name": "NBA",
       "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50747882/josh-giddey-top-scores-comes-clutch-vs-magic",
+      "link": "https://www.espn.com/video/clip/_/id/50747922/game-highlights",
       "stream_url": "",
       "body": ""
+    },
+    {
+      "story_id": "50747933",
+      "headline": "Kyle Connor had 2 goals and an assist to help the Jets beat the Blackhawks 5-2",
+      "summary": "\u2014 Kyle Connor had two goals and an assist to help the Winnipeg Jets beat the Chicago Blackhawks 5-2 on Thursday night.",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892901.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-11T03:00:33Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "http://www.espn.com/nhl/recap?gameId=401892901",
+      "stream_url": "",
+      "body": "WINNIPEG, Manitoba -- \u2014 Kyle Connor had two goals and an assist to help the Winnipeg Jets beat the Chicago Blackhawks 5-2 on Thursday night.\n\n\r\nMorgan Barron, Mark Scheifele and Adam Lowry also scored for Winnipeg (16-13-5), which has won its last two games after losing its previous five. Josh Morrissey had two assists.\n\n\r\nNico Daws made 26 saves to improve to 6-3-0 with Winnipeg. It was the first time Daws had back-to-back starts since being acquired by the Jets in a trade with New Jersey on Oct. 23.\n\n\r\nRyan Greene and Anton Frondell scored for Chicago (12-9-2). The Blackhawks have lost five in a row, with the victory coming against Winnipeg on Nov. 30.\n\n\r\nDrew Commesso stopped 28 shots.\n\n\r\nChicago was missing significant offensive firepower, with forwards Connor Bedard and Patrick Kane and defenseman Bo Byram sidelined by injuries.\n\n\r\nUp next\r\nBlackhawks: Host Utah on Saturday night.\n\n\r\nJets: At Minnesota on Saturday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NHL coverage here"
     },
     {
       "story_id": "50742425",
@@ -9193,32 +9193,32 @@
       "body": "Port Adelaide hope a \"lasting deterrent\" has been set after a Victorian man was the first person convicted for online racist abuse of an AFL player.\n\nThe Power's Jase Burgoyne was abused online by a man using a fake Instagram profile after a match last year.\n\nThe man on Monday was found guilty in the Broadmeadows Magistrates Court of using a carriage service to harass. He was convicted and fined $750, Port said.\n\nThe AFL Players' Association said it was the first conviction for online racial abuse of an AFL player.\n\n\"This is an important moment in time for our members, who have long been subjected to this type of abhorrent behaviour,\" the association's chief executive James Gallagher said in a statement.\n\nBurgoyne and Port reported the abuse to the AFL integrity department the day after the Power's game against West Coast on July 13 last year.\n\nBurgoyne, 23, was praised by his club and the AFL for pursuing legal action.\n\n\"To see the perpetrator held to account and issued with a conviction is a line in the sand moment,\" AFL chief executive Andrew Dillon said in a statement.\n\n\"The racial abuse players receive is cowardly and unacceptable.\"\n\nPort's CEO Matthew Richardson said the conviction was a clear message.\n\n\"There is nowhere to hide. Sophisticated tracking technology now exists to identify those who try to sit behind an anonymous account,\" he said in a statement.\n\n\"And this case proves it. A fake profile will not protect you.\"\n\nRichardson said the court finding made plain that racism had no place in society.\n\n\"A conviction has been recorded and we hope it stands as a lasting deterrent,\" he said.\n\n\"Port Adelaide will never stay silent on racism.\n\n\"We will keep calling it out, we will keep backing our players and we will keep pursuing accountability on their behalf, every single time.\""
     },
     {
-      "story_id": "50747890",
-      "headline": "Pittsburgh Penguins vs. Florida Panthers: Game Highlights",
-      "summary": "Pittsburgh Penguins vs. Florida Panthers: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/077aab34-be65-4bc4-bf55-af8f05e05046/077aab34-be65-4bc4-bf55-af8f05e05046.jpg",
-      "published_utc": "2026-12-11T02:58:30Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50747890/game-highlights",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50747823",
-      "headline": "Karl-Anthony Towns scores 33, Knicks rally to beat Hornets 114-103 to snap a 5-game losing streak",
-      "summary": "\u2014 Karl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 points in the second half, and the New York Knicks rallied from a 13-point deficit to beat the Charlotte Hornets 114-103 on Thursday night to snap a five-game losing...",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937107.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-11T02:49:34Z",
+      "story_id": "50747882",
+      "headline": "Josh Giddey top scores, comes up clutch vs. Magic",
+      "summary": "Bulls guard Josh Giddey leads scoring for Chicago, with a clutch late bucket helping secure a 106-101 victory over the Orlando Magic.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM/Int_261210_NBA_Highlight_Josh_Giddey_top_scores_comes_up_clutch_vs_Magic_20261211_PACRIM.jpg",
+      "published_utc": "2026-12-11T02:57:35Z",
       "competition_id": "nba",
       "competition_name": "NBA",
       "byline": "",
       "source": "ESPN",
-      "link": "http://www.espn.com/nba/recap?gameId=401937107",
+      "link": "https://www.espn.com/video/clip/_/id/50747882/josh-giddey-top-scores-comes-clutch-vs-magic",
       "stream_url": "",
-      "body": "CHARLOTTE, N.C. -- \u2014 Karl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 points in the second half, and the New York Knicks rallied from a 13-point deficit to beat the Charlotte Hornets 114-103 on Thursday night to snap a five-game losing streak.\n\n\r\nMikal Bridges scored 20 points for the Knicks and Landry Shamet had 15, including two clutch 3s down the stretch.\n\n\r\nNaz Reid scored 22 points and Coby White added 21 to lead the Hornets, who have lost 16 of 18.\n\n\r\nThe Knicks\u2019 five-game skid had been their longest since the 2022-23 season.\n\n\r\nThe Hornets trailed by 8 early on, but stormed back to take a 62-51 lead at the break behind 19 first-half points from Reid.\n\n\r\nBrunson began to come alive in the second half and the Knicks cut the lead to one with five minutes left when Towns drove the lane for a towering dunk over Moussa Diabate.\n\n\r\nThere was a brief confrontation and exchange of words between Towns and Diabate, but neither player was given a second technical foul after both were assessed one earlier in the game.\n\n\r\nThe second technical foul would have resulted in an ejection.\n\n\r\nJosh Hart, who had been quiet all game, then knocked down a 3 from the left wing and added a layup off a turnover to give the Knicks a 102-98 lead with 3:48 left.\n\n\r\nNew York pushed its lead to nine with 1:20 left after Shamet drilled back-to-back 3s drawing \u201cLet's go Knicks!\u201d chants from the crowd.\n\n\r\nNew York's OG Anunoby was held out due to hamstring tightness.\n\n\r\nUp next\r\nKnicks: At Miami at Saturday night.\n\n\r\nHornets: At Washington on Saturday night.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
+      "body": ""
+    },
+    {
+      "story_id": "50747931",
+      "headline": "Boston Bruins vs. Tampa Bay Lightning: Game Highlights",
+      "summary": "Boston Bruins vs. Tampa Bay Lightning: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/8005123a-2bc8-4c82-bd8b-2e57aa026b95/8005123a-2bc8-4c82-bd8b-2e57aa026b95.jpg",
+      "published_utc": "2026-12-11T03:00:21Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50747931/game-highlights",
+      "stream_url": "",
+      "body": ""
     },
     {
       "story_id": "50746677",
@@ -9347,30 +9347,30 @@
       "body": "The AFL has turned a corner in boosting the number of Indigenous players after a boom draft, St Kilda veteran Brad Hill says.\n\nBut Hill believes there's another flashpoint looming: increasing the length of careers of Indigenous players in the AFL.\n\n\"Obviously numbers were dropping,\" Hill told reporters on Monday after a training session at the AFL Indigenous summit in Adelaide.\n\n\"There's the top end obviously that is very talented, so that's why they've done so well, it's great to see some of these boys get that opportunity.\n\n\"And hopefully we can keep improving, hopefully we can also keep them on lists longer.\n\n\"The average footy career is less than the non-Indigenous players, so hopefully ... they can stay in the system consistently and longer.\n\n\"Sometimes boys go into clubs and maybe they don't have as much support, there might not be other Indigenous players there to help them through.\n\n\"It's important having a few boys there and some older boys to help that transition when they do come in, if they're moving from interstate, and they do find it a little bit difficult, so just having those right things in place.\"\n\nHill said it was \"crazy\" that at last month's national draft, a record five First Nations players were selected in the first round, headlined by Port Adelaide's No.1 pick Dougie Cochrane and Carlton's No.3 pick Cody Walker.\n\nEight Indigenous players were drafted and another 10 added by clubs under the AFL's newly introduced Category B rookie list allowance for First Nations players.\n\nWith preseason supplementary selections still to come, the cohort could rise to an estimated 75-80 listed Indigenous players next year.\n\nLast season, 62 First Nations men's players were on lists of the 18 clubs, prompting some concern after dropping from an all-time high of 87 in 2020.\n\nThe fall in numbers was a talking point in 2022 at the AFL's most recent Indigenous summit before the current gathering in Adelaide.\n\n\"The last one we had was talking about the numbers declining,\" Hill said.\n\n\"And obviously there's things in place now with these extra (list) spots -- and we've seen those in here, so this is really important.\n\n\"We'll go through a few things in the next couple of days and see what else we can do to keep catching up and keep those numbers rising.\"\n\nHill, currently the AFL's most experienced Indigenous player, and the oldest, with 300 AFL games at age 33, willingly embraced his status as leader of the Indigenous cohort.\n\n\"It naturally sort of happens and everyone sort of leans towards me,\" he said.\n\n\"And I've got to be the one to get up and talk a little bit and lead the way.\"\n\nThe Saints stalwart said his message to younger Indigenous players was simple.\n\n\"You have got to enjoy your footy. You have got to work hard,\" he said.\n\n\"Just go out there, have fun, put your best foot forward and just work hard.\n\n\"At the end of the day, you have got to play good footy and be able to rock up consistently, day-in, day-out.\""
     },
     {
-      "story_id": "50747888",
-      "headline": "Edmonton Oilers vs. Buffalo Sabres: Game Highlights",
-      "summary": "Edmonton Oilers vs. Buffalo Sabres: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/87652e9b-105f-48e3-9816-316029d0533e/87652e9b-105f-48e3-9816-316029d0533e.jpg",
-      "published_utc": "2026-12-11T02:57:59Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50747888/game-highlights",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50747788",
-      "headline": "New York Knicks vs. Charlotte Hornets: Game Highlights",
-      "summary": "New York Knicks vs. Charlotte Hornets: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/73bf4f78-6d14-4d93-9860-4667acdc3008/73bf4f78-6d14-4d93-9860-4667acdc3008.jpg",
-      "published_utc": "2026-12-11T02:49:21Z",
+      "story_id": "50747823",
+      "headline": "Karl-Anthony Towns scores 33, Knicks rally to beat Hornets 114-103 to snap a 5-game losing streak",
+      "summary": "\u2014 Karl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 points in the second half, and the New York Knicks rallied from a 13-point deficit to beat the Charlotte Hornets 114-103 on Thursday night to snap a five-game losing...",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401937107.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-11T02:49:34Z",
       "competition_id": "nba",
       "competition_name": "NBA",
       "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50747788/game-highlights",
+      "link": "http://www.espn.com/nba/recap?gameId=401937107",
+      "stream_url": "",
+      "body": "CHARLOTTE, N.C. -- \u2014 Karl-Anthony Towns had 33 points and 10 rebounds, Jalen Brunson scored 18 of his 22 points in the second half, and the New York Knicks rallied from a 13-point deficit to beat the Charlotte Hornets 114-103 on Thursday night to snap a five-game losing streak.\n\n\r\nMikal Bridges scored 20 points for the Knicks and Landry Shamet had 15, including two clutch 3s down the stretch.\n\n\r\nNaz Reid scored 22 points and Coby White added 21 to lead the Hornets, who have lost 16 of 18.\n\n\r\nThe Knicks\u2019 five-game skid had been their longest since the 2022-23 season.\n\n\r\nThe Hornets trailed by 8 early on, but stormed back to take a 62-51 lead at the break behind 19 first-half points from Reid.\n\n\r\nBrunson began to come alive in the second half and the Knicks cut the lead to one with five minutes left when Towns drove the lane for a towering dunk over Moussa Diabate.\n\n\r\nThere was a brief confrontation and exchange of words between Towns and Diabate, but neither player was given a second technical foul after both were assessed one earlier in the game.\n\n\r\nThe second technical foul would have resulted in an ejection.\n\n\r\nJosh Hart, who had been quiet all game, then knocked down a 3 from the left wing and added a layup off a turnover to give the Knicks a 102-98 lead with 3:48 left.\n\n\r\nNew York pushed its lead to nine with 1:20 left after Shamet drilled back-to-back 3s drawing \u201cLet's go Knicks!\u201d chants from the crowd.\n\n\r\nNew York's OG Anunoby was held out due to hamstring tightness.\n\n\r\nUp next\r\nKnicks: At Miami at Saturday night.\n\n\r\nHornets: At Washington on Saturday night.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
+    },
+    {
+      "story_id": "50747927",
+      "headline": "Anaheim Ducks vs. Montreal Canadiens: Game Highlights",
+      "summary": "Anaheim Ducks vs. Montreal Canadiens: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/77f7ba9e-b157-4d91-81f9-5b8774d3343e/77f7ba9e-b157-4d91-81f9-5b8774d3343e.jpg",
+      "published_utc": "2026-12-11T02:59:57Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50747927/game-highlights",
       "stream_url": "",
       "body": ""
     }
