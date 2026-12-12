@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T19:16:31.001643+00:00",
+  "generated_utc": "2026-12-12T19:26:11.654706+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401915283",
@@ -3731,7 +3731,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-12T17:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:57",
         "name": "Florida Gators",
@@ -3761,9 +3761,9 @@
         "color": "b3a369"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Kia Center",
-      "detail": "3:09 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3851,7 +3851,7 @@
       "source": "espn:soccer/eng.1",
       "source_status": "in/Second Half",
       "venue": "Etihad Stadium",
-      "detail": "83'",
+      "detail": "90'+2'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3865,7 +3865,7 @@
       "competition_id": "esp.1",
       "competition_name": "La Liga",
       "start_utc": "2026-12-12T17:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:99",
         "name": "M\u00e1laga",
@@ -3891,9 +3891,9 @@
         "color": "990000"
       },
       "source": "espn:soccer/esp.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "La Rosaleda",
-      "detail": "83'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3907,7 +3907,7 @@
       "competition_id": "ger.1",
       "competition_name": "Bundesliga",
       "start_utc": "2026-12-12T17:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:268",
         "name": "Borussia M\u00f6nchengladbach",
@@ -3935,9 +3935,9 @@
         "color": "ffffff"
       },
       "source": "espn:soccer/ger.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "BORUSSIA-PARK",
-      "detail": "86'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4038,52 +4038,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:basketball:401921888",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-12T19:00Z",
-      "status": "scheduled",
-      "home": {
-        "id": "espn:356",
-        "name": "Illinois Fighting Illini",
-        "abbrev": "ILL",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-        "logo_dark": null,
-        "aliases": [
-          "Fighting Illini",
-          "ILL",
-          "Illinois",
-          "Illinois Fighting Illini"
-        ],
-        "color": "ff5f05"
-      },
-      "away": {
-        "id": "espn:213",
-        "name": "Penn State Nittany Lions",
-        "abbrev": "PSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-        "logo_dark": null,
-        "aliases": [
-          "Nittany Lions",
-          "PSU",
-          "Penn State",
-          "Penn State Nittany Lions"
-        ],
-        "color": "061440"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
-      "venue": "State Farm Center",
-      "detail": "Sat, December 12th at 2:00 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:basketball:401924813",
       "sport": "basketball",
       "competition_id": "ncaam",
@@ -4122,7 +4076,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Breslin Center",
-      "detail": "13:48 - 1st Half",
+      "detail": "9:49 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4168,7 +4122,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Memorial Gymnasium (TN)",
-      "detail": "13:13 - 1st Half",
+      "detail": "8:23 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4214,7 +4168,53 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Landers Center",
-      "detail": "13:38 - 1st Half",
+      "detail": "9:19 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921888",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-12T19:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:356",
+        "name": "Illinois Fighting Illini",
+        "abbrev": "ILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
+        "logo_dark": null,
+        "aliases": [
+          "Fighting Illini",
+          "ILL",
+          "Illinois",
+          "Illinois Fighting Illini"
+        ],
+        "color": "ff5f05"
+      },
+      "away": {
+        "id": "espn:213",
+        "name": "Penn State Nittany Lions",
+        "abbrev": "PSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
+        "logo_dark": null,
+        "aliases": [
+          "Nittany Lions",
+          "PSU",
+          "Penn State",
+          "Penn State Nittany Lions"
+        ],
+        "color": "061440"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "State Farm Center",
+      "detail": "15:37 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9765,7 +9765,7 @@
       "headline": "Mavs' Kyrie Irving has thumb fracture but won't need surgery",
       "summary": "Kyrie Irving is considered day-to-day with a fracture in his left thumb, Mavericks coach Dusty May announced.",
       "image": "https://a.espncdn.com/photo/2026/1022/r1734397_2_1296x729_16-9.jpg",
-      "published_utc": "2026-12-12T19:07:57Z",
+      "published_utc": "2026-12-12T19:21:05Z",
       "competition_id": "nba",
       "competition_name": "NBA",
       "byline": "",
@@ -9775,18 +9775,18 @@
       "body": "Dallas Mavericks point guard Kyrie Irving has a fractured left thumb, but will be day-to-day with a plan to play with a splint.\n\nMavs coach Dusty May announced the news Saturday, noting that the injury occurred in Thursday's game and that Irving won't need surgery.\n\nIrving has played in 19 of Dallas' 23 games so far this season. He's averaging 20.2 points, 3.7 rebounds and 5.0 assists.\n\nThe Mavs' next game is Monday night at home against Milwaukee, though it's unclear if Irving will play."
     },
     {
-      "story_id": "50743504",
-      "headline": "Premier League live updates: Manchester City host Chelsea",
-      "summary": "Man City and Chelsea are locked in a close battle at the Etihad Stadium. Follow along for highlights and live updates from ESPN's reporters.",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1759090_1296x729_16-9.jpg",
-      "published_utc": "2026-12-12T18:54:57Z",
+      "story_id": "50762166",
+      "headline": "Gary O'Neil addresses Ipswich future after being taunted by own fans vs. Newcastle",
+      "summary": "A defiant Gary O'Neil vowed to turn around Ipswich's form and keep them in the Premier League after he faced calls to be sacked during a 3-0 loss to Newcastle.",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759096_1296x729_16-9.jpg",
+      "published_utc": "2026-12-12T19:11:38Z",
       "competition_id": "eng.1",
       "competition_name": "Premier League",
-      "byline": "ESPN",
+      "byline": "PA",
       "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "link": "https://www.espn.com/soccer/story/_/id/50762166/gary-oneil-ipswich-newcastle",
       "stream_url": "",
-      "body": "In the Premier League on Saturday, Liverpool were held 0-0 by an in-form Leeds United at Anfield as they failed to take their chances. Fulham also lost 2-0 to Brentford, while Newcastle United blew Ipswich Town away with three goals in the opening 10 minutes to win 3-0.\n\nLater, our match of the day sees Manchester City take on Chelsea in a huge clash that could have major implications for both the title race and the battle for European qualification.\n\nElsewhere across Europe, Bundesliga leaders Borussia Dortmund beat Augsburg 4-1, M\u00e1laga host LaLiga leaders Barcelona, and there's an all-Paris affair in Ligue 1 as Paris Saint-Germain welcome Paris FC.\n\nEnjoy all the updates from the big matches across the continent."
+      "body": "A defiant Gary O'Neil vowed to turn around Ipswich's form and keep them in the Premier League after he faced calls to be sacked during a 3-0 loss to Newcastle.\n\nIpswich equalled an unwanted Premier League record after they went a 34th match in the division without a clean sheet to match West Brom in the 2010-11 campaign.\n\nNewcastle were three goals up in nine minutes at a shell-shocked Portman Road, sparking a chorus of \"you're getting sacked in the morning\" at Ipswich boss O'Neil from his own fans.\n\nThis was a sixth defeat during a nine-match winless run that has sent Ipswich into the bottom three and increased the pressure on O'Neil.\n\nHe was dismissed around this time of year by Wolves two seasons ago, but insisted it would be a different story this time.\n\nAsked if he could turn the current situation around, O'Neil said: \"Of course. In the drop zone at this stage is never where you want to be, but we made a decent start so we're not cut adrift.\n\n\"No one puts me under more [pressure] than myself. I am very critical of the work I do. My only concern is Ipswich Town Football Club. I have no feelings about my own future.\n\n\"I'm going to work unbelievably hard. I'm proud to represent the football club, proud to represent the football clubs I've represented and I'll give absolutely everything to push the players, keep them together and help them to rise to the challenge of the Premier League.\n\n\"We're only 15 games through it. We have a lot of growing to do, a lot of learning to do and I'm really confident we can make it a successful campaign. And then hopefully in a few weeks time, I can say 'I told you so.'\n\n\"[I've] never been relegated from the Premier League, wouldn't have been relegated if I'd stayed at Wolves and [am] confident we won't get relegated from the Premier League this time around.\"\n\nO'Neil has masterminded two successful survival bids at Bournemouth and Wolves, but was coy about the view of the board.\n\nAsked what offered him confidence that he would get time from Ipswich's hierarchy, O'Neil replied: \"I didn't say I was confident.\"\n\nAfter a big outlay in the summer, Ipswich chairman Mark Ashton must decide whether to stick with O'Neil ahead of a busy festive period.\n\nThe outlook was markedly different for Newcastle and Matthias Jaissle after the Magpies produced the perfect response to last Sunday's painful defeat to Sunderland -- who are now above the Tractor Boys on goal difference -- with Matias Fernandez-Pardo able to score his first two goals for the club.\n\nDara O'Shea's own goal after nine minutes all but clinched a fourth away triumph of the campaign.\n\n- Newcastle bounce back from derby loss to pile pressure on Ipswich's Gary O'Neil\n\n- Ranked: New Premier League managers, from Chelsea to Liverpool and more\n\n- Mauricio Pochettino 'open' to helping Man United appoint new director of football\n\nJaissle said: \"We hoped for it. That's always the wish as a coach, to see a reaction like that and of course the start was excellent.\n\n\"[It's] unbelievable how the lads were doing [things], so passionate, full of fire, motivation and it led to the early goals, which helped us to gain confidence.\n\n\"We played in general over the 90 minutes a totally mature performance that led to also an overall deserved win.\""
     },
     {
       "story_id": "50711881",
