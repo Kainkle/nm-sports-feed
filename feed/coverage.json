@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T21:26:09.989073+00:00",
+  "generated_utc": "2026-12-13T21:36:16.037986+00:00",
   "window_days": 2,
-  "total_events": 285,
+  "total_events": 291,
   "competitions": [
     {
       "competition": "aew",
@@ -89,14 +89,14 @@
       "competition": "esp.1",
       "name": "La Liga",
       "sport": "soccer",
-      "events": 4,
+      "events": 10,
       "date_range": [
-        "2026-12-13",
-        "2026-12-13"
+        "2026-12-11",
+        "2026-12-14"
       ],
-      "explicit_status": 4,
+      "explicit_status": 10,
       "status_coverage_pct": 100,
-      "both_logos": 4,
+      "both_logos": 10,
       "logo_coverage_pct": 100,
       "live_now": 1
     },
@@ -266,7 +266,7 @@
       "status_coverage_pct": 100,
       "both_logos": 15,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 3
     },
     {
       "competition": "nhl",
@@ -422,28 +422,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "espn:soccer/eng.1",
-      "date": "2026-12-11",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261211: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
-    {
-      "source": "espn:soccer/esp.1",
-      "date": "2026-12-11",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261211: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
-    {
-      "source": "espn:soccer/esp.1",
-      "date": "2026-12-12",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261212: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
-    {
-      "source": "espn:soccer/esp.1",
-      "date": "2026-12-14",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261214: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
