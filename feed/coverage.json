@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-13T06:48:31.722833+00:00",
+  "generated_utc": "2026-12-13T06:59:11.104915+00:00",
   "window_days": 2,
-  "total_events": 242,
+  "total_events": 156,
   "competitions": [
     {
       "competition": "aew",
@@ -272,16 +272,14 @@
       "competition": "nhl",
       "name": "NHL",
       "sport": "hockey",
-      "events": 86,
-      "date_range": [
-        "2026-12-11",
-        "2026-12-21"
-      ],
-      "explicit_status": 86,
-      "status_coverage_pct": 100,
-      "both_logos": 86,
-      "logo_coverage_pct": 100,
-      "live_now": 0
+      "events": 0,
+      "date_range": null,
+      "explicit_status": 0,
+      "status_coverage_pct": 0,
+      "both_logos": 0,
+      "logo_coverage_pct": 0,
+      "live_now": 0,
+      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
     },
     {
       "competition": "rugby-league",
@@ -422,7 +420,33 @@
       "live_now": 0
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "source": "nhl",
+      "date": "2026-12-10",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-12-10: The read operation timed out"
+    },
+    {
+      "source": "nhl",
+      "date": "2026-12-11",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-12-11: The read operation timed out"
+    },
+    {
+      "source": "nhl",
+      "date": "2026-12-12",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-12-12: The read operation timed out"
+    },
+    {
+      "source": "nhl",
+      "date": "2026-12-13",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-12-13: The read operation timed out"
+    },
+    {
+      "source": "nhl",
+      "date": "2026-12-14",
+      "error": "TimeoutError for https://api-web.nhle.com/v1/schedule/2026-12-14: The read operation timed out"
+    }
+  ],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
