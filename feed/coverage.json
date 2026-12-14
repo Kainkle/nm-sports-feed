@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-14T21:54:17.790868+00:00",
+  "generated_utc": "2026-12-14T22:04:28.766686+00:00",
   "window_days": 2,
   "total_events": 217,
   "competitions": [
@@ -83,7 +83,7 @@
       "status_coverage_pct": 100,
       "both_logos": 10,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 0
     },
     {
       "competition": "esp.1",
@@ -98,7 +98,7 @@
       "status_coverage_pct": 100,
       "both_logos": 10,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 0
     },
     {
       "competition": "f1",
@@ -426,6 +426,10 @@
     "snooker": "TheSportsDB has the league but no current fixtures",
     "boxing": "Matchroom only; Top Rank / PBC / Golden Boy uncovered"
   },
+  "live_intersection": {
+    "live_events": 0,
+    "carried": 0
+  },
   "replay_items": {
     "total": 4,
     "by_sport": {
@@ -442,10 +446,10 @@
       "mlb": 2,
       "nba": 2,
       "nfl": 3,
-      "nhl": 2,
+      "nhl": 3,
       "uefa.champions": 2,
       "ufc": 2,
-      "usa.1": 3,
+      "usa.1": 2,
       "wnba": 2
     }
   }
