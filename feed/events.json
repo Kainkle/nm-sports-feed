@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T03:59:26.190376+00:00",
+  "generated_utc": "2026-12-15T04:09:38.079507+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401882771",
@@ -5619,7 +5619,7 @@
       "competition_id": "wwe",
       "competition_name": "WWE",
       "start_utc": "2026-12-15T01:00:00Z",
-      "status": "unknown",
+      "status": "final",
       "home": {
         "id": "tvmaze:802",
         "name": "WWE Monday Night RAW",
@@ -5922,7 +5922,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-15T01:15Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:30",
         "name": "Jacksonville Jaguars",
@@ -5952,9 +5952,9 @@
         "color": "000000"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "EverBank Stadium",
-      "detail": "4:30 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5968,7 +5968,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-15T01:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:10",
         "name": "Houston Rockets",
@@ -5998,9 +5998,9 @@
         "color": "1d428a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Toyota Center (Houston)",
-      "detail": "40.7 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6138,7 +6138,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "9:51 - 4th Quarter",
+      "detail": "5:21 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6184,7 +6184,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Delta Center",
-      "detail": "9:08 - 4th Quarter",
+      "detail": "5:12 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6198,7 +6198,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-15T02:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2377",
         "name": "McNeese Cowboys",
@@ -6228,9 +6228,9 @@
         "color": "690b0b"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Lee's Family Forum",
-      "detail": "0:23 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6413,9 +6413,9 @@
         "color": "0a2240"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "crypto.com Arena",
-      "detail": "2:45 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6508,9 +6508,9 @@
         "color": "13558D"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Maples Pavilion",
-      "detail": "Halftime",
+      "detail": "18:07 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -11213,42 +11213,78 @@
       "replay_candidates": [
         {
           "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/1",
+          "label": "VidFrame FHD@60fps \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/2/1",
+          "label": "VidQ FHD@60fps \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/3/1",
+          "label": "OK.ru FHD \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/4/1",
+          "label": "Other Hosts \u2014 Abyss (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/4/2",
+          "label": "Other Hosts \u2014 StreamW (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/4/3",
+          "label": "Other Hosts \u2014 VOE.sx (SD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/1",
           "label": "VidFrame FHD (Live replay) \u2014 Part 1",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/2",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/2",
           "label": "VidFrame FHD (Live replay) \u2014 Part 2",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/3",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/3",
           "label": "VidFrame FHD (Live replay) \u2014 Part 3",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/4",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/4",
           "label": "VidFrame FHD (Live replay) \u2014 Part 4",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/5",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/5",
           "label": "VidFrame FHD (Live replay) \u2014 Part 5",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/6",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/6",
           "label": "VidFrame FHD (Live replay) \u2014 Part 6",
           "part": true,
           "live": true
         },
         {
-          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/1/7",
+          "url": "https://dailywrestling.cc/embed/wareww/12-14-2026/select-post-2/5/7",
           "label": "VidFrame FHD (Live replay) \u2014 last part",
           "part": true,
           "live": true
