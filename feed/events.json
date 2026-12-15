@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T03:18:46.464037+00:00",
+  "generated_utc": "2026-12-15T03:29:02.807286+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401882771",
@@ -5141,7 +5141,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Xfinity Mobile Arena",
       "detail": "",
       "game_number": 1,
@@ -5723,7 +5723,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "5:47 - 4th Quarter",
+      "detail": "3.8 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5737,7 +5737,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-15T01:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:6",
         "name": "Dallas Mavericks",
@@ -5767,9 +5767,9 @@
         "color": "00471b"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "American Airlines Center",
-      "detail": "2:24 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5815,7 +5815,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "FedExForum",
-      "detail": "7:28 - 4th Quarter",
+      "detail": "3:05 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5954,7 +5954,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "EverBank Stadium",
-      "detail": "5:46 - 3rd Quarter",
+      "detail": "15:00 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6000,7 +6000,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "3:58 - 3rd Quarter",
+      "detail": "47.8 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6046,7 +6046,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Arena-Auditorium",
-      "detail": "7:21 - 2nd Half",
+      "detail": "2:54 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6136,9 +6136,9 @@
         "color": "c8102e"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "Halftime",
+      "detail": "10:35 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6182,9 +6182,9 @@
         "color": "266092"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Delta Center",
-      "detail": "Halftime",
+      "detail": "10:33 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6230,7 +6230,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Burns Arena",
-      "detail": "9:43 - 2nd Half",
+      "detail": "4:26 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6276,7 +6276,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Lee's Family Forum",
-      "detail": "11:31 - 2nd Half",
+      "detail": "7:56 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6323,7 +6323,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "University Credit Union Center",
-      "detail": "12:01 - 2nd Half",
+      "detail": "8:22 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6415,54 +6415,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "crypto.com Arena",
-      "detail": "8:25 - 1st Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921730",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-15T03:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:24",
-        "name": "Stanford Cardinal",
-        "abbrev": "STAN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-        "logo_dark": null,
-        "aliases": [
-          "Cardinal",
-          "STAN",
-          "Stanford",
-          "Stanford Cardinal"
-        ],
-        "color": "8c1515"
-      },
-      "away": {
-        "id": "espn:2458",
-        "name": "Northern Colorado Bears",
-        "abbrev": "UNCO",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bears",
-          "N Colorado",
-          "Northern Colorado",
-          "Northern Colorado Bears",
-          "UNCO"
-        ],
-        "color": "13558D"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "Maples Pavilion",
-      "detail": "11:44 - 1st Half",
+      "detail": "4:19 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6510,7 +6463,54 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Gill Coliseum",
-      "detail": "14:08 - 1st Half",
+      "detail": "10:42 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921730",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-15T03:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:24",
+        "name": "Stanford Cardinal",
+        "abbrev": "STAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+        "logo_dark": null,
+        "aliases": [
+          "Cardinal",
+          "STAN",
+          "Stanford",
+          "Stanford Cardinal"
+        ],
+        "color": "8c1515"
+      },
+      "away": {
+        "id": "espn:2458",
+        "name": "Northern Colorado Bears",
+        "abbrev": "UNCO",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bears",
+          "N Colorado",
+          "Northern Colorado",
+          "Northern Colorado Bears",
+          "UNCO"
+        ],
+        "color": "13558D"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Maples Pavilion",
+      "detail": "7:28 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -10868,6 +10868,20 @@
   ],
   "stories": [
     {
+      "story_id": "50785574",
+      "headline": "Edmonton Oilers vs. Montreal Canadiens: Game Highlights",
+      "summary": "Edmonton Oilers vs. Montreal Canadiens: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1215/6c83685c-29e7-4082-ac75-c93de0a9006e/6c83685c-29e7-4082-ac75-c93de0a9006e.jpg",
+      "published_utc": "2026-12-15T03:21:09Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50785574/game-highlights",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50785481",
       "headline": "Washington Wizards vs. Boston Celtics: Game Highlights",
       "summary": "Washington Wizards vs. Boston Celtics: Game Highlights",
@@ -10936,20 +10950,6 @@
       "link": "https://www.espn.com/soccer/story/_/id/50783751/de-zerbi-hull-city-tottenham-premier-league",
       "stream_url": "",
       "body": "Tottenham fell to a first defeat in five games after going down at high-flying Hull City 2-0 in the Premier League on Monday in a match Spurs manager called an early Christmas gift to the hosts.\n\nIt was promoted Hull's fourth win in five games and lifted them into sixth place.\n\nSpurs remain in 12th after a disappointing night in which a recent good run ground to a halt thanks to a couple of individual errors.\n\n\"I am disappointed because we have given Hull a big gift for Christmas,\" De Zerbi said. \"I thought we played well for 90 minutes, but we conceded two goals which are complete gifts.\n\n\"The first goal is a big mistake. I think we could have played better in the buildup. We lost the ball in one situation which was very clear for us. We were playing better than Hull and creating chances to score but we have to accept it is part of the journey. I am only disappointed for the result.\"\n\nThe fault of the opener lay squarely with goalkeeper Anton\u00edn Kinsky.\n\nHis 10th minute clearance went straight to Lucas Gourna-Douath, who fed Matt Crooks in the inside right channel. Crooks' shot from a tight angle was mishandled by the keeper and the ball squeezed into the net from a tight angle to be given as an own goal.\n\nIn-form striker Oli McBurnie returned to the Hull side after missing the 2-0 win at Bournemouth and he got his name on the scoresheet for the fourth game in succession after the referee penalized Mohammed Kudus for handball in the box.\n\nMcBurnie converted from the spot to send Hull into the break 2-0 up.\n\nSpurs had almost 80% possession throughout and although one header by Micky van de Ven hit the bar late on, De Zerbi's men never looked like taking something against a side that is unbeaten at home all season and had an assured goalkeeper in Konstantinos Tzolakis.\n\n\"We played well but in this stadium, against this team, if you concede two goals in 20 minutes then the game goes in their direction,\" De Zerbi added. \"We created many chances to score, we were unlucky for sure, but we also made many mistakes.\n\n\"I was disappointed with the first goal. It was the last part of the action because in the buildup we knew how to deal with them very well.\n\n\"They scored a similar goal at Bournemouth, we know very well what the plan is and our players have to understand our principles.\n\n\"If you analyse the chances we created and the mistakes we made, we were unlucky for sure, but also we took the wrong decisions and we made too many mistakes.\"\n\nOnly four teams have won matches with less possession since the Premier League started keeping records in the 2003-04 season, but that statistic was of little concern to Hull coach Sergej Jakirovic, who praised his side's discipline.\n\n\"I am very pleased as it was very demanding,\" the Croatian said. \"We scored the first goal from our pressing and we punished them. We didn't allow a lot from them.\"\n\nHull City are away to Manchester City in their last match before Christmas, while Tottenham face Liverpool at Anfield, with both games being played Saturday.\n\nThe Premier League returns after Christmas for a big slate of matches on Dec. 26, Boxing Day in the UK.\n\nInformation from The Associated Press and PA was used in this report."
-    },
-    {
-      "story_id": "50783521",
-      "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
-      "summary": "- Bowen Byram is feeling much better. Finding that positive direction, he says, was a miserable experience.",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1760088_1296x729_16-9.jpg",
-      "published_utc": "2026-12-14T23:04:11Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "ESPN News Services",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury",
-      "stream_url": "",
-      "body": "CHICAGO -- Bowen Byram is feeling much better. Finding that positive direction, he said, was a miserable experience.\n\nByram practiced with the Chicago Blackhawks on Monday, continuing his recovery from a head injury. The 25-year-old defenseman, who was acquired in a June trade with Buffalo, has been sidelined since a 5-3 victory over the Pittsburgh Penguins on Oct. 13.\n\n\"You can't totally explain to people what the feeling is when you're going through things like this, but when you just wake up in the morning and you don't feel normal and you don't really know why, it's quite scary,\" Byram said.\n\nThe last-place Blackhawks are 10-15-2 since Byram got hurt. They have been outscored 30-8 during a six-game losing streak.\n\nByram could return to the lineup as soon as this weekend, when Chicago plays two games against the Ottawa Senators in Germany.\n\n\"Ultimately, we've got two more practices before we play a game, two more practices and a pregame skate before we play a game,\" coach Jeff Blashill said. \"So hopefully he continues to feel better every day or feel good every day and get himself in a spot where he's ready to play.\"\n\nPatrick Kane, who is on injured reserve with a lower-body injury, also could return against the Senators.\n\nByram had 11 goals and a career-high 42 points for the Buffalo Sabres last season. The No. 4 pick in the 2019 draft helped the Sabres to the Atlantic Division title and the franchise's first playoff appearance since the 2010-11 season.\n\nAfter the trade, he agreed to a $75 million, six-year contract extension with Chicago.\n\n\"Coming to a new team and wanting to, you know, give a good first impression, and you know you can't do that unless you're playing,\" Byram said. \"So yeah, it's been hard.\n\n\"There's only one way through it, and you just got to continue to work and stay positive.\"\n\nByram has experienced issues with his vision and balance, along with ringing in his ears. He was hampered by concussions early in his career with the Colorado Avalanche, but he wasn't sure if another concussion was the cause of the trouble with his vestibular system, which regulates balance, among other things.\n\n\"It's hard to truly say,\" he said. \"I think you know a lot of different things from your neck can recreate different feelings in your head. So whether it was a bit of both or just my neck or whatever, you don't really know.\"\n\nByram said he has seen multiple doctors, chiropractors, vestibular therapists and other treatment professionals, and his rehab work includes balance and vestibular exercises.\n\nByram has been working through his health issues while helping his wife, Kailey, with their twin girls. Kailey Byram detailed her challenging pregnancy in an Instagram post on Nov. 14, along with the twins staying in a neonatal intensive care unit after they were born in October.\n\n\"The world gave me an opportunity to take a step back and support my wife and my two girls,\" Bowen Byram said. \"I am somewhat grateful for that, but at the same time, I can't totally be there to support and help and be a dad when I'm not feeling right myself. So it was kind of a double-edged sword.\"\n\nInformation from The Associated Press was used in this report."
     },
     {
       "story_id": "50782845",
@@ -11022,6 +11022,20 @@
       "body": "Darcy Moore has quit as Collingwood captain to focus on recovering from a serious hamstring injury.\n\nMoore, who led the Magpies for the past four seasons, including to the 2023 premiership, is on the comeback trail after hamstring surgery restricted him to just four games this year.\n\nMoore's decision will likely result in Brownlow Medal winner Nick Daicos taking over as skipper.\n\n\"The time is right for me to free up some time and energy to focus on my body and my physical preparation to make it back out on to the field for next season,\" Moore said on Friday.\n\n\"This role is a big one ... but our club is at its best when its leaders at all levels are selfless, dedicated and always put the club first.\n\n\"It is bigger than any one of us.\"\n\nThe key defender, who had hamstring surgery in July, said the captaincy was \"not an accolade or an achievement\".\n\n\"It is a role with the responsibility to serve the club - to serve its people, its fans, its players and our long history,\" he said.\n\n\"Serving as captain has been the most incredible honour and an experience that I will always take with me into my future.\n\n\"I am proud of the impact I have had and the way I have cared for our club over my tenure.\""
     },
     {
+      "story_id": "50783521",
+      "headline": "Blackhawks D Bowen Byram feeling better, nearing return from 'scary' head injury",
+      "summary": "- Bowen Byram is feeling much better. Finding that positive direction, he says, was a miserable experience.",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1760088_1296x729_16-9.jpg",
+      "published_utc": "2026-12-14T23:04:11Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "ESPN News Services",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nhl/story/_/id/50783521/chicago-blackhawks-d-bowen-byram-head-injury",
+      "stream_url": "",
+      "body": "CHICAGO -- Bowen Byram is feeling much better. Finding that positive direction, he said, was a miserable experience.\n\nByram practiced with the Chicago Blackhawks on Monday, continuing his recovery from a head injury. The 25-year-old defenseman, who was acquired in a June trade with Buffalo, has been sidelined since a 5-3 victory over the Pittsburgh Penguins on Oct. 13.\n\n\"You can't totally explain to people what the feeling is when you're going through things like this, but when you just wake up in the morning and you don't feel normal and you don't really know why, it's quite scary,\" Byram said.\n\nThe last-place Blackhawks are 10-15-2 since Byram got hurt. They have been outscored 30-8 during a six-game losing streak.\n\nByram could return to the lineup as soon as this weekend, when Chicago plays two games against the Ottawa Senators in Germany.\n\n\"Ultimately, we've got two more practices before we play a game, two more practices and a pregame skate before we play a game,\" coach Jeff Blashill said. \"So hopefully he continues to feel better every day or feel good every day and get himself in a spot where he's ready to play.\"\n\nPatrick Kane, who is on injured reserve with a lower-body injury, also could return against the Senators.\n\nByram had 11 goals and a career-high 42 points for the Buffalo Sabres last season. The No. 4 pick in the 2019 draft helped the Sabres to the Atlantic Division title and the franchise's first playoff appearance since the 2010-11 season.\n\nAfter the trade, he agreed to a $75 million, six-year contract extension with Chicago.\n\n\"Coming to a new team and wanting to, you know, give a good first impression, and you know you can't do that unless you're playing,\" Byram said. \"So yeah, it's been hard.\n\n\"There's only one way through it, and you just got to continue to work and stay positive.\"\n\nByram has experienced issues with his vision and balance, along with ringing in his ears. He was hampered by concussions early in his career with the Colorado Avalanche, but he wasn't sure if another concussion was the cause of the trouble with his vestibular system, which regulates balance, among other things.\n\n\"It's hard to truly say,\" he said. \"I think you know a lot of different things from your neck can recreate different feelings in your head. So whether it was a bit of both or just my neck or whatever, you don't really know.\"\n\nByram said he has seen multiple doctors, chiropractors, vestibular therapists and other treatment professionals, and his rehab work includes balance and vestibular exercises.\n\nByram has been working through his health issues while helping his wife, Kailey, with their twin girls. Kailey Byram detailed her challenging pregnancy in an Instagram post on Nov. 14, along with the twins staying in a neonatal intensive care unit after they were born in October.\n\n\"The world gave me an opportunity to take a step back and support my wife and my two girls,\" Bowen Byram said. \"I am somewhat grateful for that, but at the same time, I can't totally be there to support and help and be a dad when I'm not feeling right myself. So it was kind of a double-edged sword.\"\n\nInformation from The Associated Press was used in this report."
+    },
+    {
       "story_id": "50785470",
       "headline": "Jalen Suggs scores 26 as Magic extend 76ers' season-worst skid to 4 games with 133-101 win",
       "summary": "\u2014 Jalen Suggs scored a season-high 26 points to go with 10 rebounds and seven assists, and the Orlando Magic extended Philadelphia's season-worst losing streak to four games, beating LeBron James and the 76ers 133-101 on Monday night to sweep a...",
@@ -11090,20 +11104,6 @@
       "link": "https://www.espn.com/video/clip/_/id/50783884/are-man-united-players-mentally-prepared-relegation-battle",
       "stream_url": "",
       "body": ""
-    },
-    {
-      "story_id": "50783434",
-      "headline": "Konsta Helenius scores in OT and the Sabres rally for a 4-3 win over the Senators",
-      "summary": "\u2014 Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892926.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-14T22:21:32Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "http://www.espn.com/nhl/recap?gameId=401892926",
-      "stream_url": "",
-      "body": "OTTAWA, Ontario -- \u2014 Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.\n\n\r\nHelenius skated to center ice and fired a wrist shot that goaltender Samuel Ersson deflected. The puck bounced off Ersson's pad and onto the ice behind him, and the goaltender inadvertently knocked it into the net with his stick.\n\n\r\nZach Benson scored a short-handed goal and had two assists for Buffalo. Jack Quinn scored the tying goal in the third period \u2014 his 17th of the season \u2014 and Rasmus Dahlin added a goal and an assist. Colten Ellis stopped 18 shots.\n\n\r\nTim Stutzle scored his 18th and 19th goals of the season for Ottawa, and Claude Giroux had the other Senators goal. Ersson made 15 saves.\n\n\r\nIt was the second straight overtime loss for the Atlantic Division-leading Senators, who are set to travel to Germany for a two-game series against Chicago. The Sabres, meanwhile, have won two straight in OT.\n\n\r\nUp next\r\nSabres: Host Calgary on Tuesday night.\n\n\r\nSenators: Face the Blackhawks on Friday in Dusseldorf, Germany. The teams will play again in Dusseldorf on Sunday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NHL coverage here"
     },
     {
       "story_id": "50776080",
@@ -11176,6 +11176,20 @@
       "body": "Port Adelaide hope a \"lasting deterrent\" has been set after a Victorian man was the first person convicted for online racist abuse of an AFL player.\n\nThe Power's Jase Burgoyne was abused online by a man using a fake Instagram profile after a match last year.\n\nThe man on Monday was found guilty in the Broadmeadows Magistrates Court of using a carriage service to harass. He was convicted and fined $750, Port said.\n\nThe AFL Players' Association said it was the first conviction for online racial abuse of an AFL player.\n\n\"This is an important moment in time for our members, who have long been subjected to this type of abhorrent behaviour,\" the association's chief executive James Gallagher said in a statement.\n\nBurgoyne and Port reported the abuse to the AFL integrity department the day after the Power's game against West Coast on July 13 last year.\n\nBurgoyne, 23, was praised by his club and the AFL for pursuing legal action.\n\n\"To see the perpetrator held to account and issued with a conviction is a line in the sand moment,\" AFL chief executive Andrew Dillon said in a statement.\n\n\"The racial abuse players receive is cowardly and unacceptable.\"\n\nPort's CEO Matthew Richardson said the conviction was a clear message.\n\n\"There is nowhere to hide. Sophisticated tracking technology now exists to identify those who try to sit behind an anonymous account,\" he said in a statement.\n\n\"And this case proves it. A fake profile will not protect you.\"\n\nRichardson said the court finding made plain that racism had no place in society.\n\n\"A conviction has been recorded and we hope it stands as a lasting deterrent,\" he said.\n\n\"Port Adelaide will never stay silent on racism.\n\n\"We will keep calling it out, we will keep backing our players and we will keep pursuing accountability on their behalf, every single time.\""
     },
     {
+      "story_id": "50783434",
+      "headline": "Konsta Helenius scores in OT and the Sabres rally for a 4-3 win over the Senators",
+      "summary": "\u2014 Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.",
+      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401892926.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-14T22:21:32Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "http://www.espn.com/nhl/recap?gameId=401892926",
+      "stream_url": "",
+      "body": "OTTAWA, Ontario -- \u2014 Konsta Helenius scored with 2:58 left in overtime and the Buffalo Sabres rallied for a 4-3 win over the Ottawa Senators on Monday.\n\n\r\nHelenius skated to center ice and fired a wrist shot that goaltender Samuel Ersson deflected. The puck bounced off Ersson's pad and onto the ice behind him, and the goaltender inadvertently knocked it into the net with his stick.\n\n\r\nZach Benson scored a short-handed goal and had two assists for Buffalo. Jack Quinn scored the tying goal in the third period \u2014 his 17th of the season \u2014 and Rasmus Dahlin added a goal and an assist. Colten Ellis stopped 18 shots.\n\n\r\nTim Stutzle scored his 18th and 19th goals of the season for Ottawa, and Claude Giroux had the other Senators goal. Ersson made 15 saves.\n\n\r\nIt was the second straight overtime loss for the Atlantic Division-leading Senators, who are set to travel to Germany for a two-game series against Chicago. The Sabres, meanwhile, have won two straight in OT.\n\n\r\nUp next\r\nSabres: Host Calgary on Tuesday night.\n\n\r\nSenators: Face the Blackhawks on Friday in Dusseldorf, Germany. The teams will play again in Dusseldorf on Sunday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NHL coverage here"
+    },
+    {
       "story_id": "50785460",
       "headline": "Brandon Miller scores 23 as Hornets beat Raptors 110-99 for 1st win streak since October",
       "summary": "\u2014 Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.",
@@ -11188,20 +11202,6 @@
       "link": "http://www.espn.com/nba/recap?gameId=401910104",
       "stream_url": "",
       "body": "CHARLOTTE, N.C. -- \u2014 Brandon Miller overcame a scoreless first quarter to finish with 23 points, Coby White added 21 and the Charlotte Hornets opened a five-game homestand with a 110-99 win over the Toronto Raptors on Monday night.\n\n\r\nMoussa Diabate had 10 points and 16 rebounds for the Hornets, who won back-to-back games for the first time since late October. Grayson Allen and rookie Christian Anderson each made four 3-pointers.\n\n\r\nCharlotte shot 16 of 39 from the beyond the arc, while the Raptors were 8 of 29. The Hornets also outrebounded the Raptors 42-34.\n\n\r\nScottie Barnes scored 29 points and Immanuel Quickley added 17 for the Raptors, who have lost two straight since winning four of six. Toronto (10-15) played without RJ Barrett and Kawhi Leonard.\n\n\r\nBarnes had 16 points in the first half, but the Hornets surged to a 43-39 lead at the break behind Miller's 13 second-quarter points.\n\n\r\nWith the Raptors face-guarding Miller in the second half, the 6-foot-7 forward was forced to rely on drives and short jumpers but he was effective taking what was given while setting up his teammates.\n\n\r\nThe Hornets steadily built on their lead and Grant Williams knocked down a 3 with 3:41 left to make it a 16-point game.\n\n\r\nCharlotte also got an emotional boost off the bench from Tidjane Salaun, with the former first-round draft pick scoring nine points \u2014 all on 3s.\n\n\r\nNine of Charlotte's 3-pointers came from reserves.\n\n\r\nThe Hornets (7-17) hadn't won consecutive games since Oct. 24 and 26.\n\n\r\nUp next\r\nBoth teams are at home Wednesday night, with the Raptors hosting the San Antonio Spurs, and the Hornets taking on the Los Angeles Clippers.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
-    },
-    {
-      "story_id": "50767993",
-      "headline": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
-      "summary": "Alex Pereira is leading a division's resurgence, and Diego Lopes can shine in more than one weight class.",
-      "image": "https://a.espncdn.com/photo/2026/1213/r1759327_2_608x342_16-9.jpg",
-      "published_utc": "2026-12-13T14:28:31Z",
-      "competition_id": "ufc",
-      "competition_name": "UFC",
-      "byline": "Brett Okamoto",
-      "source": "ESPN",
-      "link": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes",
-      "stream_url": "",
-      "body": "UFC 335 was the fight promotion's final event of 2026, and it ended the year with a bang. Two of them, actually.\n\nAlex Pereira, the former UFC middleweight champion and two-time light heavyweight titlist, made his second heavyweight fight an eye-opening success, knocking out Sergei Pavlovich in the second round of Saturday's co-main event in Las Vegas. That puts him back in the mix of heavyweight contenders.\n\nPereira was a hard act to follow, but Diego Lopes managed to outdo him. Lopes needed just 58 seconds to knock out Charles Oliveira in the main event and take away the symbolic BMF (baddest motherf---er) belt. Lopes has come up short in two bids for the featherweight title, but after this impressive showing at lightweight, are there big things ahead?\n\nHere are some thoughts about the knockout winners at UFC 335, one of whom is reinvigorating a weight class, while the other has options for where to fight.\n\nThe heavyweight division is healing, thanks in large part to Alex Pereira\nI want to draw attention to this because it's such a relief. Truly. The heavyweight division in MMA has been so bad for so long. The saga between Jon Jones and Tom Aspinall -- they're going to fight, they're going to fight, they're going to fight, oh, they're not going to fight and Jones is retiring -- did such a number on the division. And then, when Aspinall was finally ready to seize the torch and move the division forward, he suffered a potentially career-ending injury in October 2025.\n\nThe heavyweight landscape did not look good coming into 2026. But now, heading out of 2026, there's a lot of optimism around this division. Give Pereira, the biggest winner of UFC 335, a lot of credit for that. Pereira's superstardom is nothing new, but the way he's employing it now at heavyweight is breathing new life into the weight class. The presence he brings to the division is one thing, but when you add the historical significance of him pursuing a third championship, it has brought one of the biggest stories in the sport to a division that was badly in need of something to draw interest.\n\nObviously, much credit for this division's turnaround also goes to Ciryl Gane. Not only did he go 2-0 in two memorable performances and end the year as UFC champion, he got better. This is a guy who has faced criticism, fair or not, for not showing up in big moments (Francis Ngannou in 2022, Jones in 2023). This year, he flourished in two massive spots against two mentally taxing opponents, Pereira and Josh Hokit. Gane deserves consideration for fighter of the year.\n\nAnother big part of the heavyweight resurgence is Hokit. His impact wasn't always pretty. In fact, it was quite ugly at times. But as UFC CEO Dana White said after Hokit's title bout with Gane in New York last month, he showed up where it mattered in 2026: in competition. His efforts in the Octagon were as noteworthy as his efforts on the mic, and the heavyweight division is much more entertaining and intriguing because of it.\n\nNot too long ago, I would have characterized heavyweight as one of the worst divisions in the sport. But it delivered some of the biggest moments of 2026, and it's likely to do so again in 2027.\n\nDiego Lopes is the rare fighter who doesn't need to pick a weight class\n\nGoing into Saturday, I thought that win, lose or draw, Lopes would likely end up back at featherweight. Lightweight is just more crowded, and Lopes' kryptonite at featherweight, Alexander Volkanovski, is acknowledging that the end is near.\n\nAfter seeing just 58 seconds of Lopes at lightweight, I've changed my mind. I believe he'll stay there. And I also believe it doesn't matter.\n\nLet me explain. Historically, you can't be the \"fun fight guy\" and a UFC champion. It's just too difficult to navigate one's way through title contention without picking a lane. It's hard enough to get a title shot in the UFC even by sticking with one division; just ask Arman Tsarukyan, who has been waiting for over a year despite being pretty clearly the most deserving contender in the lightweight division.\n\nIf Lopes were to bounce back and forth between divisions, it would be a great way for him to fill his bank account and a great way for the UFC to keep the BMF title fresh. But title aspirations? You'd think jumping back and forth between divisions would hurt his chances.\n\nBut Lopes is an outlier in this. The reason: the UFC's clear admiration for his style. A lot of people, myself included, were against Lopes getting a featherweight title rematch against Volkanovski to start 2026. The UFC made the fight anyway. And then it booked him to open the White House card in June. Diego Lopes was the guy the UFC wanted kicking off that once-in-a-lifetime event.\n\nAnd when Lopes was ready to move up to lightweight, the UFC booked him straight away with arguably the division's biggest star, Oliveira, a former champion, in a fight for the BMF belt.\n\nI believe in the UFC's desire to promote Lopes as a title challenger, in either weight class, even if he were to bounce around between them. And I believe in Lopes will perform in those moments. There aren't many fighters on the roster that the UFC would matchmake this way, but Lopes is one."
     }
   ],
   "shows": [
