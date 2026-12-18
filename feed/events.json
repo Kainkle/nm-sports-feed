@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T02:08:55.532207+00:00",
+  "generated_utc": "2026-12-18T02:24:54.943555+00:00",
   "events": [
     {
       "event_id": "espn:football:401874403",
@@ -2268,7 +2268,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Nationwide Arena",
       "detail": "",
       "game_number": 1,
@@ -2316,7 +2316,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Gainbridge Fieldhouse",
-      "detail": "8:39 - 4th Quarter",
+      "detail": "2:56 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2362,53 +2362,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Xfinity Mobile Arena",
-      "detail": "4:27 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401920813",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-18T00:00Z",
-      "status": "final",
-      "home": {
-        "id": "espn:245",
-        "name": "Texas A&M Aggies",
-        "abbrev": "TA&M",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
-        "logo_dark": null,
-        "aliases": [
-          "Aggies",
-          "TA&M",
-          "Texas A&M",
-          "Texas A&M Aggies"
-        ],
-        "color": "500000"
-      },
-      "away": {
-        "id": "espn:107",
-        "name": "Holy Cross Crusaders",
-        "abbrev": "HC",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
-        "logo_dark": null,
-        "aliases": [
-          "Crusaders",
-          "HC",
-          "Holy Cross",
-          "Holy Cross Crusaders"
-        ],
-        "color": "582c83"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "post/Final",
-      "venue": "Reed Arena",
-      "detail": "Final",
+      "detail": "6.7 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2455,6 +2409,52 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "post/Final",
       "venue": "Pinnacle Bank Arena",
+      "detail": "Final",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401920813",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-18T00:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:245",
+        "name": "Texas A&M Aggies",
+        "abbrev": "TA&M",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/245.png",
+        "logo_dark": null,
+        "aliases": [
+          "Aggies",
+          "TA&M",
+          "Texas A&M",
+          "Texas A&M Aggies"
+        ],
+        "color": "500000"
+      },
+      "away": {
+        "id": "espn:107",
+        "name": "Holy Cross Crusaders",
+        "abbrev": "HC",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+        "logo_dark": null,
+        "aliases": [
+          "Crusaders",
+          "HC",
+          "Holy Cross",
+          "Holy Cross Crusaders"
+        ],
+        "color": "582c83"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "post/Final",
+      "venue": "Reed Arena",
       "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
@@ -2591,9 +2591,9 @@
         "color": "ee8601"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Cameron Indoor Stadium",
-      "detail": "Halftime",
+      "detail": "15:41 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2639,7 +2639,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "SoFi Stadium",
-      "detail": "9:57 - 2nd Quarter",
+      "detail": "3:57 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "g1J4D4v5fHY",
       "replay_url": "",
@@ -2735,7 +2735,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-18T02:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:7",
         "name": "Denver Nuggets",
@@ -2765,9 +2765,9 @@
         "color": "c8102e"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Ball Arena",
-      "detail": "Thu, December 17th at 9:00 PM EST",
+      "detail": "4:35 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7829,6 +7829,20 @@
   ],
   "stories": [
     {
+      "story_id": "50814303",
+      "headline": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
+      "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/dm_261217_Aaron_Gordon/dm_261217_Aaron_Gordon.jpg",
+      "published_utc": "2026-12-18T02:13:25Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+      "stream_url": "",
+      "body": "DENVER -- The Denver Nuggets shook up their roster when they traded Aaron Gordon to the LA Clippers on Wednesday night. His coach was still a little shaken a day later when he talked about a player who helped the franchise win its first and only NBA title.\n\n\"When I got the call, for a second, I kind of froze,\" David Adelman said Thursday night before Denver hosted the Atlanta Hawks. \"But then quickly you have to think, OK, what's next?\n\n\"Just one of the best Nuggets players to ever wear the jersey. Beyond that, for me, I know his family and he'll be missed. So it's a tough 24 hours.\"\n\nGordon -- along with Zeke Nnaji, a 2031 unprotected first-round pick and a 2032 second-round pick -- went to Los Angeles for Rui Hachimura, Kris Dunn and Derrick Jones Jr. Gordon is the third starter from the 2023 title team to depart; the only players left from that roster are Nikola Jokic, Jamal Murray and Christian Braun.\n\nThe Nuggets, who entered Thursday night at 14-10, were the only NBA team above the second apron before the trade. The deal, which reportedly moves Denver below that punitive level, gives the front office flexibility.\n\nGordon's four-year, $133 million extension, signed in October 2024, kicked in last season. He is making $32 million this season and Nnaji's cap hit was $7.5 million. The salaries of the three acquired players combine for a $30.2 million cap hit, while Dunn and Jones are on expiring deals.\n\nAdelman wasn't thinking about the economics when he talked about Gordon, a player he has known since his days in Orlando.\n\n\"He's somebody that I've had really deep conversations with about family. We both have had some tough losses. So he just, he's a friend,\" Adelman said. \"I'm going to miss coaching him. I'm going to miss his presence in the locker room.\n\n\"It's a brutal sport, but he is one of the pillars of a championship team. He deserves to get all the credit that he's gotten over the years, and fans should embrace him when he comes home.\"\n\nGordon, the fourth overall pick by the Magic in 2014, was acquired by Denver at the 2021 trade deadline and formed a dynamic trio with Murray and Jokic. He's a solid defender in the low post and on the perimeter.\n\nHis spectacular dunks -- including one at the horn during the 2025 playoffs that won Game 3 of a first-round series against the Clippers -- made him a fan favorite. But injuries limited him to 87 games in the last two seasons and he struggled this year, averaging 10 points per game, his lowest since his second year in the league.\n\n\"What I do know is the mass majority of the time he was here was pretty good,\" Adelman said. \"So that's what I'm going to miss.\""
+    },
+    {
       "story_id": "50810635",
       "headline": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
       "summary": "See the biggest plays from the Chargers versus 49ers at SoFi Stadium.",
@@ -7869,20 +7883,6 @@
       "link": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
       "stream_url": "",
       "body": "VANCOUVER, British Columbia -- New England Revolution coach Marko Mitrovic said every club exists to win the MLS Cup, as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps at BC Place.\n\nThe Revolution have reached five previous MLS Cup finals -- 2002, 2005, 2006, 2007 and 2014 -- losing all five. They return for a sixth appearance hoping to finally break through.\n\n\"Every club exists with the purpose of winning. Winning an MLS cup is the highest achievement that you can have in this league. And I wouldn't connect that, because whether it is the first time or 10th time, every one is a story for itself, you know?\" Mitrovic said on Thursday.\n\n\"Obviously, winning something, first time, maybe historically, can lead the club in the other direction, but I don't want to say, like, we need it because then we're special, because we won it the first time. I think you can win it 5,6 or 7 or 8 times, and every one has its own story, you know, and as I said, the ultimate goal, for all of us, for every club, nonetheless, is being part of that game tomorrow, and to win an MLS Cup.\"\n\nMitrovic confirmed captain Carles Gil has rejoined the team after his quick trip to Spain to be at the birth of his second son and will be available for MLS Cup.\n\nNew England qualified for the final against Vancouver by defeating the Philadelphia Union in the first round of playoffs, the Columbus Crew in the Eastern Conference semifinal and Charlotte FC in the Eastern Conference final.\n\n\"If you would ask me what team looked most like us in the league, I would say Vancouver.\u2029I can see a lot of similar tendencies in the game. Obviously, different players and different profiles bring different dynamics in the current moment,\" Mitrovic said.\n\n\"They have fun to watch. And they have a good level of talent because within the game that you play, sometimes it kind of gives you a lot of solutions.\"\n\nThe matchup on Friday is the first meeting of the 2026 MLS season between the two teams."
-    },
-    {
-      "story_id": "50812658",
-      "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-      "summary": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
-      "published_utc": "2026-12-17T22:40:04Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
-      "stream_url": "",
-      "body": ""
     },
     {
       "story_id": "49425027",
@@ -7997,6 +7997,20 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
+      "story_id": "50812658",
+      "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+      "summary": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
+      "published_utc": "2026-12-17T22:40:04Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50793237",
       "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
@@ -8037,20 +8051,6 @@
       "link": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
       "stream_url": "",
       "body": "VANCOUVER -- Vancouver Whitecaps manager Jesper Sorensen defended his home venue's use of an artificial surface, saying, \"things are different for a reason,\" before predicting an electric atmosphere for the final on Friday.\n\nThe Caps will take on the New England Revolution in Friday's MLS Cup final, and the surface at BC Place, where the game will be played, has been a talking point throughout the playoffs. San Jose Earthquakes manager Bruce Arena, whose side lost 4-2 to Vancouver in the Western Conference semifinals, compared the surface to a \"shag rug.\"\n\nSt. Louis City goalkeeper Roman B\u00fcrki was even more critical. Following his side's 2-0 defeat in the Western Conference final, he said he didn't think playing on artificial turf was \"good for the quality of the sport.\"\n\nSorensen seemed to take the criticism in stride at Thursday's news conference, stating that after the grass surface used for the World Cup was removed, and the new artificial turf was installed, it took some getting used to for his team.\n\n\"When the new pitch was laid, I actually found it that it was right after the World Cup that it was not easy for us to play on,\" Sorensen said. \"It was maybe easier for opponents because we want to play such a fast game.\n\n\"Now it's changed a little bit, but of course it's different conditions and yeah, things are different for a reason. The climate is different up in the Northwest here. We have Seattle and we have Portland and all on turf.\"\n\nSorensen added that he didn't want to think too deeply on the subject, and said \"it's not something I can change.\" But the Vancouver manager is pleased to see his team reach the final, regardless of the criticism of the surface.\n\n\"I'm happy. Bruce told me, 'I don't think there should be played a final here on this pitch,'\" Sorensen said of his conversation with Arena. \"I said, 'You might be right, but I really hope so.'\"\n\nFriday's match marks the second consecutive season Vancouver has reached the MLS Cup final. Last year, the Caps fell to Inter Miami CF 3-1 in a match that could have gone either way. Sorensen said that the only takeaway is that his team now has experience dealing with the distractions that come with a final.\n\n\"It's more [the media attention] surrounding the game that's way more different from anything else,\" he said. \"I don't see you guys often...so it must be that it's something special, right? So for me it's more that part of it.\"\n\nWith a crowd in excess of 52,000 expected, Sorenson added that he's looking forward to having the support of the team's fans.\n\n\"I expect the fans to be excited. I expect the atmosphere to be electric. I expect that it's going to be as great as it can be in our stadium,\" he said. \"There has been a great buildup towards this. For those who were here last week, we could all feel the excitement and the atmosphere was amazing. So that's what I expect again [Friday].\"\n\nIn team news, midfielder Jeevan Badwal trained off on the side during the portion of training that was open to media. Sorensen listed Badwal's status as \"questionable.\"\n\n\"He will hopefully be ready,\" Sorenson said about Badwal. \"He got a little bit of a knock last time and he will be hopefully ready for tomorrow.\"\n\nIf Badwal can't go, Oliver Larraz is likely to take his spot in midfield alongside Andr\u00e9s Cubas."
-    },
-    {
-      "story_id": "50812648",
-      "headline": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-      "summary": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173000738_37952431055/ss_20261217_173000738_37952431055.jpg",
-      "published_utc": "2026-12-17T22:38:13Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
-      "stream_url": "",
-      "body": ""
     },
     {
       "story_id": "50800395",
