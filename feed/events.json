@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T00:05:47.310641+00:00",
+  "generated_utc": "2026-12-18T00:15:46.276493+00:00",
   "events": [
     {
       "event_id": "espn:football:401874403",
@@ -2054,7 +2054,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:6",
         "name": "Boston Bruins",
@@ -2084,7 +2084,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "TD Garden",
       "detail": "",
       "game_number": 1,
@@ -2100,7 +2100,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:14",
         "name": "Tampa Bay Lightning",
@@ -2130,7 +2130,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Benchmark International Arena",
       "detail": "",
       "game_number": 1,
@@ -2146,7 +2146,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:5",
         "name": "Pittsburgh Penguins",
@@ -2176,7 +2176,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "PPG Paints Arena",
       "detail": "",
       "game_number": 1,
@@ -2192,7 +2192,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:15",
         "name": "Washington Capitals",
@@ -2222,7 +2222,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Capital One Arena",
       "detail": "",
       "game_number": 1,
@@ -2238,7 +2238,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-18T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:29",
         "name": "Columbus Blue Jackets",
@@ -2268,7 +2268,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Nationwide Arena",
       "detail": "",
       "game_number": 1,
@@ -2284,7 +2284,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-18T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:11",
         "name": "Indiana Pacers",
@@ -2314,9 +2314,9 @@
         "color": "e03a3e"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Gainbridge Fieldhouse",
-      "detail": "Thu, December 17th at 7:00 PM EST",
+      "detail": "10:13 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2330,7 +2330,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-18T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:20",
         "name": "Philadelphia 76ers",
@@ -2360,9 +2360,9 @@
         "color": "0064b1"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Xfinity Mobile Arena",
-      "detail": "Thu, December 17th at 7:00 PM EST",
+      "detail": "9:28 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2409,7 +2409,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Pinnacle Bank Arena",
-      "detail": "16:49 - 1st Half",
+      "detail": "12:27 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2455,7 +2455,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Reed Arena",
-      "detail": "18:15 - 1st Half",
+      "detail": "12:43 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7829,18 +7829,18 @@
   ],
   "stories": [
     {
-      "story_id": "50813228",
-      "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-      "summary": "\u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-17T23:44:44Z",
+      "story_id": "50813292",
+      "headline": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
+      "summary": "\u2014 Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in \u2014 and...",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873136.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-18T00:05:40Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "byline": "",
       "source": "ESPN",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873137",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873136",
       "stream_url": "",
-      "body": "LAS VEGAS -- \u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for their rematch on Sunday.\n\n\r\nDenver is much closer to where Las Vegas hopes to get someday, closing in on another AFC West title after ending Kansas City's nine-year reign last season.\n\n\r\nThe Broncos (10-3) are trying to hold off the Chiefs (9-4) in the divisional race, but could use Kansas City's help. If Denver wins in Las Vegas and the Chiefs at least tie New England on Monday night, that will result in another playoff berth. Such a scenario also would keep Kansas City within a game in the division.\n\n\r\nBut the Broncos first have to be concerned about beating Fernando Mendoza and the Raiders (5-8). Mendoza, the top pick in this year's NFL draft, will make just his fifth start and second against the Broncos. He completed just 18 of 37 passes in the Broncos' 38-24 victory on Nov. 22 in Denver, but Mendoza's 267 yards and three touchdowns through the air remain his season highs.\n\n\r\n\u201cIt felt like we were just (playing them) a couple weeks ago, but field level and watching him play, you felt his presence,\u201d Broncos coach Sean Payton said. \"He really does a good job of working the pocket, keeping his eyes into the route. He made a number of spontaneous plays against us.\u201d\n\n\r\nMendoza had a chance to engineer a late scoring drive down seven points, but threw a pick-6 that secured the victory for the Broncos.\n\n\r\nWinning close games has become commonplace for Denver to the point it's almost expected. The Broncos have won 17 consecutive one-score games and quarterback Bo Nix has 17 career comebacks in just under three seasons.\n\n\r\nThe Raiders are looking for some kind of spark to reverse their tailspin. Las Vegas opened the season 3-0, but has since gone 2-8.\n\n\r\nBut it's not about this season anyway. There are young players scattered throughout the roster and Mendoza's development will be the team's dominating storyline as the season plays out.\n\n\r\nNow, for the first time, he's about to play the same opponent for the second time in a season.\n\n\r\n\u201cThere\u2019s a lot that we learned in the first matchup against Denver,\u201d Mendoza said. \"It\u2019s a very high-blitz defense and they have a great defense overall. So there\u2019s going to be a lot of points of emphasis this week, and really looking forward to the opportunity to play them again. ... It should be a great challenge.\u201d\n\n\r\nNeed to know\r\nDenver (10-3) at Las Vegas (5-8)\n\n\r\nWhen/where to watch: Sunday, 4:25 p.m. EST, CBS.\n\n\r\nLatest odds: Broncos by 6 1/2.\n\n\r\nAgainst the spread: Broncos 9-4; Raiders 7-6.\n\n\r\nLast game: Broncos beat Panthers 26-21; Raiders lost to Chargers 41-18.\n\n\r\nLast meeting: Broncos beat Raiders 38-24 on Nov. 22 in Denver.\n\n\r\nSeries record: Raiders lead 72-58-2.\n\n\r\nMatchup to watch\r\nMendoza vs. Broncos pass rush. Denver has created pressures on 40.8% of opposing dropbacks, according to NFL Next Gen Stats. Mendoza has had success against pressure, completing 52.2% of his throws with a 7.3-yard-per-pass average. But he also has been sacked on 30.6% of pressures that would be the second highest if Mendoza had enough attempts to qualify.\n\n\r\nStats and stuff\r\n\u2014 Nix last week surpassed Matt Ryan (16) for the most game-winning drives by a quarterback in his first four seasons since the 1970 AFL-NFL merger. Nix is two wins shy of Russell Wilson\u2019s record of 36 regular-season wins by a QB in his first three NFL seasons.\n\n\r\n\u2014 Broncos K Wil Lutz\u2019s 39-yard field goal as time expired to beat the Jets last week marked his 24th career game-winning field goal. That\u2019s the most in the league since Lutz entered the NFL in 2016. Next up is Chris Boswell with 15. Lutz also has converted 126 consecutive PATs, an NFL high since 2015, when the extra point was moved back.\n\n\r\n\u2014 Denver's Ja\u2019Quan McMillian has 21 career tackles for loss, the second-most by a cornerback in team history, trailing only Chris Harris Jr.\u2019s 23.\n\n\r\n\u2014 Broncos ILB Alex Singleton leads the league with 149 tackles. He's coming off his 34th game with double-digit tackles since joining the Broncos in 2022, the third-most double-digit tackle games in the NFL in that span behind Roquan Smith (37) and Zaire Franklin (35).\n\n\r\n\u2014 Mendoza is the first quarterback to have been sacked at least five times in each of his first four starts since the merger. Opposing defenses have sacked him 22 times, tied for fifth highest through four first starts since the merger.\n\n\r\n\u2014 Three rookies \u2014 Hezekiah Masses (three), Treydan Stukes (two) and Jermod McCoy (one) \u2014 have interceptions for the first time in Raiders history. Their six INTs are second most for rookies to Miami's eight.\n\n\r\n\u2014 The Raiders' defense is 30th or worse in points allowed (29.3 per game), total yards (376.5) and rushing (140.8). The pass defense is 28th in giving up a 235.8-yard average.\n\n\r\n------\n\n\r\nAP Pro Football Writer Arnie Stapleton in Englewood, Colorado, contributed to this report.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
+      "body": "INGLEWOOD, Calif. -- \u2014 Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in \u2014 and time is running short.\n\n\r\nBoth of these teams are coming off back-to-back losses, and both can only reach the postseason with an outstanding finish to a regular season that hasn't gone nearly as well as either team hoped.\n\n\r\nWhen the Cowboys (5-8) visit SoFi Stadium on Sunday, they realize they'll need a win to stay playoff-eligible if the New York Giants beat Cleveland earlier in the day.\n\n\r\n\u201cYou talk about the process,\u201d Dallas coach Brian Schottenheimer said. \u201cThat\u2019s important. But we also know that we put ourselves in this position where we have no room for error. And so for us, are these games must-win or playoff atmosphere? Yeah. I mean, we know where we stand.\u201d\n\n\r\nThe Rams (7-6) will remain in the playoff picture past Sunday, since their chances come down to beating the Seattle Seahawks twice in the final three weeks. But a win still seems vital to regaining a measure of momentum during a season in which they've been playing catch-up from Week 1.\n\n\r\nNeither head coach is oblivious to the obvious stakes in this showdown, but they both realize the folly of putting too much pressure on a single moment in a monthslong process.\n\n\r\n\u201cOf course, human nature wants to take you down a different (path), but it\u2019s like, how can you stay present?\u201d said Rams coach Sean McVay, whose next win will be the 100th of his career. \u201cHow can you have great attention with the right intention, and know that the only way that you can control anything is being right here, right now? I think if anything, this year has really crystallized that line of thinking for me. Take things a day at a time. Be totally and completely present. Maximize that moment.\u201d\n\n\r\nThe game will match strength against strength when Dallas' high-powered offense takes on Los Angeles' stingy defense. Dak Prescott and his Cowboys are third in the league in scoring with 29.6 points per game, while Myles Garrett and the Rams are fourth in total defense, allowing just 296.2 yards per contest.\n\n\r\nBut the Rams' short-handed offense will have a chance to regain its swagger after scoring just one touchdown and 22 points in the past two games combined in the absence of its two best receivers.\n\n\r\nThat's because Dallas' defense has been dismal, ranking 31st in total defense (383.3 yards per game) and points allowed (29.8). The Cowboys gave up 75 combined points in their two losses before their bye week, and they've allowed six straight opponents to score at least 27 points.\n\n\r\nYet Matthew Stafford isn't overly confident about the Rams' chances for a big game \u2014 which is logical, given how the Rams' best-laid plans have gone this season.\n\n\r\n\u201cYou look around, they have great players at all levels of their defense,\u201d said Stafford, who is nursing an apparently minor shoulder injury. \u201cSometimes those things happen. You don\u2019t play as good as you want to play in certain areas. But you look at them on paper, they\u2019re as physically talented as any team we\u2019ve played.\u201d\n\n\r\nNeed to know\r\nDallas (5-8) at Los Angeles Rams (7-6)\n\n\r\nWhen/where to watch: Sunday, 4:25 p.m. EST, CBS.\n\n\r\nLatest odds: Rams by 3 1/2.\n\n\r\nAgainst the spread: Cowboys 5-8; Rams 7-6.\n\n\r\nLast week: Cowboys bye after losing to Seahawks 36-10 on Dec. 7; Rams lost to 49ers 27-12.\n\n\r\nLast meeting: Cowboys beat Rams 43-20 on Oct. 29, 2023, in Arlington.\n\n\r\nSeries record: Cowboys lead 20-18.\n\n\r\nMatchup to watch\r\nRams RBs Blake Corum and Kyren Williams vs Cowboys DTs Quinnen Williams and Otito Ogbonnia. Dallas has the NFL's worst rushing defense this season despite the impressive work of Williams and Ogbonnia, while Los Angeles has the league's third-best rushing offense behind its formidable running back duo. The Cowboys must stop the run to force Matthew Stafford to throw to his unimpressive receivers.\n\n\r\nStats and stuff\r\n\u2014 The Rams' two best players are both from the Dallas-Fort Worth metroplex. Stafford went to Highland Park High School just north of downtown Dallas, while Myles Garrett went to Martin High School in Arlington, about 10 miles from AT&T Stadium.\n\n\r\n\u2014 Stafford is just 2-5 in his career against his hometown Cowboys, including five consecutive losses with Detroit and LA since his most recent victory over Dallas in 2013.\n\n\r\n\u2014 The Cowboys have won seven of their past 10 meetings with the Rams overall, but Los Angeles beat Dallas in the inaugural game at SoFi Stadium in 2020.\n\n\r\n\u2014 The Rams have rushed for at least 100 yards in seven consecutive games, and Corum leads the NFL at 5.6 yards per carry.\n\n\r\n\u2014 Cowboys QB Dak Prescott is in the NFL's top five in completions, attempts, yards passing, touchdown passes and quarterback rating.\n\n\r\n\u2014 Cowboys CB Cobie Durant spent his first four NFL seasons with the Rams, starting 38 games and four playoff contests over the past three years. Durant has started six games for Dallas.\n\n\r\n\u2014 Cowboys head coach Brian Schottenheimer was the St. Louis Rams' offensive coordinator from 2012-14.\n\n\r\n\u2014 Rams WR Davante Adams will miss his eighth straight game with a hamstring injury, and WR Puka Nacua is out for the season following knee surgery. Los Angeles doesn't have another pass-catcher with 400 yards receiving this season. Dallas' CeeDee Lamb and George Pickens have more combined yards receiving this season (2,211) than every healthy player on Los Angeles' roster combined (1,744).\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
     },
     {
       "story_id": "50813097",
@@ -7997,18 +7997,18 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
-      "story_id": "50813160",
-      "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-      "summary": "\u2014 Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873129.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-17T23:36:33Z",
+      "story_id": "50813228",
+      "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
+      "summary": "\u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873137.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-17T23:44:44Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "byline": "",
       "source": "ESPN",
-      "link": "http://www.espn.com/nfl/preview?gameId=401873129",
+      "link": "http://www.espn.com/nfl/preview?gameId=401873137",
       "stream_url": "",
-      "body": "CHARLOTTE, N.C. -- \u2014 Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.\n\n\r\nAtlanta beat New Orleans on the final day of the season in an otherwise meaningless game, giving the Panthers the tiebreaker advantage over Tampa Bay and their first NFC South title since 2015.\n\n\r\nThis year, the Panthers (7-6) can avoid any such drama and wrap up the NFC South as early as this weekend.\n\n\r\nCarolina can clinch its second consecutive division title with a win Sunday over the visiting Cincinnati Bengals combined with a Buccaneers loss to the Falcons.\n\n\r\n\"The difference between last year and this year is we now have a chance to control our destiny,\" Tremble said. \u201cWe were so up and down last year that it was tough, especially at the end of the year. The mentality this year is we want to be not just a playoff team, but a team that wins in the playoffs.\"\n\n\r\nTremble views this Sunday\u2019s game against Joe Burrow and the Bengals (9-4) as an important measuring stick.\n\n\r\n\u201cThey are a playoff-caliber team, and if we want to be a winning playoff team we have to win games like this,\u201d said Tremble, who had two touchdowns in Carolina's 52-35 win over the Saints on Sunday.\n\n\r\nCarolina's seven wins have come against teams with a combined record of 32-59. Its six losses are against teams with a combined 51-27 record.\n\n\r\nCarolina's only win this season against a winning team came in Week 4 over the Detroit Lions (10-3).\n\n\r\nStill, Bengals head coach Zac Taylor said he sees the Panthers as a highly motivated and confident team.\n\n\r\n\u201cI\u2019m pretty sure they are going to have their (division championship) T-shirts and hats in the locker room,\u201d Taylor said. \u201cIt\u2019s good for our guys to feel the same way and understand what we are stepping into when we got to Carolina.\u201d\n\n\r\nThe Bengals, coming off a big 30-20 win over Kansas City last week, are also eyeing a playoff run.\n\n\r\nThey hold a one-game lead in the AFC North over the Pittsburgh Steelers and Cleveland Browns with four games remaining, so they can't afford a misstep.\n\n\r\nNeed to know\r\nCincinnati (9-4) at Carolina (7-6).\n\n\r\nWhen/where to watch: Sunday, 1 p.m., EST, FOX.\n\n\r\nLatest odds: Bengals by 3 1/2\n\n\r\nAgainst the spread: Bengals 7-6, Panthers 6-7.\n\n\r\nLast week: Bengals beat Chiefs 30-20; Panthers beat Saints 52-35.\n\n\r\nLast meeting: Bengals beat Panthers 34-24 on Sept. 9, 2024, in Charlotte, N.C.\n\n\r\nSeries: Bengals lead 4-3-1.\n\n\r\nMatchup to watch\r\nBengals WR Ja'Marr Chase vs. Panthers cornerbacks: The Panthers have struggled to cover the opposition's No. 1 receiver in recent weeks. Two weeks ago, Minnesota's Justin Jefferson dominated the Panthers for 219 yards and a touchdown on 13 receptions. New Orleans' Chris Olave caught seven passes for 146 yards and a score last week vs. Carolina. The task won't get any easier Sunday for the Panthers secondary, who'll be without two-time Pro Bowl cornerback Jaycee Horn (quadriceps) for at least another week. Chase has a knack for putting up huge games. Two weeks ago, he had 12 catches for 172 yards against the Browns.\n\n\r\nStats and stuff\r\n\u2014 Bengals have won eight straight games against NFC South opponents.\n\n\r\n\u2014 Cincinnati is the only team in the league that ranks in the top five both in red zone offensive TD rate (fifth at 68.8%) and red zone defensive TD rate (first at 35.6%).\n\n\r\n\u2014 Joe Burrow does not have a TD pass in his past two games, only the third time in his career he has done that.\n\n\r\n\u2014 Cincinnati K Evan McPherson is 8 for 8 on field goals from 50 or more yards.\n\n\r\n\u2014 Bengals DE Boye Mafe leads the league with 13 1/2 sacks and is the only player with a sack in 10 games this season.\n\n\r\n\u2014 WR Tee Higgins has a TD catch in his past three road games.\n\n\r\n\u2014 Burrow leads the NFL this season in completions (337), passing yards (3,759) and TD passes (30), while ranking second in completion rate (70.8 percent) and passer rating (108.9).\n\n\r\n\u2014 The Panthers' 52 points last week against the Saints matched a franchise record which came against the Bengals in 2002.\n\n\r\n\u2014 In a Week 14 win vs. New Orleans, the Panthers became the first team in NFL history to have one player with at least 300 passing yards and four passing touchdowns (QB Bryce Young) and a running back (Chuba Hubbard) with at least 150 rushing yards and three rushing touchdowns in the same game.\n\n\r\n\u2014 Young and Burrow are two of the three quarterbacks with 3,500 passing yards, 25 touchdown passes and fewer than 10 interceptions this season. The other is Dallas' Dak Prescott.\n\n\r\n\u2014 Hubbard needs 134 rushing yards to surpass Christian McCaffrey (1,387 in 2019) to move into third place in franchise history for rushing yards in a season. Only DeAngelo Williams (1,515) and Stephen Davis (1,444) have more.\n\n\r\n------\n\n\r\nAP Sports Writer Joe Reedy in Cincinnati contributed to this report.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
+      "body": "LAS VEGAS -- \u2014 The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for their rematch on Sunday.\n\n\r\nDenver is much closer to where Las Vegas hopes to get someday, closing in on another AFC West title after ending Kansas City's nine-year reign last season.\n\n\r\nThe Broncos (10-3) are trying to hold off the Chiefs (9-4) in the divisional race, but could use Kansas City's help. If Denver wins in Las Vegas and the Chiefs at least tie New England on Monday night, that will result in another playoff berth. Such a scenario also would keep Kansas City within a game in the division.\n\n\r\nBut the Broncos first have to be concerned about beating Fernando Mendoza and the Raiders (5-8). Mendoza, the top pick in this year's NFL draft, will make just his fifth start and second against the Broncos. He completed just 18 of 37 passes in the Broncos' 38-24 victory on Nov. 22 in Denver, but Mendoza's 267 yards and three touchdowns through the air remain his season highs.\n\n\r\n\u201cIt felt like we were just (playing them) a couple weeks ago, but field level and watching him play, you felt his presence,\u201d Broncos coach Sean Payton said. \"He really does a good job of working the pocket, keeping his eyes into the route. He made a number of spontaneous plays against us.\u201d\n\n\r\nMendoza had a chance to engineer a late scoring drive down seven points, but threw a pick-6 that secured the victory for the Broncos.\n\n\r\nWinning close games has become commonplace for Denver to the point it's almost expected. The Broncos have won 17 consecutive one-score games and quarterback Bo Nix has 17 career comebacks in just under three seasons.\n\n\r\nThe Raiders are looking for some kind of spark to reverse their tailspin. Las Vegas opened the season 3-0, but has since gone 2-8.\n\n\r\nBut it's not about this season anyway. There are young players scattered throughout the roster and Mendoza's development will be the team's dominating storyline as the season plays out.\n\n\r\nNow, for the first time, he's about to play the same opponent for the second time in a season.\n\n\r\n\u201cThere\u2019s a lot that we learned in the first matchup against Denver,\u201d Mendoza said. \"It\u2019s a very high-blitz defense and they have a great defense overall. So there\u2019s going to be a lot of points of emphasis this week, and really looking forward to the opportunity to play them again. ... It should be a great challenge.\u201d\n\n\r\nNeed to know\r\nDenver (10-3) at Las Vegas (5-8)\n\n\r\nWhen/where to watch: Sunday, 4:25 p.m. EST, CBS.\n\n\r\nLatest odds: Broncos by 6 1/2.\n\n\r\nAgainst the spread: Broncos 9-4; Raiders 7-6.\n\n\r\nLast game: Broncos beat Panthers 26-21; Raiders lost to Chargers 41-18.\n\n\r\nLast meeting: Broncos beat Raiders 38-24 on Nov. 22 in Denver.\n\n\r\nSeries record: Raiders lead 72-58-2.\n\n\r\nMatchup to watch\r\nMendoza vs. Broncos pass rush. Denver has created pressures on 40.8% of opposing dropbacks, according to NFL Next Gen Stats. Mendoza has had success against pressure, completing 52.2% of his throws with a 7.3-yard-per-pass average. But he also has been sacked on 30.6% of pressures that would be the second highest if Mendoza had enough attempts to qualify.\n\n\r\nStats and stuff\r\n\u2014 Nix last week surpassed Matt Ryan (16) for the most game-winning drives by a quarterback in his first four seasons since the 1970 AFL-NFL merger. Nix is two wins shy of Russell Wilson\u2019s record of 36 regular-season wins by a QB in his first three NFL seasons.\n\n\r\n\u2014 Broncos K Wil Lutz\u2019s 39-yard field goal as time expired to beat the Jets last week marked his 24th career game-winning field goal. That\u2019s the most in the league since Lutz entered the NFL in 2016. Next up is Chris Boswell with 15. Lutz also has converted 126 consecutive PATs, an NFL high since 2015, when the extra point was moved back.\n\n\r\n\u2014 Denver's Ja\u2019Quan McMillian has 21 career tackles for loss, the second-most by a cornerback in team history, trailing only Chris Harris Jr.\u2019s 23.\n\n\r\n\u2014 Broncos ILB Alex Singleton leads the league with 149 tackles. He's coming off his 34th game with double-digit tackles since joining the Broncos in 2022, the third-most double-digit tackle games in the NFL in that span behind Roquan Smith (37) and Zaire Franklin (35).\n\n\r\n\u2014 Mendoza is the first quarterback to have been sacked at least five times in each of his first four starts since the merger. Opposing defenses have sacked him 22 times, tied for fifth highest through four first starts since the merger.\n\n\r\n\u2014 Three rookies \u2014 Hezekiah Masses (three), Treydan Stukes (two) and Jermod McCoy (one) \u2014 have interceptions for the first time in Raiders history. Their six INTs are second most for rookies to Miami's eight.\n\n\r\n\u2014 The Raiders' defense is 30th or worse in points allowed (29.3 per game), total yards (376.5) and rushing (140.8). The pass defense is 28th in giving up a 235.8-yard average.\n\n\r\n------\n\n\r\nAP Pro Football Writer Arnie Stapleton in Englewood, Colorado, contributed to this report.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NFL coverage here"
     },
     {
       "story_id": "50813090",
