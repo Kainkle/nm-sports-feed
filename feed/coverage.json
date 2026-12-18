@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T04:17:49.890160+00:00",
+  "generated_utc": "2026-12-18T04:27:52.562425+00:00",
   "window_days": 2,
   "total_events": 173,
   "competitions": [
@@ -221,7 +221,7 @@
       "status_coverage_pct": 100,
       "both_logos": 34,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 0
     },
     {
       "competition": "ncaaf",
@@ -266,7 +266,7 @@
       "status_coverage_pct": 100,
       "both_logos": 3,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 0
     },
     {
       "competition": "nhl",
@@ -422,7 +422,33 @@
       "live_now": 0
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "source": "motogp",
+      "date": "2026-12-15",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-16",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-17",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-18",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-19",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    }
+  ],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
