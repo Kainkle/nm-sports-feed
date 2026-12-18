@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18T02:42:48.165663+00:00",
+  "generated_utc": "2026-12-18T02:45:26.289991+00:00",
   "window_days": 2,
   "total_events": 173,
   "competitions": [
@@ -422,33 +422,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "motogp",
-      "date": "2026-12-15",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-16",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-17",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-18",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-19",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
