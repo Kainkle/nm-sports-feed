@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T20:39:33.934891+00:00",
+  "generated_utc": "2026-12-19T20:49:43.800277+00:00",
   "events": [
     {
       "event_id": "espn:basketball:401910117",
@@ -4089,7 +4089,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-19T17:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2633",
         "name": "Tennessee Volunteers",
@@ -4119,9 +4119,9 @@
         "color": "231f20"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Neyland Stadium",
-      "detail": "1:04 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4465,9 +4465,9 @@
         "color": "000000"
       },
       "source": "espn:rugby/270557",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Dexcom Stadium",
-      "detail": "HT",
+      "detail": "1'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4509,7 +4509,7 @@
       "source": "espn:soccer/esp.1",
       "source_status": "in/First Half",
       "venue": "Spotify Camp Nou",
-      "detail": "34'",
+      "detail": "44'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4523,7 +4523,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-19T20:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:22",
         "name": "Edmonton Oilers",
@@ -4553,7 +4553,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Rogers Place",
       "detail": "",
       "game_number": 1,
@@ -4569,7 +4569,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-19T20:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:251",
         "name": "Texas Longhorns",
@@ -4600,9 +4600,9 @@
         "color": "0033a0"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "DKR-Texas Memorial Stadium",
-      "detail": "Sat, December 19th at 3:30 PM EST",
+      "detail": "9:55 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4616,7 +4616,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-19T20:45Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:154",
         "name": "Wake Forest Demon Deacons",
@@ -4646,9 +4646,9 @@
         "color": "eaaa00"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "First Horizon Coliseum",
-      "detail": "Sat, December 19th at 3:45 PM EST",
+      "detail": "19:01 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9357,7 +9357,21 @@
       "source": "ESPN",
       "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
       "stream_url": "",
-      "body": "Oklahoma City Thunder guard Ajay Mitchell will miss the rest of the season after tearing the ACL and MCL in his left knee, the team announced Saturday.\n\nMitchell suffered the injury when his knee buckled on a drive during the second quarter of the injury-ravaged Thunder's 121-109 loss to the Charlotte Hornets on Friday night. He will undergo surgery, which has yet to be scheduled.\n\nIt's the fourth significant injury to one of Oklahoma City's key players this season. Power forward/center Chet Holmgren (patellar tendon tear), forward Jalen Williams (fibula fracture/ankle ligament damage) and guard Cason Wallace (torn labrum) have all been sidelined since Oct. 26. Holmgren is ramping up to return within the upcoming weeks, but Williams and Wallace are out indefinitely.\n\nAfter the early-season loss of three starters, Mitchell's role changed from sixth man to the No. 2 offensive option in the starting lineup behind back-to-back MVP Shai Gilgeous-Alexander. Mitchell, 24, a second-round pick in his third season, ranks second on the team in scoring (17.2 points per game) and assists (4.0).\n\nOklahoma City, which led the NBA in wins each of the last three seasons and won the 2024-25 championship, is tied for ninth in the Western Conference standings with a 14-13 record. The Thunder are 10-13 since opening the season with four consecutive wins."
+      "body": "Oklahoma City Thunder guard Ajay Mitchell will miss the rest of the season after tearing the ACL and MCL in his left knee, the team announced Saturday.\n\nMitchell suffered the injury when his knee buckled on a drive during the second quarter of the injury-ravaged Thunder's 121-109 loss to the Charlotte Hornets on Friday night. He will undergo surgery, which has yet to be scheduled.\n\nIt's the fourth significant injury to one of Oklahoma City's key players this season. Power forward/center Chet Holmgren (patellar tendon tear), forward Jalen Williams (fibula fracture/ankle ligament damage) and guard Cason Wallace (torn labrum) have all been sidelined since Oct. 26. Holmgren is ramping up to return within the upcoming weeks, but Williams and Wallace are out indefinitely.\n\nAfter the early-season loss of three starters, Mitchell's role changed from sixth man to the No. 2 offensive option in the starting lineup behind back-to-back MVP Shai Gilgeous-Alexander. Mitchell, 24, a second-round pick in his third season, ranks second on the team in scoring (17.2 points per game) and assists (4.0).\n\nMitchell has a team option for $2.8 million next season before he's set to become an unrestricted free agent in the summer of 2028.\n\nOklahoma City, which led the NBA in wins each of the last three seasons and won the 2024-25 championship, is tied for ninth in the Western Conference standings with a 14-13 record. The Thunder are 10-13 since opening the season with four consecutive wins."
+    },
+    {
+      "story_id": "50829342",
+      "headline": "Thomas M\u00fcller says some MLS players 'wouldn't play here' if they worked harder",
+      "summary": "Thomas M\u00fcller has once again criticized aspects of MLS, saying there are a number of players in the league who would be playing elsewhere if they worked harder.",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762051_1296x729_16-9.jpg",
+      "published_utc": "2026-12-19T20:29:50Z",
+      "competition_id": "usa.1",
+      "competition_name": "MLS",
+      "byline": "ESPN",
+      "source": "ESPN",
+      "link": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
+      "stream_url": "",
+      "body": "Thomas M\u00fcller has again criticized aspects of MLS, saying there are a some players in the league who would be playing elsewhere if they worked harder.\n\nM\u00fcller's comments came moments after he lifted the MLS Cup trophy following the Vancouver Whitecaps' 1-0 win over the New England Revolution in the final at BC Place.\n\nThe Whitecaps have now been to two MLS Cup finals in two years after M\u00fcller's arrival in the summer of 2025. And the former Germany and Bayern Munich star said it was his team's work rate that set it apart from the rest of the league.\n\n\"Even our main guys, DPs [designated players], work rate first,\" Muller told Apple TV. \"I don't want to say that this is the root of the game, it's nice to watch these players that can really do something special, we should keep that in our game, it shouldn't be only work, work, work, running, running, running.\n\n\"But if you want to be successful, you need to add this to your skillset.\"\n\nThe 37-year-old then prefaced his next remarks by acknowledging that he \"may get problems again with the MLS fanbase if I say what I think.\"\n\nHe continued: \"There are many players in this league, it's not motivation, but if they would have this awareness and this work rate they wouldn't play here in this moment.\n\n\"I think the league will develop in the next years but there are players in this league that you say 'wow incredible touch, incredible technique,' but they let opponents run in their back and they just don't care. And if they want to have a little bit better competition here in North America, these guys have to step up.\n\n\"And that's our big advantage, that's why we do it back to back.\"\n\nM\u00fcller previously made headlines in November when saying of MLS, \"there is no relegation. There is no big pressure.\"\n\nHowever he sought to clarify those remarks when speaking with ESPN ahead of Friday's MLS Cup final, saying that that the league's lack of promotion and relegation was not the main issue but that he believes there needs to be more \"consequences\" for failure.\n\n\"What I would like to have is that every game would matter,\" he said. \"That you can feel this for every team that there is benefit for the winner and there are maybe consequences for the loser.\n\n\"There are teams that are not making playoffs, and they know it already five games ahead of the postseason, they just prepare already for the next season.\"\n\nVancouver's first MLS Cup title was the 36th trophy M\u00fcller has won in his illustrious career. He also joins Lionel Messi, Sergio Busquets and Rodrigo De Paul as the only players to win both an MLS Cup and FIFA World Cup.\n\n\"I never won a first title for a club, for a whole city. It's just amazing to be part of this journey with this group of young players,\" he said. \"After losing last year in the final, which was very tough for us, to bring something special for this city is amazing.\""
     },
     {
       "story_id": "50829692",
@@ -9444,20 +9458,6 @@
       "body": "If you want to be nice, you could say the American League West mostly comprises teams in transition. The Los Angeles Angels are in the process of being sold, the Athletics are preparing for a move to Las Vegas (we think), and the Houston Astros appear to be pivoting after a decade-long dynasty.\n\nYou could say all that -- if you wanted to be nice.\n\nOr you could be blunt, as one high-ranking front office staffer was earlier this week: \"That division stinks,\" he said.\n\nHis is a stance supported by data. No team finished above .500 in 2026, the first time in MLB history that a division winner failed to surpass that low benchmark. Every AL West club compiled a negative run differential, and their collective run differential was minus-471, which sort of makes the division the Shohei Ohtani of terrible.\n\nIt goes without saying that all AL West teams are in need of improvement, but in the month of transaction opportunity before the lockout began, the division was largely inactive in roster signings and trades except for the Seattle Mariners. The Astros replaced their manager and general manager. The Angels allowed the contract of their interim general manager to expire, and sometime between now and the end of the universe, they are expected to find a replacement. The A's hired Cam Castro as their new general manager and Taylor Smith as head of baseball operations. The Texas Rangers talked about big stuff, again, but did little.\n\nSo maybe we should be grading the AL West on a curve. Either way, let's dive into the state of the division.\n\nWhich team is the class of the division right now, and why?\nFor the record, the Astros won the division last season, and the Rangers finished second. But the general perception of the Mariners remains intact despite their miserable 2026 showing following their 2025 postseason run: They are a team of much promise, with pitching talent in the big leagues and more of it on the rise. Kade Anderson, who made his debut late in the season, is a top-20 prospect, as is Ryan Sloan, who reached Double-A.\n\nThere were a lot of reasons for the team's regression this past season, but the heart of the problem was the performance of the Mariners' two biggest (and highest-paid) star position players. Cal Raleigh and Julio Rodriguez combined for 14.8 fWAR in 2025 but mustered just 4.5 in 2026. Bryan Woo, the staff ace, dominated in 2025 but struggled in road games this past season, posting a 5.22 ERA; opponents hit about 100 points higher in batting average against him away from T-Mobile Park. It's a reasonable expectation that all three could play better the next time around.\n\nAnd they'll have help. The Mariners have been the division's most aggressive team this winter -- again, it's a low bar given the inactivity -- trading for third baseman Maikel Garcia, a high-end defender who reaches base consistently. Assuming they don't re-sign free agent Randy Arozarena after the lockout ends, they will miss the veteran's production.\n\nA big X factor is whether the staff overhaul helps foster growth among the Mariners' young players. New manager Jason Kanzler is known as a great hitting guy, and new bench coach Tanner Swanson has been among the foremost catching evaluators. They have pitching weapons including Woo and Logan Gilbert with a home park that should boost mound performance, yet somehow the Mariners finished 19th in pitching staff ERA.\n\nWhich team is on the rise after the first wave of free agency?\nHere's the extensive list of free agents signed to big league deals by AL West teams:\n\nAngels: Zip. Zero. Nada.\n\nMariners: Zip. Zero. Nada.\n\nAstros: Zip. Zero. Nada.\n\nA's: Isiah Kiner-Falefa, one year, $6 million.\n\nRangers: They were the big spenders of the AL West on the free agent market, landing Shota Imanaga on a three-year, $51 million contract, outfielder Cedric Mullins on a one-year, $3.75 million deal and Luke Raley for one year at $3.25 million.\n\nImanaga would seem to be a really good fit for the pitcher's park in Arlington, and he'll give the team rotation protection in the event that Jacob deGrom and/or Nathan Eovaldi get hurt.\n\nWhat was the best move of the winter in the division so far?\nWhat, are we kidding with this question?\n\nIf Garcia bounces back to his offensive performance of 2025, that trade will look great for the Mariners. But let's be real about this: If his former team, the Kansas City Royals, believed he would hit like that again, they probably wouldn't have made the trade. Imanaga could turn out to be a nice signing for Texas.\n\nBut maybe the most impactful transaction of the winter will occur when the Angels' sale from Arte Moreno to Stan Kroenke is approved by the other owners. The Angels have been a dormant, underperforming franchise for most of the past two decades, and with Kroenke seeking a new ballpark, there is hope on the horizon. But success might still be years away.\n\nWhich team has the most work to do whenever baseball returns?\nYou could make a case that every team in this division has a long way to go, but let's pick on the Astros for a moment. They continue to reside in a post-dynasty purgatory and need to find their way to whatever's next, whether that is reconstructing the roster to contend -- which would require owner Jim Crane to spend a lot of money and give up resources -- or embracing a full rebuild. Crane needs to either pay shortstop Jeremy Pena or trade him; the same is true with starter Hunter Brown. The Astros have to decide how to handle Jose Altuve, the future Hall of Famer whose production has steadily declined from a 161 OPS+ in 2022 to 97 this past season. They have to decide whether they'll rely on the notion of a comeback from Carlos Correa, who didn't play after May 4, or if they need to plan for what's next. And the farm system is generally regarded as one of the worst in the majors.\n\nAs new general manager Randy Flores takes over, his to-do list is very, very long.\n\nWho is your way-too-early division MVP for 2027?\n\nLet's go with the reigning MVP, Yordan Alvarez, who is in the conversation of best pure hitter in the game. He's 29 years old and coming off a season in which he was the only player in MLB to post an OPS over 1.000; the next closest was nearly 100 points lower, with Pete Crow-Armstrong at .943. Only three players hit more homers than Alvarez's 42, and he paired that with 179 hits and 109 walks; no player drew more free passes.\n\nWhat are your way-too-early 2027 AL West standings?\n1. Mariners. A lot on the line for this organization in 2027.\n\n2. Rangers. There might not be a team more at the mercy of injury risk than Texas.\n\n3. Astros. Crane has told agents and players he is reluctant to sign anyone to more than a six-year deal. It's a strategy that'll seem different if there's a salary cap.\n\n4. A's. They need lots of pitching -- and a big-league park.\n\n5. Angels. Talk about a growth opportunity for the next general manager. That hire will get to work (largely) with a blank slate for an owner who operates with big dreams."
     },
     {
-      "story_id": "50825054",
-      "headline": "M\u00fcller celebrates 36th career title with Vancouver's MLS Cup",
-      "summary": "Vancouver Whitecaps star Thomas M\u00fcller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761875_1296x729_16-9.jpg",
-      "published_utc": "2026-12-19T08:47:00Z",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "byline": "Jeff Carlisle",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup",
-      "stream_url": "",
-      "body": "VANCOUVER, British Columbia -- Thomas M\u00fcller celebrated the 36th trophy he's won in his illustrious career following the Vancouver Whitecaps 1-0 victory over the New England Revolution in Friday's MLS Cup final.\n\nBut M\u00fcller noted that this trophy had a unique aspect to it.\n\n\"I never won a first title for a club, for a whole city. It's just amazing to be part of this journey with this group of young players,\" he told Apple TV after the match. \"After losing last year in the final, which was very tough for us, to bring something special for this city is amazing.\"\n\nThe Whitecaps created more of the game's best chances, but found New England goalkeeper Matt Turner in inspired form. But Vancouver finally found a breakthrough in the 63rd minute when Math\u00edas Laborda side-footed home a centering feed from fellow substitute Emmanuel Sabbi.\n\nM\u00fcller has long known what it takes to win trophies, given his prolific spell with Bayern Munich. He now joins Lionel Messi, Sergio Busquets and Rodrigo De Paul as the only players to win both an MLS Cup and FIFA World Cup.\n\nBut the Germany legend said he has an immense amount of admiration for the team Vancouver has put together.\n\n\"I'm very happy for the group, for myself for sure as a player, but also to see the boys winning, to see them growing for the city, for the people, for all this noise and whatever,\" he said.\n\n\"It's just a good feeling and I hope it helps a bit to keep the sport in the city. We will see and the rest is history. And now, we have another big piece of history after the 70s and we have a new group of champions here. It's just nice.\"\n\nLaborda proved to be an unlikely hero in Friday's match. He had to be substituted in at the 41st minute when starting right back \u00c9dier Ocampo exited the match with what looked to be a concussion.\n\nWith Vancouver struggling to find a way past Turner, the Uruguayan popped up at the perfect time to score the game's only goal.\n\n\"I was just was there in the box. I don't even remember too much. I saw Sabbi passing the ball inside and that's it.\"\n\nLaborda added he yelled at teammate Oliver Larraz to leave the ball for him, \"but don't know if he heard me. He just passed [by], the ball was there and I pushed it.\"\n\nThe postseason has been tough on Laborda, as he's seen his playing time decrease. But the defender would only reference the positive aspects of the playoff run, which included a goal line clearance in Game 2 of the first round against Real Salt Lake.\n\n\"The whole team is amazing. We have great teammates. Everyone is ready to play, so it's just about competition and it's good for the player too, help us to grow up. So yeah, it's been an amazing year.\"\n\nLaborda added that the title meant a lot to him, as he's been with the club four years. He saluted the support of the fans for helping push the team over the line.\n\n\"The whole city, you guys, the people here who came every game to support us, make me feel like I'm a part of everything,\" he said. \"I feel like a Vancouver[ite]. So yeah, it's been amazing.\"\n\nA crowd of over 54,000 took in the match, and created an incredible atmosphere throughout the match.\n\n\"Amazing. Amazing. I'm so happy for everyone here, for all the people to come to cheer us, support us, and I hope Vancouver stays because the people deserve it,\" said Laborda."
-    },
-    {
       "story_id": "50817219",
       "headline": "Maresca confident Man City's appeal won't affect January signings",
       "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
@@ -9526,6 +9526,20 @@
       "link": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
       "stream_url": "",
       "body": "The Denver Nuggets' newly acquired trio of veterans -- Rui Hachimura, Derrick Jones Jr. and Kris Dunn -- are set to make their debuts for the team against a Los Angeles Lakers squad that will be missing Luka Doncic.\n\nAll three of the veterans were acquired in a deal that sent longtime starter Aaron Gordon to the LA Clippers on Wednesday night. The Nuggets confirmed that the players cleared their physicals and that they will suit up for the game in Denver at 9 p.m. ET.\n\nThe Lakers, on the second night of a back-to-back after a win over the Timberwolves on Friday, ruled Doncic out with a right knee contusion. The injury sidelined Doncic for two games earlier this month before he returned for a pair of wins over Minnesota on Dec. 16 and 18.\n\nThe Nuggets, 4-6 over their past 10 games and outside the top six in the Western Conference standings, are hoping the added depth will breathe new life into their season.\n\nHachimura, who will be facing his former team in the Lakers on Saturday, said he's been studying how Gordon played in Denver with the hope of fulfilling that role.\n\n\"You guys love AG here. I know AG a little bit,\" Hachimura told local media before Saturday night's game. \"His role, how he's kind of powerful, how he's in the dunker, he's shooting good.\"\n\nThe Clippers, meanwhile, said that Gordon was still going through testing Friday but that the expectation is he will make his LA debut Sunday vs. the Indiana Pacers."
+    },
+    {
+      "story_id": "50825054",
+      "headline": "M\u00fcller celebrates 36th career title with Vancouver's MLS Cup",
+      "summary": "Vancouver Whitecaps star Thomas M\u00fcller said the MLS Cup title the Canadian team lifted Friday holds a unique value alongside his 36 other career trophies because it's the 'first one for a whole city.",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761875_1296x729_16-9.jpg",
+      "published_utc": "2026-12-19T08:47:00Z",
+      "competition_id": "usa.1",
+      "competition_name": "MLS",
+      "byline": "Jeff Carlisle",
+      "source": "ESPN",
+      "link": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup",
+      "stream_url": "",
+      "body": "VANCOUVER, British Columbia -- Thomas M\u00fcller celebrated the 36th trophy he's won in his illustrious career following the Vancouver Whitecaps 1-0 victory over the New England Revolution in Friday's MLS Cup final.\n\nBut M\u00fcller noted that this trophy had a unique aspect to it.\n\n\"I never won a first title for a club, for a whole city. It's just amazing to be part of this journey with this group of young players,\" he told Apple TV after the match. \"After losing last year in the final, which was very tough for us, to bring something special for this city is amazing.\"\n\nThe Whitecaps created more of the game's best chances, but found New England goalkeeper Matt Turner in inspired form. But Vancouver finally found a breakthrough in the 63rd minute when Math\u00edas Laborda side-footed home a centering feed from fellow substitute Emmanuel Sabbi.\n\nM\u00fcller has long known what it takes to win trophies, given his prolific spell with Bayern Munich. He now joins Lionel Messi, Sergio Busquets and Rodrigo De Paul as the only players to win both an MLS Cup and FIFA World Cup.\n\nBut the Germany legend said he has an immense amount of admiration for the team Vancouver has put together.\n\n\"I'm very happy for the group, for myself for sure as a player, but also to see the boys winning, to see them growing for the city, for the people, for all this noise and whatever,\" he said.\n\n\"It's just a good feeling and I hope it helps a bit to keep the sport in the city. We will see and the rest is history. And now, we have another big piece of history after the 70s and we have a new group of champions here. It's just nice.\"\n\nLaborda proved to be an unlikely hero in Friday's match. He had to be substituted in at the 41st minute when starting right back \u00c9dier Ocampo exited the match with what looked to be a concussion.\n\nWith Vancouver struggling to find a way past Turner, the Uruguayan popped up at the perfect time to score the game's only goal.\n\n\"I was just was there in the box. I don't even remember too much. I saw Sabbi passing the ball inside and that's it.\"\n\nLaborda added he yelled at teammate Oliver Larraz to leave the ball for him, \"but don't know if he heard me. He just passed [by], the ball was there and I pushed it.\"\n\nThe postseason has been tough on Laborda, as he's seen his playing time decrease. But the defender would only reference the positive aspects of the playoff run, which included a goal line clearance in Game 2 of the first round against Real Salt Lake.\n\n\"The whole team is amazing. We have great teammates. Everyone is ready to play, so it's just about competition and it's good for the player too, help us to grow up. So yeah, it's been an amazing year.\"\n\nLaborda added that the title meant a lot to him, as he's been with the club four years. He saluted the support of the fans for helping push the team over the line.\n\n\"The whole city, you guys, the people here who came every game to support us, make me feel like I'm a part of everything,\" he said. \"I feel like a Vancouver[ite]. So yeah, it's been amazing.\"\n\nA crowd of over 54,000 took in the match, and created an incredible atmosphere throughout the match.\n\n\"Amazing. Amazing. I'm so happy for everyone here, for all the people to come to cheer us, support us, and I hope Vancouver stays because the people deserve it,\" said Laborda."
     },
     {
       "story_id": "50829336",
@@ -9610,20 +9624,6 @@
       "link": "https://www.espn.com/mlb/story/_/id/50809736/al-central-guardians-tigers-royals-twins-white-sox",
       "stream_url": "",
       "body": "We don't know what things will look like when the CBA negotiations conclude. We don't know if MLB's economic landscape will look similar to what we're used to, or if an NFL-style model will emerge or something in the middle.\n\nPerhaps, there is no long-term outlook among the six divisions that hinges on these talks as much as the American League Central.\n\nTo an extent, one of the things that has kept the division interesting is the more or less equal footing the five markets have had under the existing structure. It hasn't been equal, but the markets are close enough to make any competitive-balance claims ring false. It's hard to imagine what the division might look like if it suddenly had the same platform as the others. Better? Different at all? We'll see.\n\nFor now, it's a division in which all the teams can be seen as improving, though the rates of that improvement vary. The collective improvement bleeds into my forecasts, where I no longer see this as baseball's weakest division, not even the weakest in the AL. (Sorry, AL West fans).\n\nBut it is a close division, from top to bottom, one in which every team has a path to first place and multiple paths to a wild-card spot. That makes the completed offseason moves intriguing, but perhaps less interesting than the avalanche of transactions when baseball returns to business as usual.\n\nWhich team is the class of the division right now and why?\n\nNo team in the division is elite -- yet -- but the Cleveland Guardians remain the class of an improving group.\n\nThey have excellent roster balance among hitters, starters and relievers. Also in terms of age: Cleveland remains a very young team, but many of its core players are moving toward their peak seasons. They have one of the game's best managers in Stephen Vogt.\n\nThe Guardians are not a complete team, but they're the most complete of the five teams in the Central.\n\nWhich team is on the rise after the first wave of free agency?\n\nThe Minnesota Twins have been the most active and probably done the most to nudge their baseline in the right direction. The Detroit Tigers have been the quietest, but have a good argument for growing from within. The Chicago White Sox are trying to build on their 2026 leap, but I'm not sure I love what they've done. Still, their young foundation is strong and getting stronger.\n\nOne thing you can say about this division that hasn't always been the case: All five teams are trying.\n\nWhat was the best move of the winter in the division so far?\n\nThe Twins re-upping with Ryan Jeffers.\n\nThis was not so much a Twins move because it was a mutual decision, but it was huge. It justified Minnesota's approach since that transaction because his return meant the Twins didn't have to address what would have become a huge roster hole.\n\nWhich team has the most work to do whenever baseball returns?\n\nThe Kansas City Royals.\n\nThe Royals have been operating as a team that wants to win in 2027, and good for them. They should have money to spend. If they can spread that money around to boost the 10-to-26 spots on the roster, there is enough upside above in Bobby Witt Jr. and Carter Jensen that it could shift things toward .500 or better.\n\nWhich, in the 2027 American League, should once again mean some kind of wild-card contention.\n\nWho is your way-too-early 2027 division MVP?\n\nWitt had a down year at the plate in 2026 and still finished third in AL MVP balloting.\n\nHe probably will be the preseason favorite for this imagined award for a few years, assuming he remains in Kansas City.\n\nWhat are your way-too-early 2027 division standings?\n\nHere's the order, with a baseline projection for games behind:\n\n1. Guardians\n\n2. Tigers (3.4)\n\n3. Twins (8.3)\n\n4. White Sox (12.4)\n\n5. Royals (15.7)"
-    },
-    {
-      "story_id": "50824869",
-      "headline": "'Amazing' Matt Turner can't save New England from latest MLS Cup heartbreak",
-      "summary": "New England Revolution coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to Vancouver in the MLS Cup final.",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761872_1296x729_16-9.jpg",
-      "published_utc": "2026-12-19T06:31:45Z",
-      "competition_id": "usa.1",
-      "competition_name": "MLS",
-      "byline": "Lizzy Becherano",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver",
-      "stream_url": "",
-      "body": "VANCOUVER, British Columbia -- New England Revolution head coach Marko Mitrovic hailed goalkeeper Matt Turner for keeping his team in the game despite a 1-0 loss to the Vancouver Whitecaps in Friday's MLS Cup final.\n\nThe United States international made six saves in the first 45 minutes of the game, the most in the first half of an MLS Cup final since the Seattle Sounders' Stefan Frei also had six in 2017.\n\nHe went on to make a total of nine saves throughout the match, the second most in MLS Cup final history behind Tony Meola (10) in 2000 for the Kansas City Wizards.\n\n\"Matt was amazing,\" Mitrovic told reporters after the game. \"He kept us in the game in the first half, and this was not the only game where Matt had a great performance. Every time that we as a team could not find a rhythm, Matt found a way to help us.\n\n\"Matt had an amazing season, today's performance was just a reflection of that.\"\n\nTurner made a one-handed diving save from Thomas M\u00fcller in the 26th minute to keep the game scoreless. He made another critical save on Tristan Blackmon's point-blank header off a corner in first-half stoppage time.\n\nIt wasn't until the 62nd minute that he was finally beaten when Math\u00edas Laborda finished from close range to hand Vancouver its first MLS Cup title.\n\nDespite Vancouver's dominance, Whitecaps head coach Jesper S\u00f8rensen acknowledged Turner's impact on the game.\n\n\"It was only in the end where we were a little bit nervous because we only had the 1-0 lead. Their goalie had an amazing game and kept us away from getting early on the scoreboard,\" S\u00f8rensen said.\n\nIt has been a bounce back season for Turner, who entered Friday's final with 18.3 goals prevented in the MLS regular season and playoffs, per ESPN Global Research, the highest ratio of any goalkeeper in the league by a wide margin.\n\nThe 32-year-old spent three seasons in Europe, including a spell with Premier League giants Arsenal, but struggled for minutes before returning for a second spell in New England in the summer of 2025.\n\nTurner told ESPN earlier this week that he went into the Revolution's first MLS Cup final since 2014 with a chip on his shoulder amid disappointment at not being selected as the starting goalkeeper for the U.S. at the 2026 World Cup.\n\nFormer head coach Mauricio Pochettino chose to start Matt Freese for four matches, only playing Turner in the final group game against T\u00fcrkiye after the U.S. had already sealed its progress to the knockout phase.\n\n\"For myself, 100%. I'm almost more comfortable in this position,\" Turner told ESPN on Wednesday. \"When I was an underdog, going into the 2022 World Cup and, you know, nobody counted on me being anything. And I was able to be something.\"\n\nFriday's loss means the Revolution remain without an MLS Cup title, having now lost all six finals it has appeared in.\n\n\"Obviously right now everything is negative and sad,\" New England captain Carles Gil said.\n\n\"For sure in some days we think about the season and for sure we remember some good moments, but we wanted the cup. So, yeah, difficult moment for us.\""
     },
     {
       "story_id": "50779589",
