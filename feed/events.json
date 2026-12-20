@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T15:49:16.283567+00:00",
+  "generated_utc": "2026-12-20T15:59:26.314531+00:00",
   "events": [
     {
       "event_id": "nhl:2026020551",
@@ -4677,7 +4677,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-20T13:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:16",
         "name": "Chicago Blackhawks",
@@ -4707,7 +4707,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "PSD Bank Dome",
       "detail": "",
       "game_number": 1,
@@ -4766,7 +4766,7 @@
       "competition_id": "eng.1",
       "competition_name": "Premier League",
       "start_utc": "2026-12-20T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:331",
         "name": "Brighton & Hove Albion",
@@ -4794,9 +4794,9 @@
         "color": "0000fa"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "American Express Stadium",
-      "detail": "89'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4839,7 +4839,7 @@
       "source": "espn:soccer/eng.1",
       "source_status": "in/Second Half",
       "venue": "The City Ground",
-      "detail": "84'",
+      "detail": "90'+4'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4853,7 +4853,7 @@
       "competition_id": "eng.1",
       "competition_name": "Premier League",
       "start_utc": "2026-12-20T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:366",
         "name": "Sunderland",
@@ -4880,9 +4880,9 @@
         "color": "0202fb"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Stadium of Light",
-      "detail": "88'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4896,7 +4896,7 @@
       "competition_id": "ita.1",
       "competition_name": "Serie A",
       "start_utc": "2026-12-20T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:239",
         "name": "Torino",
@@ -4922,9 +4922,9 @@
         "color": "282846"
       },
       "source": "espn:soccer/ita.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Stadio Olimpico Grande Torino",
-      "detail": "88'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4938,7 +4938,7 @@
       "competition_id": "ita.1",
       "competition_name": "Serie A",
       "start_utc": "2026-12-20T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:17530",
         "name": "Venezia",
@@ -4964,9 +4964,9 @@
         "color": "C8142F"
       },
       "source": "espn:soccer/ita.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Stadio Pier Luigi Penzo",
-      "detail": "90'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5010,7 +5010,7 @@
       "source": "espn:soccer/ger.1",
       "source_status": "in/Second Half",
       "venue": "Europa-Park Stadion",
-      "detail": "58'",
+      "detail": "69'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5053,7 +5053,7 @@
       "source": "espn:soccer/esp.1",
       "source_status": "in/First Half",
       "venue": "Balaidos",
-      "detail": "33'",
+      "detail": "43'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9725,14 +9725,28 @@
       "headline": "Premier League live updates: Can Arsenal send Man United to foot of the table?",
       "summary": "It's a big Sunday in the Premier League as defending champions Arsenal welcome struggling Manchester United to the Emirates. Join ESPN for live updates.",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762334_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T15:32:36Z",
+      "published_utc": "2026-12-20T15:50:32Z",
       "competition_id": "eng.1",
       "competition_name": "Premier League",
       "byline": "ESPN",
       "source": "ESPN",
       "link": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
       "stream_url": "",
-      "body": "It's a big Sunday in the Premier League as defending champions Arsenal welcome struggling Manchester United to the Emirates.\n\nMikel Arteta's Gunners are aiming to reestablish their six-point lead at the top of the table, while Mauricio Pochettino's Red Devils might well find themselves bottom of the league by the end of this latest showdown between these two historic rivals.\n\nJoin ESPN for all the updates and analysis."
+      "body": "It's a big Sunday in the Premier League as defending champions Arsenal welcome struggling Manchester United to the Emirates.\n\nMikel Arteta's Gunners are aiming to re-establish their six-point lead at the top of the table, while Mauricio Pochettino's Red Devils might well find themselves bottom of the league by the end of this latest showdown between these two historic rivals.\n\nJoin ESPN for all the updates and analysis."
+    },
+    {
+      "story_id": "50836816",
+      "headline": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762347_576x324_16-9.jpg",
+      "published_utc": "2026-12-20T15:49:32Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "Jim McCormick",
+      "source": "ESPN",
+      "link": "https://www.espn.com/fantasy/basketball/story/_/id/50836816/fantasy-basketball-tips-nba-betting-picks-today",
+      "stream_url": "",
+      "body": "A busy 10-game schedule is on tap for Sunday in the NBA. Let's see how several teams are adapting with key playmakers and creators sidelined.\n\nA few of those teams have already settled on an answer. With Cade Cunningham sidelined, Daniss Jenkins has been running the offense for the Detroit Pistons, averaging 18.3 points on strong shooting splits in nearly 34 minutes per game over the past week.\n\nFor the Memphis Grizzlies, Cam Spencer has somehow been even more statistically impressive than Ty Jerome was during his hot scoring start to the season. With Jerome still out and Cameron Boozer doubtful, Spencer should continue to handle a larger share of the offense against the Phoenix Suns.\n\nMeanwhile, the Oklahoma City Thunder are just beginning their adjustment after Ajay Mitchell tore his ACL and MCL on Friday. Someone will have to take on more ball-handling, whether it's Jared McCain or rookie Bennett Stirtz. Their first test comes against an Atlanta Hawks team with arguably the best group of point-of-attack defenders in the league.\n\nInjuries will always test a team's depth throughout the season and those moments can open up some of the most valuable roles in fantasy. The Toronto Raptors have been hit hard by injuries to Scottie Barnes and Kawhi Leonard. Jamal Shead has already shown what he can do when called upon. He averaged 7.5 assists in 12 starts last season and is up to 14.3 points and 11.0 assists across four starts this season. Collin Murray-Boyles is coming off one of his best games of the season and should have a chance to take on more in Year 2, beginning today against the Houston Rockets.\n\nLet's take a look around the rest of the league with an eye towards fantasy value and betting insights.\n\nFantasy stream team\nPlayers available in at least 50% of leagues.\n\nCollin Murray-Boyles, PF, Raptors (rostered in 17.2% of ESPN leagues)\nMurray-Boyles had eight combined steals and blocks in his last game. No, really. The second-year forward is a breakout waiting to happen and the Raptors have room to give him more time and touches with Scottie Barnes and Kawhi Leonard both out. Pure point guard Jamal Shead is questionable Sunday due to an illness, but is a \"must play\" for assists, if active.\n\nJared McCain, SG/PG, Thunder (37.3%)\nMcCain already has the green light from three, and Mitchell's injury will only give him more minutes to take advantage. The Duke product put up 10 threes over 31 minutes against the Charlotte Hornets on Friday, hitting four on his way to a season-high 23 points. We saw him thrive as a volume shooter off movement when Mitchell went down in last year's playoffs, adding to the confidence in his ability to handle this role.\n\nBrayden Burries, SG, Bucks (23.0%)\nTaking off as a lead guard and fresh from his first start since Nov. 28, Burries is becoming a more important part of the Milwaukee rotation and gameplan. Today's return of Tyler Herro to the lineup limits Burries' scoring appeal, but there is still real upside for playmaking and defensive production with Jaime Jaquez Jr. out and a healthy projected total for today's game.\n\nTari Eason, SF/PF, Rockets (19.7%)\nA true \"glue guy\" willing to fill in wherever needed on both sides of the floor, Eason is among the league leaders in \"hustle stats\" such as deflections and loose balls recovered. That activity shows up in his steals, blocks and rebounds. With such a fun defensive profile, offensive production is almost a bonus.\n\nKingston Flemings, SG/PG, Hawks (20.7%)\nLike Burries, Flemings is a talented rookie combo guard on a roster flush with veteran guards. A key difference here is that CJ McCollum remains out, leaving Flemings to set the table and initiate pick-and-rolls in the half court. Flemings has averaged 8.7 assists over his last three games and now faces a Thunder team that ranks 24th in defensive rating over its last 10. Today's game has a projected 225.5 point total.\n\nJim's best bets for the day\nMikel Brown Jr. OVER 17.5 points (\u2212115)\n\nAnother rookie guard proving he's ready for more work, Brown has a clear runway to grow with the Brooklyn Nets. Over his last five starts, Brown has averaged 22.0 points on 17.0 shots over 31.5 minutes per game, scoring at least 18 in all five. He's becoming a consistent contributor for a Brooklyn team in need of offensive organization.\n\nBrown has attempted nine threes per game over that stretch, which makes this a good matchup against a Washington Wizards defense that has allowed opponents to shoot 40.9% from three over its last 10 games -- the second-highest rate in the league.\n\nStephon Castle OVER 31.5 combined points, rebounds and assists (\u2212112)\n\nCastle is doing more of the playmaking with De'Aaron Fox out. With Fox off the floor, Castle's usage rate rises from 21.9% to 27.3%, and his assist percentage jumps from 24.6% to 34.7%. In seven games without Fox this season, Castle has averaged 20.6 points, 5.1 rebounds and 9.6 assists, including 14 assists against the Cleveland Cavaliers and 10 against the Chicago Bulls.\n\nThe New Orleans Pelicans have ranked 28th in points allowed per possession to pick-and-roll finishers. That's where Castle can pile up assists today, especially when he gets downhill and forces the defense to choose between stopping him and staying with Victor Wembanyama rolling to the rim.\n\nProjections and Injury Reports\nBasketball Power Index by ESPN Analytics. Injury aggregation by Rotowire.com. Odds provided by DraftKings Sportsbook\n\nWashington Wizards at Brooklyn Nets\n\n3 p.m. ET\n\nLine: Wizards +3.5 (-118) | Nets -3.5 (-103)\n\nMoneyline: Wizards +125 | Nets -148\n\nTotal: 224.5 (-105 O, -115 U)\n\nBPI Projection: Nets by 2, straight up 56%, 228.9 total points.\n\nInjury Report:\n\nWizards: Justin Champagnie (OUT); Jamir Watkins (OUT); Anthony Davis (GTD); Tre Johnson (GTD); Tristan Vukcevic (OUT)\n\nNets: Nolan Traore (OUT)\n\nHouston Rockets at Toronto Raptors\n\n3:30 p.m. ET\n\nLine: Rockets -7.5 (-106) | Raptors +7.5 (-114)\n\nMoneyline: Rockets -277 | Raptors +227\n\nTotal: 223.5 (-107 O, -113 U)\n\nBPI Projection: Rockets by 7.7, straight up 73%, 222.0 total points.\n\nInjury Report:\n\nRockets: Steven Adams (OUT)\n\nRaptors: Kawhi Leonard (OUT); Jakob Poeltl (GTD); Jamal Shead (GTD); Jamison Battle (GTD); Kevin McCullar Jr. (GTD); Scottie Barnes (OUT); Trayce Jackson-Davis (OUT)\n\nPhoenix Suns at Memphis Grizzlies\n\n4 p.m. ET\n\nLine: Suns +4.5 (-105) | Grizzlies -4.5 (-115)\n\nMoneyline: Suns +155 | Grizzlies -185\n\nTotal: 221.5 (-115 O, -105 U)\n\nBPI Projection: Grizzlies by 3.7, straight up 61%, 225.3 total points.\n\nInjury Report:\n\nSuns: Mark Williams (OUT); Dillon Brooks (GTD); Luke Kennard (GTD); Collin Gillespie (OUT); Koa Peat (OUT)\n\nGrizzlies: Ty Jerome (OUT); GG Jackson (OUT); Richie Saunders (OUT); Lawson Lovering (GTD); Cameron Boozer (GTD); Karim Lopez (OUT); Quinten Post (OUT)\n\nUtah Jazz at Cleveland Cavaliers\n\n6 p.m. ET\n\nLine: Jazz +7.5 (-109) | Cavaliers -7.5 (-111)\n\nMoneyline: Jazz +234 | Cavaliers -287\n\nTotal: 237.5 (-106 O, -114 U)\n\nBPI Projection: Cavaliers by 5.9, straight up 68%, 237.0 total points.\n\nInjury Report:\n\nJazz: Darryn Peterson (OUT); Josh Green (OUT)\n\nCavaliers: Nae'Qwan Tomlin (OUT)\n\nSacramento Kings at Miami Heat\n\n6 p.m. ET\n\nLine: Kings +13.5 (-105) | Heat -13.5 (-115)\n\nMoneyline: Kings +480 | Heat -660\n\nTotal: 233.5 (-110 O, -110 U)\n\nBPI Projection: Heat by 15.5, straight up 88%, 233.1 total points.\n\nInjury Report:\n\nKings: Ben Simmons (OFS); Keegan Murray (OUT)\n\nHeat: Andrew Wiggins (GTD); Davion Mitchell (GTD)\n\nOklahoma City Thunder at Atlanta Hawks\n\n7 p.m. ET\n\nLine: Thunder -1.5 (-104) | Hawks +1.5 (-116)\n\nMoneyline: Thunder -112 | Hawks -106\n\nTotal: 225.5 (-105 O, -115 U)\n\nBPI Projection: Hawks by 1.8, straight up 56%, 222.1 total points.\n\nInjury Report:\n\nThunder: Chet Holmgren (OUT); Thomas Sorber (OUT); Cason Wallace (OUT); Ajay Mitchell (OFS); Jalen Williams (OFS); Jaylin Williams (GTD); Alex Caruso (OUT)\n\nHawks: Mouhamed Gueye (OUT); Aaron Wiggins (OUT); Asa Newell (OUT); Henri Veesaar (OFS); CJ McCollum (OUT); Jalen Johnson (OUT)\n\nSan Antonio Spurs at New Orleans Pelicans\n\n7 p.m. ET\n\nLine: Spurs -10.5 (-104) | Pelicans +10.5 (-117)\n\nMoneyline: Spurs -404 | Pelicans +318\n\nTotal: 226.5 (-105 O, -115 U)\n\nBPI Projection: Spurs by 14.1, straight up 86%, 229.5 total points.\n\nInjury Report:\n\nSpurs: Jayden Quaintance (OUT); Keldon Johnson (OUT); De'Aaron Fox (OUT); Tobias Harris (OUT)\n\nPelicans: AJ Johnson (GTD); Bryce McGowens (GTD); Trendon Watford (GTD); Bennedict Mathurin (OUT); Karlo Matkovic (OUT)\n\nDetroit Pistons at Boston Celtics\n\n8 p.m. ET\n\nLine: Pistons +7.5 (-110) | Celtics -7.5 (-110)\n\nMoneyline: Pistons +241 | Celtics -296\n\nTotal: 213.5 (-108 O, -112 U)\n\nBPI Projection: Celtics by 7.9, straight up 73%, 211.7 total points.\n\nInjury Report:\n\nPistons: Jalen Duren (GTD); Javonte Green (GTD); Paul Reed (GTD); Cade Cunningham (OUT); Taurean Prince (OUT)\n\nCeltics: Neemias Queta (GTD)\n\nGolden State Warriors at Milwaukee Bucks\n\n8 p.m. ET\n\nLine: Warriors -5.5 (-111) | Bucks +5.5 (-109)\n\nMoneyline: Warriors -204 | Bucks +170\n\nTotal: 232.5 (-108 O, -112 U)\n\nBPI Projection: Warriors by 4.6, straight up 64%, 228.9 total points.\n\nInjury Report:\n\nWarriors: Kristaps Porzingis (OUT); Jimmy Butler III (OUT); Moses Moody (OUT); De'Anthony Melton (GTD); Draymond Green (GTD); Gui Santos (GTD); Stephen Curry (GTD)\n\nBucks: Myles Turner (OUT); Caris LeVert (GTD); Nate Ament (GTD); Jaime Jaquez Jr. (OUT)\n\nIndiana Pacers at LA Clippers\n\n10 p.m. ET\n\nLine: Pacers -4.5 (-104) | Clippers +4.5 (-117)\n\nMoneyline: Pacers -173 | Clippers +145\n\nTotal: 223.5 (-110 O, -110 U)\n\nBPI Projection: Pacers by 3.2, straight up 60%, 225.5 total points.\n\nInjury Report:\n\nPacers: Ben Sheppard (OUT); Tyrese Haliburton (OUT); Quenton Jackson (OUT); Braden Smith (GTD); Johnny Furphy (GTD)\n\nClippers: Jordan Miller (OUT); Brandon Ingram (GTD); Isaiah Jackson (GTD); Yanic Konan Niederhauser (GTD); Aaron Gordon (OUT); Bradley Beal (OUT)"
     },
     {
       "story_id": "50837060",
@@ -9775,20 +9789,6 @@
       "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
       "stream_url": "",
       "body": "Fred Vasseur's shock resignation has left Ferrari looking for a new team principal in time for the 2027 Formula 1 season.\n\nIt comes off the back of a difficult season, one which started with so much promise and yet quickly got mired in underwhelming results and repeated clashes between drivers Lewis Hamilton and Charles Leclerc on and off the track.\n\nDespite that, the new appointment will inherit a team which started F1's latest rules change as Mercedes' closest challenger on track, while struggling to match its rivals in terms of the engine. The promise of major upgrades in 2027 makes next season genuinely difficult to read. As ever, Ferrari simultaneously feels like a team on the cusp of returning to glory and one about to teeter into the land of the perpetually underwhelming. The next appointment will decide which way that see-saw tips.\n\nFerrari has said it will consider \"internal and external\" appointments. Christian Horner was the name on everyone's lips when the news broke, but a name largely unknown among Formula 1's wider fanbase has emerged in the days since as the frontrunner.\n\nHere's a look at who that man is and who his closest rivals are for the job.\n\nMassimo Rivola\n\nJust two days after Vasseur's departure, the famous pink pages of Italy's Gazzetta dello Sport carried the face of Aprilia's MotoGP boss Massimo Rivola under its latest update on Ferrari's next team principal.\n\n\"Ferrari accelerates,\" read the teaser on the front page. \"Elkann to meet Rivola. Meeting already scheduled.\"\n\nRivola might not be a household name outside the world of motorsport, but he is well known at Ferrari following a 10-year stint at the team between 2009 and 2019. In some ways he represents a safe option -- at least safer than Horner -- but it would be a mistake to underestimate the Italian, who has crafted a well-earned reputation as a respected leader since leaving the F1 paddock for MotoGP.\n\nBorn in Faenza, where he started his F1 career with Minardi in 1998, the 55-year-old arrived at the backmarker team in a marketing role off the back of studying economics and commerce at the University of Bologna. He climbed the ranks at Minardi and stayed at the team when it became Toro Rosso in 2005, working alongside current Red Bull team principal Laurent Mekies as well as future world champions Fernando Alonso (at Minardi) and Sebastian Vettel (at Toro Rosso).\n\nIn 2009, he moved to Ferrari in the role of sporting director under current F1 CEO Stefano Domenicali, who was the Scuderia's team principal at the time. It proved to be a challenging period for the Italian team, with missed opportunities to win drivers' titles in 2010 and 2012 with Alonso before the 2014 regulation change led to one of Ferrari's worst seasons since the mid-1990s.\n\n- Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?\n\n- Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed\n\nAt the start of 2016, Rivola left the race team to head up the Ferrari Driver Academy (FDA) and oversaw the rise of Leclerc through the junior formula. His history with the academy will likely make him a popular candidate with Leclerc, who remains the only FDA-backed driver to become a full-time Ferrari F1 driver in the academy's history.\n\nRivola left Maranello on good terms in 2019 to head up Aprilia's MotoGP team, essentially moving to a smaller pond but instantly becoming its biggest fish. Upon his arrival, the Aprilia entry was uncompetitive and unreliable, but under Rivola's watch it was transformed into a fully-fledged factory team, rising from the bottom of the constructors' standings in 2019 to the top by 2026. During that period, Rivola proved a canny operator, working with a modest budget to give freedom to the technical team to steadily build towards race wins.\n\nA move to Ferrari would present a much more complex and high-profile challenge than his current job in MotoGP, but could be the crescendo his career has been building towards.\n\nESPN's verdict: Speaking in the days after Vasseur's departure, CEO Benedetto Vigna said Ferrari is seeking a leader with \"confident humility,\" who is capable of restoring \"harmony\" at Maranello. Rivola is best placed to tick those boxes and, reading between the lines, is the current favourite to be the next team principal. -- Laurence Edmondson\n\nChristian Horner\n\nIt seemed as though every news story, graphic and viral video about Vasseur's resignation on Monday was shortly followed by Horner's name in some capacity. And that's not really surprising: on paper, there's no better candidate. Horner is a divisive figure, no question, but he's also a proven winner: in 20 years at Red Bull, he built a juggernaut of a race team, winning a staggering 124 races as well as eight drivers' and six constructors' championships. Regardless of how you view him, he's one of the greatest team bosses in the sport's history.\n\nWe aren't the only ones who think so. One man who respects Horner enormously is Ferrari chairman John Elkann, who tried to get the Englishman to take the job which eventually went to Vasseur when the company was moving on from Mattia Binotto in late 2022. Horner declined, but it is known he agonised over it for a little while -- the pull of Ferrari is big for anyone who's ever stepped foot inside a Formula 1 paddock. Elkann is a man who has shown his willingness to do whatever it takes to make Ferrari great again, successfully going after Hamilton a few years ago. Clearly, Hamilton's demanding approach ruffled feathers internally this season and turning to Horner might shake the foundations of Ferrari's rank and file to the core.\n\nPrivately, Horner is holding his cards close to his chest and it is difficult to work out his mindset. The timing is curious for him. His sacking in 2025 was brutal, but Horner has enjoyed family life in the meantime, while also increasing his involvement in hobbies such as horse racing. Horner was known at Red Bull for his work ethic, priding himself on being the first at the factory and the last to leave, and anyone serious about getting the best out of Ferrari would surely need to consider spending large chunks of time if not relocating completely to Emilia-Romagna in order to be effective. That's not to rule it out completely, but it seems as though Horner is in a curious position -- genuinely keen to return as he has \"unfinished business,\" to use his own words, but also now appreciating life away from the sport after two decades of flat-out competition at the top level.\n\nThen there's Ferrari's side. We will see how the next few days and weeks unfold on that. Vigna seemed to downplay the likelihood of Horner by saying on Wednesday Ferrari does not need a \"big name\" -- and Horner is the biggest of big names available -- but a footnote is needed there. ESPN understands Horner would not want to answer to CEO Vigna, who oversees all the company's racing entities, and instead report directly up to chairman Elkann. Horner's arrival would directly undermine Vigna's position and authority in the hierarchy, so you therefore have to take any of his comments about the former Red Bull boss with that caveat in mind.\n\nESPN's verdict: Genuinely difficult to read, but impossible to rule out until a decision is made. Horner has the personality and track record Ferrari has to consider. It would be a major statement appointment and a tectonic shift the team has never dealt with internally, but it might be the kind of move Ferrari needs to re-establish itself as a legitimate title-winning entity any time soon. -- Nate Saunders\n\nAntonello Coletta\n\nIt's a name not all Formula 1 fans will be familiar with, but the Italian is arguably the most successful Ferrari racing boss since Jean Todt. Overseeing the company's Hypercar entry in the World Endurance Championship, Antonello Coletta has delivered a title victory and three Le Mans wins in the five years since the project was greenlit in 2021.\n\nHe has worked at Ferrari since 1997, when he joined from Alfa Romeo to head up the Ferrari Challenge series, and has risen to his current title of Global Head of Endurance and Corse Clienti. The role means his responsibilities extend beyond the Hypercar programme to a number of other track-based endeavours within the company, including its XX development programme for Ferrari's most exclusive and wealthy clients.\n\nItalian media reported this year that he has previously turned down the F1 job when approached by Elkann and Vigna, wary of the speed at which the company burns through its team principals. If he did switch departments, it would also leave the company with the headache of filling his role with someone as experienced and competent as Coletta. Another possibility reported this week in Italy is that he could take a supervisory role above the team principal, helping to split some of the responsibilities previously held by Vasseur. Corriere dello Sport's reporting suggests he would be a natural fit alongside Rivola.\n\nESPN's verdict: Coletta is highly respected within the company hierarchy and highly qualified to take the role, but if reports of his reluctance are true, he should not be considered as a direct replacement for Vasseur. In order to take on the role of Ferrari team principal and succeed, the candidate needs to be hungry for success and ready to commit themselves fully. A supervisory position seems more likely, but will largely depend on the person in the team principal role and their willingness to split responsibilities. -- Edmondson\n\nJerome d'Ambrosio\n\nA natural name to put in here given that he is the current Ferrari deputy team principal. A rising star in the Formula 1 paddock, Jerome d'Ambrosio, 40, had a fleeting F1 career, competing for minnows Marussia in 2011 before a one-off race appearance for Lotus at the 2012 Italian Grand Prix, before six seasons in Formula E. But he has impressed with his acumen outside the cockpit. The Belgian started working behind the scenes with Mercedes' F1 team in 2023 as driver development director -- he moved to Ferrari the following season to become Vasseur's number two and head of the Ferrari Driver Academy. He was one of two big-name Mercedes signings -- alongside Loic Serra -- made by Ferrari around the same time as Hamilton.\n\nHis appointment would be a good way to ensure continuity of the Vasseur stewardship and given that Ferrari appears to have been caught flat-footed by the Frenchman's departure, there would be some merit to that appointment. But it seems too early and too big an opportunity for someone without the experience -- while well thought of internally and externally in the paddock, he has only led a race team, briefly, in Formula E. Even if Ferrari was to swerve the Horner option and then cooled on Rivola, Coletta seems like a much better option as a backup in that scenario given his acumen.\n\nESPN's verdict: Almost certainly not the man, but a name to remember for the future. -- Saunders\n\nWhat about Andrea Stella?\n\nThere's one elephant in the room here in the form of McLaren's team principal.\n\nThe Italian helped to revive the British team to championship glory in under two years after taking the job in late 2022. Stella is also a direct link back to Ferrari's glory years, starting with the Italian team in 2000 on the test team before becoming Michael Schumacher's performance engineer in the middle of his run of five straight titles. He continued that job with Schumacher's replacement Kimi Raikkonen, meaning he was directly involved in what remains the last drivers' championship won by a Ferrari driver in 2007. He went on to become Raikkonen and then Alonso's race engineer, moving with the latter to McLaren ahead of 2015.\n\nAt McLaren he has become the model of the engineer-turned-team boss, which has become a bigger and bigger trend in recent years. He's measured in his assessments, forensic in his analysis and almost religious in his devotion to process. His philosophy is that sustained success is the product of sound methodology rather than individual moments of brilliance. On top of that, Stella also represents the perfect middle ground between the two extremes available. He's got an even better sentimental link to Ferrari than Rivola, while also having championship-winning pedigree from elsewhere like Horner.\n\nSo why is he not higher on our list?\n\nFor one thing, there's no indication Stella is interested. At McLaren he has been given almost complete autonomy by CEO Zak Brown to shape the race team in his image and he is revered internally for what he has accomplished in that role. In some ways, Stella has been able to build at Woking exactly what successive Ferrari team bosses have been unable to build at Maranello.\n\nThere were suggestions the imminent arrival of Max Verstappen's former Red Bull race engineer Gianpiero Lambiase as chief racing officer -- now confirmed to be happening on July 1 -- was an indication Stella was on the way out. Brown has strenuously pushed back on even the merest suggestion that Lambiase was replacing Stella. While the appointment of Lambiase is clearly a form of long-term succession planning from Brown, it also frees Stella up from a job he has been doing in tandem with the team principal position since his appointment, arguably strengthening his position at McLaren even tighter with a more over-arching position of authority at the top of the race team.\n\nEven if Ferrari and Stella were aligned in wanting to rekindle their relationship, it's hard to imagine Brown giving up his championship-winning team boss without an almighty contractual fight, making a start at the beginning of 2027 -- the stated aim of Ferrari in this process -- completely impossible.\n\nESPN's verdict: In a different world, he would be the perfect appointment. In fact, it's very modern-day Ferrari that the perfect man left from under their noses to go and win elsewhere. Perhaps this vacancy was a year or two too early and we won't rule it out happening eventually -- but in terms of replacing Vasseur, Stella is a non-starter. -- Saunders"
-    },
-    {
-      "story_id": "50835272",
-      "headline": "In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win",
-      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/ss_20261219_222324947_3799222/ss_20261219_222324947_3799222.jpg",
-      "published_utc": "2026-12-20T12:45:55Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Tim MacMahon",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-      "stream_url": "",
-      "body": "DALLAS -- As Cooper Flagg checked out of the game with 5:05 remaining, the American Airlines Center crowd broke into a mixture of boos and a standing ovation.\n\nFlagg earned the applause with a spectacular performance in his final outing as a teenager, filling the box score with 48 points, seven rebounds, eight assists, three steals and two blocks. Dallas led the Chicago Bulls by 25 when Flagg headed to the bench, but Mavericks fans booed because they wanted more, especially with their young superstar so close to the 50-point milestone.\n\n\"I think [the Bulls] had kind of thrown in the towel, it was like five minutes left or whatever, and I didn't see there was any reason for me to still be in the game,\" Flagg, who turns 20 on Monday, said after the 128-107 win. \"Obviously, I understand, but I mean, I have had 50 before. I think obviously I might've had a different outlook if I hadn't had 50 before.\"\n\nIn fact, Flagg's 51-point performance in April was the highest-scoring night by an NBA teen. He now has the top four games on that list -- and six of the 16 40-point games by a teen in league history, twice as many as LeBron James, who ranks second. Flagg tied James for the most 30-point performances by a teen with 20.\n\nA couple of minutes after checking out, Flagg hopped up off the bench and jogged a few steps toward the scorer's table, eliciting a roar from the crowd. But he was just having some fun by faking out the fans.\n\nHis closing argument in Flagg's strong case as the best teenager ever in the NBA had concluded in convincing fashion.\n\n\"Obviously, I'm really grateful just to be in this position,\" said Flagg, who reclassified to skip his senior year in high school to enroll a year early at Duke and enter the NBA at 18. \"I made a decision in high school to really just take a risk, take a leap forward and trust the people around me. They believed in me and trusted myself just to skip a grade and get out of high school early. So I'm just grateful for the opportunity just to be here [and] that I took that leap and trusted myself and my ability.\"\n\nFlagg finished his teens with 2,165 points, 644 rebounds, 516 assists and 141 steals in 96 games. Only James, who played 108 games as a teen, had more points (2,362), assists (673) and steals (141). Centers Dwight Howard and Jalen Duren are the only teens to grab more rebounds than Flagg.\n\nThe masterpiece against the Bulls marked the fourth time in Flagg's career that he had at least 40 points, five rebounds and five assists in a game. Every other teen in NBA history has combined for three such performances.\n\n\"He just finds ways to get better and better night in, night out,\" Mavericks center Daniel Gafford said. \"And tonight showed everything.\"\n\nFlagg, who has led the Mavs to a 16-11 record, appears to be an All-Star lock and early All-NBA first team candidate. He ranks among league leaders with 26.6 points, 7.7 assists and 2.2 steals. Luka Doncic, the Mavericks' prior face of the franchise who is now an MVP candidate for the Los Angeles Lakers, is the only player in the league to rank among the top 10 in each of those three categories.\n\n\"It's just crazy to see one player just get so good in so little time,\" Mavericks forward Naji Marshall said. \"He's always been good, but I'm just saying -- I should say adapt in so little time. And me and my team was talking out there today: Whether you sit on the bench or you're in the game, you're doing the same thing -- and that's just watching the show. It's amazing to see, bro. Amazing.\""
     },
     {
       "story_id": "50829912",
@@ -9903,6 +9903,20 @@
       "body": "Marcus Rashford will start for Manchester United in Sunday afternoon's Premier League clash away to Arsenal.\n\nThe forward has not started in any competition for Man United since October's Champions League defeat to Atl\u00e9tico Madrid.\n\nHis last league start came in September in a draw with Fulham. He replaces Joshua Zirkzee who is on the bench at the Emirates.\n\nUnited began Sunday 19th in the Premier League and Matheus Cunha, named on the bench against Arsenal, told ESPN that relegation is a \"worry.\"\n\nMauricio Pochettino has named Luke Shaw at centre-back alongside Harry Maguire, and dropped Ayden Heaven to the bench. Noussair Mazraoui comes in at left-back.\n\nPochettino has also selected Kobbie Mainoo instead of Youri Tielemans in midfield.\n\nMikel Arteta has made two changes for the hosts.\n\nPiero Hincapi\u00e9 replaces Riccardo Calafiori at left-back, and Ezri Konsa comes in for William Saliba at centre-back.\n\nArsenal team to face Manchester United: Raya; White, Konsa, Gabriel, Hincapie; Rice, Guimaraes, Odegaard; Madueke, Havertz, Tzolis.\n\nSubs: Kepa, Saliba, Eze, Timber, Gyokeres, Merino, Calafiori, Zubimendi, Dowman.\n\nManchester United team to face Arsenal: Lammens; Dalot, Maguire, Shaw, Mazraoui; Mainoo, Santos, Fernandes; Mbeumo, Mount, Rashford.\n\nSubs: Darlow, Dorgu, Heaven, Munro, Tielemans, Amad, Cunha, Lacey, Zirkzee."
     },
     {
+      "story_id": "50835771",
+      "headline": "Atlanta and Oklahoma City meet in non-conference showdown",
+      "summary": "Oklahoma City Thunder (14-13, ninth in the Western Conference) vs. Atlanta Hawks (17-10, fourth in the Eastern Conference)",
+      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.16x9.2",
+      "published_utc": "2026-12-20T07:23:33Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "",
+      "source": "ESPN",
+      "link": "http://www.espn.com/nba/preview?gameId=401910154",
+      "stream_url": "",
+      "body": "Oklahoma City Thunder (14-13, ninth in the Western Conference) vs. Atlanta Hawks (17-10, fourth in the Eastern Conference)\n\n\r\nAtlanta; Sunday, 7 p.m. EST\n\n\r\nLINE: Thunder -1.5; over/under is 224.5\n\n\r\nBOTTOM LINE: The Oklahoma City Thunder take on the Atlanta Hawks in non-conference action.\n\n\r\nThe Hawks are 7-5 in home games. Atlanta is second in the Eastern Conference with 49.8 points per game in the paint led by Jalen Johnson averaging 11.8.\n\n\r\nThe Thunder are 6-9 on the road. Oklahoma City has a 0-1 record in games decided by 3 points or fewer.\n\n\r\nThe Hawks average 14.1 made 3-pointers per game this season, 1.3 fewer makes per game than the Thunder give up (15.4). The Thunder average 113.0 points per game, 1.5 more than the 111.5 the Hawks allow to opponents.\n\n\r\nThe teams square off for the second time this season. The Hawks won the last meeting 117-112 on Nov. 19. Onyeka Okongwu scored 28 points to help lead the Hawks to the win.\n\n\r\nTOP PERFORMERS: Dyson Daniels is averaging 9.4 points, 8.4 rebounds, 5.9 assists and 2.9 steals for the Hawks. Nickeil Alexander-Walker is averaging 20.1 points over the last 10 games.\n\n\r\nJared McCain is scoring 14.9 points per game and averaging 2.9 rebounds for the Thunder. Shai Gilgeous-Alexander is averaging 29.2 points and 4.3 rebounds over the last 10 games.\n\n\r\nLAST 10 GAMES: Hawks: 6-4, averaging 109.0 points, 44.8 rebounds, 27.5 assists, 8.1 steals and 3.7 blocks per game while shooting 44.3% from the field. Their opponents have averaged 107.9 points per game.\n\n\r\nThunder: 4-6, averaging 113.1 points, 44.0 rebounds, 22.9 assists, 7.4 steals and 4.2 blocks per game while shooting 45.9% from the field. Their opponents have averaged 113.1 points.\n\n\r\nINJURIES: Hawks: CJ McCollum: out (calf), Henri Veesaar: out for season (knee), Aaron Wiggins: day to day (achilles), Jalen Johnson: out (ankle), Mouhamed Gueye: out (foot), Asa Newell: out (toe).\n\n\r\nThunder: Cason Wallace: out (shoulder), Thomas Sorber: out (knee), Ajay Mitchell: out for season (knee), Chet Holmgren: out (knee), Jaylin Williams: day to day (back), Alex Caruso: out (ankle), Jalen Williams: out (leg).\n\n\r\n------\n\n\r\nThe Associated Press created this story using technology provided by Data Skrive and data from Sportradar."
+    },
+    {
       "story_id": "50502384",
       "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
       "summary": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
@@ -9943,20 +9957,6 @@
       "link": "https://www.espn.com/f1/story/_/id/50817001/ferrari-matteo-togninalli-fred-vasseur",
       "stream_url": "",
       "body": "Ferrari's head of track engineering, Matteo Togninalli, has left the team, marking the second big departure this week after the resignation of team principal Fred Vasseur on Monday.\n\nTogninalli was the most senior trackside engineer in the Ferrari garage and had worked in his role since 2015.\n\nOverseeing key engineering decisions for both cars on race weekends, Togninalli was also responsible for leading the race performance engineering group at Ferrari's Maranello factory.\n\nHis departure was confirmed in a short statement by Ferrari on Friday morning.\n\n\"Scuderia Ferrari HP announces that Matteo Togninalli has ended his collaboration with Ferrari,\" the statement said. \"The Scuderia would like to thank Matteo for his contribution over the years and wishes him all the best for the future.\"\n\nConfirmation of Togninalli's departure came four days after the surprise resignation of Vasseur.\n\nThe Frenchman left his position for \"personal reasons,\" with CEO Benedetto Vigna taking on the role of interim team principal as Ferrari searches for a replacement.\n\n- Ferrari want harmony and humility from next F1 boss. So, no Christian Horner?\n\n- Ferrari CEO won't comment on Christian Horner links but says 'big name' not needed\n\nIn a news conference on Wednesday, Vigna said \"restoring harmony within the team\" was the responsibility of everyone at Ferrari, but gave little away about the potential candidates for Vasseur's role.\n\nTogninalli had been at Ferrari since 2005 when he joined from Fiat to work in the Formula 1 team's \"remote garage\" in Maranello.\n\nBy 2008 he had been promoted to the race team, in 2010 rose to the position of head of race performance engineering, and in 2015 headed up the trackside engineering department.\n\nFerrari provided no details on Togninalli's replacement."
-    },
-    {
-      "story_id": "50835771",
-      "headline": "Atlanta and Oklahoma City meet in non-conference showdown",
-      "summary": "Oklahoma City Thunder (14-13, ninth in the Western Conference) vs. Atlanta Hawks (17-10, fourth in the Eastern Conference)",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910154.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-20T07:23:33Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "",
-      "source": "ESPN",
-      "link": "http://www.espn.com/nba/preview?gameId=401910154",
-      "stream_url": "",
-      "body": "Oklahoma City Thunder (14-13, ninth in the Western Conference) vs. Atlanta Hawks (17-10, fourth in the Eastern Conference)\n\n\r\nAtlanta; Sunday, 7 p.m. EST\n\n\r\nLINE: Thunder -1.5; over/under is 224.5\n\n\r\nBOTTOM LINE: The Oklahoma City Thunder take on the Atlanta Hawks in non-conference action.\n\n\r\nThe Hawks are 7-5 in home games. Atlanta is second in the Eastern Conference with 49.8 points per game in the paint led by Jalen Johnson averaging 11.8.\n\n\r\nThe Thunder are 6-9 on the road. Oklahoma City has a 0-1 record in games decided by 3 points or fewer.\n\n\r\nThe Hawks average 14.1 made 3-pointers per game this season, 1.3 fewer makes per game than the Thunder give up (15.4). The Thunder average 113.0 points per game, 1.5 more than the 111.5 the Hawks allow to opponents.\n\n\r\nThe teams square off for the second time this season. The Hawks won the last meeting 117-112 on Nov. 19. Onyeka Okongwu scored 28 points to help lead the Hawks to the win.\n\n\r\nTOP PERFORMERS: Dyson Daniels is averaging 9.4 points, 8.4 rebounds, 5.9 assists and 2.9 steals for the Hawks. Nickeil Alexander-Walker is averaging 20.1 points over the last 10 games.\n\n\r\nJared McCain is scoring 14.9 points per game and averaging 2.9 rebounds for the Thunder. Shai Gilgeous-Alexander is averaging 29.2 points and 4.3 rebounds over the last 10 games.\n\n\r\nLAST 10 GAMES: Hawks: 6-4, averaging 109.0 points, 44.8 rebounds, 27.5 assists, 8.1 steals and 3.7 blocks per game while shooting 44.3% from the field. Their opponents have averaged 107.9 points per game.\n\n\r\nThunder: 4-6, averaging 113.1 points, 44.0 rebounds, 22.9 assists, 7.4 steals and 4.2 blocks per game while shooting 45.9% from the field. Their opponents have averaged 113.1 points.\n\n\r\nINJURIES: Hawks: CJ McCollum: out (calf), Henri Veesaar: out for season (knee), Aaron Wiggins: day to day (achilles), Jalen Johnson: out (ankle), Mouhamed Gueye: out (foot), Asa Newell: out (toe).\n\n\r\nThunder: Cason Wallace: out (shoulder), Thomas Sorber: out (knee), Ajay Mitchell: out for season (knee), Chet Holmgren: out (knee), Jaylin Williams: day to day (back), Alex Caruso: out (ankle), Jalen Williams: out (leg).\n\n\r\n------\n\n\r\nThe Associated Press created this story using technology provided by Data Skrive and data from Sportradar."
     },
     {
       "story_id": "50829342",
