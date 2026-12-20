@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T02:58:53.004450+00:00",
+  "generated_utc": "2026-12-20T03:09:07.571020+00:00",
   "events": [
     {
       "event_id": "nhl:2026020551",
@@ -3972,7 +3972,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Capital One Arena",
       "detail": "",
       "game_number": 1,
@@ -3988,7 +3988,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-20T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:29",
         "name": "Columbus Blue Jackets",
@@ -4018,7 +4018,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Nationwide Arena",
       "detail": "",
       "game_number": 1,
@@ -4250,7 +4250,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Hard Rock Stadium",
-      "detail": "10:56 - 3rd Quarter",
+      "detail": "5:44 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4296,7 +4296,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "American Airlines Center",
-      "detail": "10:16 - 4th Quarter",
+      "detail": "6:33 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4344,7 +4344,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Bobcat Stadium (MT)",
-      "detail": "12:57 - 3rd Quarter",
+      "detail": "10:10 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4388,9 +4388,9 @@
         "color": "0b1c3a"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Highmark Stadium",
-      "detail": "Halftime",
+      "detail": "11:35 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4437,7 +4437,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Madison Square Garden",
-      "detail": "15:22 - 2nd Half",
+      "detail": "12:31 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4483,7 +4483,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Ball Arena",
-      "detail": "4:52 - 2nd Quarter",
+      "detail": "36.0 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4527,9 +4527,9 @@
         "color": "0f2439"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Fifth Third Arena (TX)",
-      "detail": "Halftime",
+      "detail": "19:01 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4543,7 +4543,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-20T03:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:23",
         "name": "Vancouver Canucks",
@@ -4573,7 +4573,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Rogers Arena",
       "detail": "",
       "game_number": 1,
@@ -4589,21 +4589,8 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-20T03:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
-        "id": "espn:252",
-        "name": "BYU Cougars",
-        "abbrev": "BYU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-        "logo_dark": null,
-        "aliases": [
-          "BYU",
-          "BYU Cougars",
-          "Cougars"
-        ],
-        "color": "0047ba"
-      },
-      "away": {
         "id": "espn:21",
         "name": "San Diego State Aztecs",
         "abbrev": "SDSU",
@@ -4618,10 +4605,23 @@
         ],
         "color": "a6192e"
       },
+      "away": {
+        "id": "espn:252",
+        "name": "BYU Cougars",
+        "abbrev": "BYU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "logo_dark": null,
+        "aliases": [
+          "BYU",
+          "BYU Cougars",
+          "Cougars"
+        ],
+        "color": "0047ba"
+      },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Acrisure Arena",
-      "detail": "Sat, December 19th at 10:00 PM EST",
+      "detail": "16:22 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9721,32 +9721,32 @@
   ],
   "stories": [
     {
-      "story_id": "50833962",
-      "headline": "Dallas Stars vs. Winnipeg Jets: Game Highlights",
-      "summary": "Dallas Stars vs. Winnipeg Jets: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7f5edc12-05ed-4328-b879-ba5427b67adf/7f5edc12-05ed-4328-b879-ba5427b67adf.jpg",
-      "published_utc": "2026-12-20T02:56:00Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
+      "story_id": "50833779",
+      "headline": "Orlando Magic vs. Atlanta Hawks: Game Highlights",
+      "summary": "Orlando Magic vs. Atlanta Hawks: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/74b4c024-cbb5-429d-8e8e-986f41fa88e4/74b4c024-cbb5-429d-8e8e-986f41fa88e4.jpg",
+      "published_utc": "2026-12-20T03:05:26Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
       "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50833962/game-highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50833779/game-highlights",
       "stream_url": "",
       "body": ""
     },
     {
-      "story_id": "50832236",
-      "headline": "What's next for the Bucks after the NBA found them guilty of cap circumvention?",
-      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762166_608x342_16-9.jpg",
-      "published_utc": "2026-12-20T02:55:19Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "NBA Insiders",
+      "story_id": "50833964",
+      "headline": "Montreal Canadiens vs. Minnesota Wild: Game Highlights",
+      "summary": "Montreal Canadiens vs. Minnesota Wild: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/973c3d81-6332-4e68-9220-0773b7f77933/973c3d81-6332-4e68-9220-0773b7f77933.jpg",
+      "published_utc": "2026-12-20T02:56:47Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "link": "https://www.espn.com/video/clip/_/id/50833964/game-highlights",
       "stream_url": "",
-      "body": "After an investigation that lasted nearly six months, the NBA found the Milwaukee Bucks guilty of salary cap circumvention -- and will strip the franchise of two first-round picks, suspend general manager Jon Horst for nine months and fine the team $15 million, sources told ESPN's Shams Charania.\n\nIn July, the Bucks signed Gary Trent Jr. to a four-year, $64 million free-agent contract, which immediately raised questions across the league after Trent Jr. had averaged career lows in almost every statistical category the season before.\n\nFive days later, the NBA launched its investigation.\n\nIn addition to the team's punishment, the league will void three of the four years on Trent's deal, re-structuring it to one year for $15.2 million but keeping the original contract on Milwaukee's books through the 2029-30 season, sources said. Also, Trent's representative, Lucas Newton, will be suspended six months, while his agency, Klutch Sports, will be fined $750,000.\n\nThis is the second significant investigation -- and punishment -- into teams' circumventing the salary cap in the past year, after the NBA found Steve Ballmer and the Clippers guilty in September, docking them five first-round picks and suspending Ballmer for a full year.\n\nThe Bucks are 5-24 with an asset chest as empty as any team's in the league. Our league insiders have been working the phones to find out why the league came down this way on the Bucks, what might come next for the franchise -- and what, if any, rules changes might be instituted after these two embarrassing sagas.\n\nHere's everything we know so far.\n\nHow did the NBA view this infraction? How does it, and the punishment, compare to the Clippers'?\nOne big difference between the Clippers and the Bucks: Milwaukee copped a plea, whereas LA had a battery of lawyers and denied guilt until the end. The Bucks threw themselves on the mercy of commissioner Adam Silver's court, though the evidence the league might've had from investigating text messages could've made that the only prudent move. That probably saved the Bucks a draft pick or two.\n\nThe most important part of this penalty from the rest of the league's perspective is Trent's contract staying on the Bucks' books despite three years of it being voided. As I discussed this with executives around the league on Saturday night, they all had the same question: Would the money stay on the Bucks' books? That is what makes this devastating.\n\nCombined with Damian Lillard's $22.5 million in dead money on the books for each of the next three years -- the result of a poor decision to waive and stretch him in 2025 -- the Bucks are looking at having nearly $40 million per season in annual dead weight on their payroll for the rest of the decade. Considering their hollowed-out draft pick situation following this penalty, they are in the sunken place. -- Brian Windhorst\n\nWhat message is being sent with this penalty?\nSince 2020, the league has hit five teams with tampering penalties and now this fall has handed out two of the harshest penalties in league history for salary-cap circumvention. There are surely going to be some whataboutisms happening, even if largely behind the scenes. Because so-called \"wink-wink\" deals have not exactly been rare in the NBA in recent years, and the Bucks and their fans could probably point some fingers. Though the Trent scenario -- two minimum contracts followed by a preposterous overpay -- was beyond the pale.\n\nOver the past few months, the NBA has proven its investigative abilities -- which were called into question after the league cleared Terry Rozier only to later see him indicted by the federal government for charges related to a gambling scheme -- and restored their teeth. And Silver has come down with fierce action, which the league certainly hopes leads to deterrence going forward. -- Windhorst\n\nHow did the league come to this resolution?\nThe text messages between Bucks officials, the 2025 meeting with Trent and Bucks officials and what occurred the previous offseason played an important part of the league's ruling.\n\nThe timeline is important to follow.\n\nAfter earning $18.6 million with Toronto, Trent signed a one-year, $2 million contract with the Bucks in the summer of 2024. The minimum contract was after he averaged 13.7 PPG while shooting 39.3% from 3-point range.\n\nTrent then averaged 11.1 PPG and shot 41.6% on 3s with the Bucks in 2024-25. It was the second-highest 3-point percentage in his career.\n\nBecause the NBA playoffs were still occurring, both sides were not allowed to negotiate a new contract. The rules state that the first day after the NBA Finals conclude, the team and player can enter into negotiations.\n\nAnd while Trent was allowed to sign for up to $14.1 million of the non tax mid-level exception in 2025-26, Milwaukee elected not to give it to him -- despite him having a strong season.\n\nThe flexibility allowed Milwaukee to sign Myles Turner with a cap space after Lillard's $120 million salary was waived and stretched.\n\nAnd to add another layer, instead of signing Trent to the $8.8 million room mid-level exception, Milwaukee signed Kevin Porter Jr. to part of the exception. Trent signed a two-year, $7.6 million contract.\n\nBecause cap space and the room mid-level exception were already exhausted, the $3.7 million salary was the maximum allowed.\n\nIronically, Porter was waived the following season and Milwaukee is still paying his salary. -- Bobby Marks\n\nWhy didn't the league void Trent's entire contract like it did with Joe Smith's in 2000?\nThe circumstances are different. Smith's voided contract was a below-market, minimum deal that was a step toward the Timberwolves getting his Bird rights, which would have positioned Minnesota to give him the illegally promised payday.\n\nThe league managed to harshly punish both Trent and the Bucks by voiding the final three years of his contract but ruling that it will remain on Milwaukee's books and count against the team's cap through the 2029-30 season. That will cost Trent almost $49 million but doesn't provide the Bucks any cap relief.\n\nIt is important to point out that although the Trent Jr. salary in the next three years counts against the cap, it does not count toward the minimum salary requirement.\n\nFor example, teams have until the first day of the regular season to spend up to 90% of the salary cap. The Bucks in the offseason are one of seven teams projected to have cap space.\n\nThe most painful part of the punishment is Milwaukee forfeiting a pair of first-round picks during a rebuilding process, but having the full deal count against the cap for the entire duration is a tough consequence for the Bucks, too. -- Tim MacMahon\n\nHow common is this type of activity in the NBA? Why is the league coming down on the Bucks? Should we expect any rule changes?\nThere are a lot of deals that get talked about before they are officially allowed to be talked about. An agent's job is to gauge the market well in advance for his client, and teams need to get a rough idea of how interested or available certain players are.\n\nBut talking about something a few weeks or even months out is very different than actually agreeing to a deal over a year ahead of time, taking a smaller deal for one year with the promise of a better deal the following year, then sticking with that above market deal even after the player had a poor year.\n\nIt was so blatant that other teams were whispering about it during last season, wondering if Milwaukee would follow through on it despite the terrible optics and rather loud chatter that had built around it. When the Bucks did consummate the deal, there was widespread astonishment.\n\nSo no, something at this level is not that common. Most such situations are far more discreet and informal. -- Ramona Shelburne\n\nWhere do the Bucks go from here? They are 5-24 and their asset chest is ... empty.\nThis punishment is another devastating blow for the Bucks, who sit in the East's basement after trading longtime franchise player Giannis Antetokounmpo to the Miami Heat last summer.\n\nMuch like the LA Clippers, who have embarked on a rebuilding effort while facing severe punishment related to the NBA's investigation into Kawhi Leonard, the Bucks must do everything in their power to rebuild their future assets in the wake of the league's ruling. The Clippers took another step in their turnaround process this week by trading Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Denver Nuggets for a valuable future first-round pick, and the Bucks should follow a similar strategic approach.\n\nMilwaukee owns two unprotected first-rounders -- in 2031 and 2033 -- from the trade with the Heat for Antetokounmpo, but it doesn't control its own first-round pick until 2033.\n\nIt's time for a fire sale. Tyler Herro, who will be an unrestricted free agent this summer, and Myles Turner were already obvious trade chips, and the Bucks should be aggressive in finding deals for virtually their entire roster before the Feb. 11 deadline in hopes of acquiring draft capital. Without the ability to add young talent in the future and sell hope to its fans, Milwaukee will be stuck in a lengthy rut.\n\nAs for Trent, there doesn't appear to be an easy (cheap) solution in getting him off the roster, especially now that he can't be traded as part of this punishment. The Clippers were able to trade Leonard last summer and open a new era, but Trent's contract is completely out of step with his minuscule production. The veteran guard is averaging just 5.8 points and 12.8 minutes per game, which marks his lowest scoring output and playing time since his 2018-19 rookie season.\n\nIf the Bucks are serious about putting this episode behind them, they could attempt to negotiate a buyout agreement with Trent. -- Ben Golliver\n\nWith Horst suspended, who's running the Bucks now?\nLeague executives believe Samer Jassar, the Bucks' director of basketball strategy and analytics, is going to be given an elevated interim role in the wake of Horst's ouster. But coach Taylor Jenkins, who was hired in April, already has developed into a major voice within the organization and is likely going to have a say on short-term personnel decisions. If the Bucks make any trades between now and the deadline, they will probably be with Jenkins' sign off.\n\nVeteran executive Rod Thorn, who has been playing or working in the NBA since 1963, could provide a limited caretaker role. The 85-year-old Hall of Famer has been an adviser to the Bucks in recent years.\n\nThe Bucks have quietly been vetting possible front office candidates in recent weeks, sources said, actions that hinted they were aware of what was coming for some time. --Windhorst"
+      "body": ""
     },
     {
       "story_id": "50809116",
@@ -9889,32 +9889,32 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
-      "story_id": "50833887",
-      "headline": "St. Louis Blues vs. Washington Capitals: Game Highlights",
-      "summary": "St. Louis Blues vs. Washington Capitals: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/18433ba9-35ed-476b-82f8-67ed7e940563/18433ba9-35ed-476b-82f8-67ed7e940563.jpg",
-      "published_utc": "2026-12-20T02:46:22Z",
+      "story_id": "50832236",
+      "headline": "What's next for the Bucks after the NBA found them guilty of cap circumvention?",
+      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762166_608x342_16-9.jpg",
+      "published_utc": "2026-12-20T02:55:19Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "NBA Insiders",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "stream_url": "",
+      "body": "After an investigation that lasted nearly six months, the NBA found the Milwaukee Bucks guilty of salary cap circumvention Saturday -- and will strip the franchise of two first-round picks, suspend general manager Jon Horst for nine months and fine the team $15 million, sources told ESPN's Shams Charania.\n\nIn July, the Bucks signed Gary Trent Jr. to a four-year, $64 million free agent contract, which immediately raised questions across the league after Trent averaged career lows in almost every statistical category the season before.\n\nFive days later, the NBA launched its investigation.\n\nIn addition to the team's punishment, the league will void three of the four years on Trent's deal, restructuring it to one year for $15.2 million but keeping the original contract on Milwaukee's books through the 2029-30 season, sources said. Also, Trent's representative, Lucas Newton, will be suspended six months, and his agency, Klutch Sports, will be fined $750,000.\n\nThis is the second significant investigation -- and punishment -- into teams circumventing the salary cap in the past year, after the NBA found Steve Ballmer and the Clippers guilty in September, docking them five first-round picks and suspending Ballmer for a year.\n\nThe Bucks are 5-24 and have few assets. Our league insiders have been working the phones to find out why the league came down this way on the Bucks, what might come next for the franchise -- and what, if any, rule changes might be instituted after these two embarrassing sagas.\n\nHere's everything we know so far.\n\nHow did the NBA view this infraction? How does it, and the punishment, compare to the Clippers'?\nOne big difference between the Clippers and Bucks is that Milwaukee copped a plea, whereas LA had a battery of lawyers and denied guilt until the end. The Bucks threw themselves at the mercy of commissioner Adam Silver's court, though the evidence the league might've had from investigating text messages could've made that the only prudent move. That probably saved the Bucks a draft pick or two.\n\nThe most important part of this penalty from the rest of the league's perspective is that Trent's contract is staying on the Bucks' books despite three years of it being voided. As I discussed this with executives around the league Saturday night, they all had the same question: Would the money stay on the Bucks' books? That is what makes this devastating.\n\nCombined with Damian Lillard's $22.5 million in dead money on the books for each of the next three years -- the result of a poor decision to waive and stretch his contract in 2025 -- the Bucks are looking at having nearly $40 million per season in annual dead weight on their payroll for the rest of the decade. Considering their hollowed-out draft pick situation after this penalty, they are in a sunken place. -- Brian Windhorst\n\nWhat message is being sent with this penalty?\nSince 2020, the league has hit five teams with tampering penalties and now this fall has handed out two of the harshest penalties in league history for salary cap circumvention. There surely will be some whataboutisms happening, even if largely behind the scenes. Because so-called \"wink-wink\" deals have not been rare in the NBA in recent years, and the Bucks and their fans could probably point some fingers. Though the Trent scenario -- two minimum contracts followed by a preposterous overpay -- was beyond the pale.\n\nOver the past few months, the NBA has proven its investigative abilities -- which were called into question after the league cleared Terry Rozier, who was later indicted by the federal government for charges related to a gambling scheme -- and restored its teeth. And Silver has come down with fierce action, which the league hopes leads to deterrence going forward. -- Windhorst\n\nHow did the league come to this resolution?\nThe text messages among Bucks officials, the 2025 meeting with Trent and Bucks officials and what occurred the previous offseason played an important part of the league's ruling.\n\nThe timeline is important to follow.\n\nAfter earning $18.6 million with Toronto, Trent signed a one-year, $2 million contract with the Bucks in the summer of 2024. The minimum contract came after he averaged 13.7 points while shooting 39.3% from 3-point range.\n\nTrent then averaged 11.1 points and shot 41.6% on 3s with the Bucks in 2024-25. It was the second-highest 3-point percentage in his career.\n\nBecause the NBA playoffs were still occurring, both sides were not allowed to negotiate a new contract. The rules state that the first day after the NBA Finals conclude, the team and player can enter into negotiations.\n\nAnd though Trent was allowed to sign for up to $14.1 million of the non-tax midlevel exception in 2025-26, Milwaukee did not give it to him -- despite him having a strong season.\n\nThe flexibility allowed Milwaukee to sign Myles Turner with the cap space it received after Lillard's $120 million salary was waived and stretched.\n\nAnd to add another layer, instead of signing Trent to the $8.8 million room midlevel exception, Milwaukee signed Kevin Porter Jr. to part of the exception. Trent signed a two-year, $7.6 million contract.\n\nBecause cap space and the room midlevel exception were already exhausted, the $3.7 million salary was the maximum allowed.\n\nIronically, Porter was waived the following season, and Milwaukee is still paying his salary. -- Bobby Marks\n\nWhy didn't the league void Trent's entire contract like it did with Joe Smith's in 2000?\nThe circumstances are different. Smith's voided contract was a below-market, minimum deal that was a step toward the Timberwolves getting his Bird rights, which would have positioned Minnesota to give him the illegally promised payday.\n\nThe league managed to harshly punish both Trent and the Bucks by voiding the final three years of his contract but ruling that it will remain on Milwaukee's books and count against the team's cap through the 2029-30 season. That will cost Trent almost $49 million but doesn't provide the Bucks any cap relief.\n\nIt is important to point out that although the Trent Jr. salary in the next three years counts against the cap, it does not count toward the minimum salary requirement.\n\nFor example, teams have until the first day of the regular season to spend up to 90% of the salary cap. The Bucks in the offseason are one of seven teams projected to have cap space.\n\nThe most painful part of the punishment is Milwaukee forfeiting a pair of first-round picks during a rebuilding process, but having the full deal count against the cap for the entire duration is a tough consequence for the Bucks, too. -- Tim MacMahon\n\nHow common is this type of activity in the NBA? Why is the league coming down on the Bucks? Should we expect any rule changes?\nThere are a lot of deals that get talked about before they are officially allowed to be talked about. An agent's job is to gauge the market well in advance for his client, and teams need to get a rough idea of how interested or available certain players are.\n\nBut talking about something a few weeks or even months out is very different than actually agreeing to a deal over a year ahead of time, taking a smaller deal for one year with the promise of a better deal the following year, then sticking with that above market deal even after the player had a poor year.\n\nIt was so blatant that other teams were whispering about it during last season, wondering if Milwaukee would follow through on it despite the terrible optics and rather loud chatter that had built around it. When the Bucks did consummate the deal, there was widespread astonishment.\n\nSo no, something at this level is not that common. Most such situations are far more discreet and informal. -- Ramona Shelburne\n\nWhere do the Bucks go from here? They are 5-24 and their asset chest is ... empty.\nThis punishment is another devastating blow for the Bucks, who sit in the East's basement after trading longtime franchise player Giannis Antetokounmpo to the Miami Heat last summer.\n\nMuch like the LA Clippers, who have embarked on a rebuilding effort while facing severe punishment related to the NBA's investigation into Kawhi Leonard, the Bucks must do everything in their power to rebuild their future assets in the wake of the league's ruling. The Clippers took another step in their turnaround process this week by trading Rui Hachimura, Derrick Jones Jr. and Kris Dunn to the Denver Nuggets for a valuable future first-round pick, and the Bucks should follow a similar strategic approach.\n\nMilwaukee owns two unprotected first-rounders -- in 2031 and 2033 -- from the trade with the Heat for Antetokounmpo, but it doesn't control its own first-round pick until 2033.\n\nIt's time for a fire sale. Tyler Herro, who will be an unrestricted free agent this summer, and Myles Turner were already obvious trade chips, and the Bucks should be aggressive in finding deals for virtually their entire roster before the Feb. 11 deadline in hopes of acquiring draft capital. Without the ability to add young talent in the future and sell hope to its fans, Milwaukee will be stuck in a lengthy rut.\n\nAs for Trent, there doesn't appear to be an easy (cheap) solution in getting him off the roster, especially now that he can't be traded as part of this punishment. The Clippers were able to trade Leonard last summer and open a new era, but Trent's contract is completely out of step with his minuscule production. The veteran guard is averaging just 5.8 points and 12.8 minutes per game, which marks his lowest scoring output and playing time since his 2018-19 rookie season.\n\nIf the Bucks are serious about putting this episode behind them, they could attempt to negotiate a buyout agreement with Trent. -- Ben Golliver\n\nWith Horst suspended, who's running the Bucks now?\nLeague executives believe Samer Jassar, the Bucks' director of basketball strategy and analytics, is going to be given an elevated interim role in the wake of Horst's ouster. But coach Taylor Jenkins, who was hired in April, already has developed into a major voice within the organization and is likely going to have a say on short-term personnel decisions. If the Bucks make any trades between now and the deadline, they will probably be with Jenkins' sign off.\n\nVeteran executive Rod Thorn, who has been playing or working in the NBA since 1963, could provide a limited caretaker role. The 85-year-old Hall of Famer has been an adviser to the Bucks in recent years.\n\nThe Bucks have quietly been vetting possible front office candidates in recent weeks, sources said, actions that hinted they were aware of what was coming for some time. --Windhorst"
+    },
+    {
+      "story_id": "50833962",
+      "headline": "Dallas Stars vs. Winnipeg Jets: Game Highlights",
+      "summary": "Dallas Stars vs. Winnipeg Jets: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/7f5edc12-05ed-4328-b879-ba5427b67adf/7f5edc12-05ed-4328-b879-ba5427b67adf.jpg",
+      "published_utc": "2026-12-20T02:56:00Z",
       "competition_id": "nhl",
       "competition_name": "NHL",
       "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50833887/game-highlights",
+      "link": "https://www.espn.com/video/clip/_/id/50833962/game-highlights",
       "stream_url": "",
       "body": ""
-    },
-    {
-      "story_id": "50833859",
-      "headline": "Alexander-Walker has 24 points as Hawks hold on for 99-91 win to end Magic's hot streak on road",
-      "summary": "\u2014 Nickeil Alexander-Walker scored 24 points and the Atlanta Hawks held off Orlando's fourth-quarter comeback for a 99-91 win on Saturday night to snap the Magic's streak of six consecutive road wins.",
-      "image": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910146.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-20T02:45:34Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "",
-      "source": "ESPN",
-      "link": "http://www.espn.com/nba/recap?gameId=401910146",
-      "stream_url": "",
-      "body": "ATLANTA -- \u2014 Nickeil Alexander-Walker scored 24 points and the Atlanta Hawks held off Orlando's fourth-quarter comeback for a 99-91 win on Saturday night to snap the Magic's streak of six consecutive road wins.\n\n\r\nCorey Kispert had 15 points for the Hawks, who earned their second win of the season over the Magic, following a 132-125 victory on Oct. 21 in the season opener for each team.\n\n\r\nOrlando\u2019s Wendell Carter Jr. was involved in two fourth-quarter skirmishes and was ejected following an altercation with Lu Dort.\n\n\r\nDesmond Bane led Orlando with 22 points. Jalen Suggs, who scored a career-high 45 points in Orlando\u2019s 101-97 win at Brooklyn on Friday night, had 21 points. Tristan da Silva had 17.\n\n\r\nThe Hawks held a big lead of 12 points at 70-58 early in the second half. The Magic pulled to within 89-87 in the final period before Alexander-Walker answered with a 3-pointer.\n\n\r\nOrlando (14-13) fell to 12-5 in road games in the matchup of short-handed teams.\n\n\r\nThe Hawks announced before the game guard/forward Aaron Wiggins miss at least 10 to 14 days with left Achilles tendinitis. The team also was without All-Star forward Jalen Johnson (left ankle sprain) and guard CJ McCollum (left calf strain), among others.\n\n\r\nThe Magic held out Paolo Banchero and Franz Wagner with ankle injuries, but Carter started after missing one game with a left ankle sprain.\n\n\r\nUp next\r\nMagic: Host the Sacramento Kings on Monday.\n\n\r\nHawks: Host the Oklahoma City Thunder on Sunday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
     },
     {
       "story_id": "50812331",
@@ -9928,7 +9928,7 @@
       "source": "ESPN",
       "link": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
       "stream_url": "",
-      "body": "The NFL on Saturday is back, and it started with the Seahawks coming alive in the fourth quarter to defeat the Eagles. The action continues with the Bears visiting the Bills.\n\nOur NFL Nation reporters react to all the action, answering lingering questions coming out of each game. Fantasy football analysts Matt Bowen and Tristan Cockcroft also have fantasy takeaways from each matchup.\n\nLet's get to it with the biggest lessons from Saturday.\n\nJump to:\n\nSEA-PHI\n\nCatch up on Thursday:\n\nSF-LAC\n\nSeattle 25, Philadelphia 17\nCatch up on the action: Box score | Recap\n\nSeahawks\n\nIs Byron Murphy II the Seahawks' best defensive player? The third-year defensive tackle has joined Leonard Williams and Devon Witherspoon in that conversation with the career season he's having. On a night when every other Seahawks defender had a hard time bringing down Joe Milton III, Murphy dropped him twice -- including on a fourth-and-2 scramble in the fourth quarter to help Seattle salt away the victory. That gives the 2024 first-round pick nine sacks this season, extending his team lead. He's also an immovable force against the run. Murphy will be eligible for an extension this offseason, and he's making a strong case to be the NFL's highest-paid DT.\n\nWhat to make of the QB performance: Sam Darnold had a strong night, even if he wasn't quite as sharp as he was during the past two weeks while leading the NFL in Total QBR. He almost threw an interception in the first half and misfired on a couple of other throws. But he did not turn the ball over for the third straight game, while completing 21 of 28 attempts for 221 yards and two touchdown passes.\n\nBest quote out of the locker room: Coach Mike Macdonald said Murphy has \"been our best player, frankly\" on defense, adding: \"He's playing at an All-Pro level. I can't imagine somebody playing better than him right now. He's a great player.\" -- Brady Henderson\n\nNext game: vs. Rams (Friday, 8:15 p.m. ET)\n\nEagles\nWhat have Joe Milton III's six starts taught us? The highs have been really intriguing. He was in the midst of arguably his most impressive game to date before exiting because of an apparent ankle injury midway through the fourth quarter. Facing one of the top defenses in football, Milton threw for 235 yards and a touchdown and also ran for 34 yards and a score. As he showed on Thanksgiving against the Cowboys, he can deliver in prime time. His play has been uneven overall, but there's no denying his upside.\n\nKey stat to know: With two catches against the Seahawks, tight end Zach Ertz tied Hall of Fame wide receiver Harold Carmichael for most catches in franchise history (589). Ertz said he was not focused on the record when re-signing with the Eagles this season, but it will add to his already decorated career in Philadelphia. -- Tim McManus\n\nNext game: vs. Texans (Thursday, 8:15 p.m. ET)\n\nFantasy football takeaway: Maddeningly inconsistent as he might be, Eagles WR DeVonta Smith has put up numbers when working with Milton -- last week's zero-point fantasy score notwithstanding -- which is why Milton's late-game injury is such a concern going forward. Smith has WR2/3-capable matchups during the next two weeks (vs. Houston, at San Francisco), but he'd be less likely to deliver if QB Tanner McKee is needed to start. -- Cockcroft"
+      "body": "The NFL on Saturday is back, and it started with the Seahawks coming alive in the fourth quarter to defeat the Eagles. The action continues with the Bears visiting the Bills.\n\nOur NFL Nation reporters react to all the action, answering lingering questions coming out of each game. Fantasy football analysts Matt Bowen and Tristan Cockcroft also have fantasy takeaways from each matchup.\n\nLet's get to it with the biggest lessons from Saturday.\n\nJump to:\n\nSEA-PHI\n\nCatch up on Thursday:\n\nSF-LAC\n\nSeattle 25, Philadelphia 17\nCatch up on the action: Box score | Recap\n\nSeahawks\n\nIs Byron Murphy II the Seahawks' best defensive player? The third-year defensive tackle has joined Leonard Williams and Devon Witherspoon in that conversation with the career season he's having. On a night when every other Seahawks defender had a hard time bringing down Joe Milton III, Murphy dropped him twice -- including on a fourth-and-2 scramble in the fourth quarter to help Seattle salt away the victory. That gives the 2024 first-round pick nine sacks this season, extending his team lead. He's also an immovable force against the run. Murphy will be eligible for an extension this offseason, and he's making a strong case to be the NFL's highest-paid DT.\n\nWhat to make of the QB performance: Sam Darnold had a strong night, even if he wasn't quite as sharp as he was during the past two weeks while leading the NFL in Total QBR. He almost threw an interception in the first half and misfired on a couple of other throws. But he did not turn the ball over for the third straight game, while completing 21 of 28 attempts for 221 yards and two touchdown passes.\n\nBest quote out of the locker room: Coach Mike Macdonald said Murphy has \"been our best player, frankly\" on defense, adding: \"He's playing at an All-Pro level. I can't imagine somebody playing better than him right now. He's a great player.\" -- Brady Henderson\n\nNext game: vs. Rams (Friday, 8:15 p.m. ET)\n\nEagles\nWhat have Joe Milton III's six starts taught us? The highs have been really intriguing. He was in the midst of arguably his most impressive game to date before exiting because of an apparent ankle injury midway through the fourth quarter. Facing one of the top defenses in football, Milton threw for 235 yards and a touchdown and also ran for 34 yards and a score. As he showed on Thanksgiving against the Cowboys, he can deliver in prime time. His play has been uneven overall, but there's no denying his upside.\n\nKey stat to know: With two catches against the Seahawks, tight end Zach Ertz tied Hall of Fame wide receiver Harold Carmichael for most catches in franchise history (589). Ertz said he was not focused on the record when re-signing with the Eagles this season, but it will add to his already decorated career in Philadelphia.\n\nBest quote out of the locker room: Coach Nick Sirianni spoke on getting eliminated from playoff contention. \"One thing I said to the guys is just like, when someone asks down the road, 'Hey, you were down and out. You weren't going to make the playoffs, but you kept fighting. Why?' ...The response is because that's who I am. That's who I am in my heart. That's who I've always been,\" Sirianni said. \"And I fight until the very end, no matter what the circumstances are. And I give everything I got regardless of the circumstances. So, that's where our mindset is to finish this thing up.\" -- Tim McManus\n\nNext game: vs. Texans (Thursday, 8:15 p.m. ET)\n\nFantasy football takeaway: Maddeningly inconsistent as he might be, Eagles WR DeVonta Smith has put up numbers when working with Milton -- last week's zero-point fantasy score notwithstanding -- which is why Milton's late-game injury is such a concern going forward. Smith has WR2/3-capable matchups during the next two weeks (vs. Houston, at San Francisco), but he'd be less likely to deliver if QB Tanner McKee is needed to start. -- Cockcroft"
     },
     {
       "story_id": "50825838",
@@ -10059,6 +10059,22 @@
   ],
   "shows": [
     {
+      "id": "ww:5f6c036666b318de4cd34739f3234b1e",
+      "title": "NOAH LETHAL ODYSSEY TOUR 2026 12/20/2026",
+      "date": "2026-12-20",
+      "replay_url": "https://dailywrestling.cc/embed/userorup/12-20-2026/select-post-1/1/1",
+      "replay_candidates": [
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-20-2026/select-post-1/1/1",
+          "label": "Source 1 \u2013 Mstream \u2014 Live HD (CH 82)",
+          "part": false,
+          "live": false
+        }
+      ],
+      "poster": "",
+      "source_url": "https://watch-wrestling.eu/noah-lethal-odyssey-tour-2026-12-20-2026/5f6c036666b318de4cd34739f3234b1e"
+    },
+    {
       "id": "ww:685db7596f8d9a55f97f5a1788ce6820",
       "title": "TJPW Ready, Set, Merry Christmas! 2026 12/20/2026",
       "date": "2026-12-20",
@@ -10155,6 +10171,12 @@
         {
           "url": "https://dailywrestling.cc/embed/wea/12-19-2026/select-post-2/4/4",
           "label": "VidFrame FHD (Live replay) \u2014 Part 4",
+          "part": true,
+          "live": true
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wea/12-19-2026/select-post-2/4/5",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 5",
           "part": true,
           "live": true
         }
