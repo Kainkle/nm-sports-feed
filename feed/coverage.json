@@ -1,22 +1,20 @@
 {
-  "generated_utc": "2026-12-19T23:53:32.326733+00:00",
+  "generated_utc": "2026-12-20T00:04:19.570600+00:00",
   "window_days": 2,
-  "total_events": 207,
+  "total_events": 215,
   "competitions": [
     {
       "competition": "aew",
       "name": "AEW",
       "sport": "wrestling",
-      "events": 2,
-      "date_range": [
-        "2026-12-17",
-        "2026-12-17"
-      ],
-      "explicit_status": 2,
-      "status_coverage_pct": 100,
+      "events": 0,
+      "date_range": null,
+      "explicit_status": 0,
+      "status_coverage_pct": 0,
       "both_logos": 0,
       "logo_coverage_pct": 0,
-      "live_now": 0
+      "live_now": 0,
+      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
     },
     {
       "competition": "afl",
@@ -74,14 +72,14 @@
       "competition": "eng.1",
       "name": "Premier League",
       "sport": "soccer",
-      "events": 9,
+      "events": 10,
       "date_range": [
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-21"
       ],
-      "explicit_status": 9,
+      "explicit_status": 10,
       "status_coverage_pct": 100,
-      "both_logos": 9,
+      "both_logos": 10,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -89,14 +87,14 @@
       "competition": "esp.1",
       "name": "La Liga",
       "sport": "soccer",
-      "events": 9,
+      "events": 10,
       "date_range": [
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-21"
       ],
-      "explicit_status": 9,
+      "explicit_status": 10,
       "status_coverage_pct": 100,
-      "both_logos": 9,
+      "both_logos": 10,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -212,14 +210,14 @@
       "competition": "nba",
       "name": "NBA",
       "sport": "basketball",
-      "events": 42,
+      "events": 39,
       "date_range": [
-        "2026-12-17",
-        "2026-12-21"
+        "2026-12-18",
+        "2026-12-22"
       ],
-      "explicit_status": 42,
+      "explicit_status": 39,
       "status_coverage_pct": 100,
-      "both_logos": 42,
+      "both_logos": 39,
       "logo_coverage_pct": 100,
       "live_now": 1
     },
@@ -227,29 +225,29 @@
       "competition": "ncaaf",
       "name": "College Football",
       "sport": "football",
-      "events": 9,
+      "events": 10,
       "date_range": [
-        "2026-12-17",
-        "2026-12-20"
+        "2026-12-18",
+        "2026-12-21"
       ],
-      "explicit_status": 9,
+      "explicit_status": 10,
       "status_coverage_pct": 100,
-      "both_logos": 9,
+      "both_logos": 10,
       "logo_coverage_pct": 100,
-      "live_now": 2
+      "live_now": 1
     },
     {
       "competition": "ncaam",
       "name": "College Basketball",
       "sport": "basketball",
-      "events": 26,
+      "events": 31,
       "date_range": [
-        "2026-12-17",
-        "2026-12-21"
+        "2026-12-18",
+        "2026-12-22"
       ],
-      "explicit_status": 26,
+      "explicit_status": 31,
       "status_coverage_pct": 100,
-      "both_logos": 26,
+      "both_logos": 31,
       "logo_coverage_pct": 100,
       "live_now": 2
     },
@@ -257,14 +255,14 @@
       "competition": "nfl",
       "name": "NFL",
       "sport": "football",
-      "events": 15,
+      "events": 16,
       "date_range": [
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-22"
       ],
-      "explicit_status": 15,
+      "explicit_status": 16,
       "status_coverage_pct": 100,
-      "both_logos": 15,
+      "both_logos": 16,
       "logo_coverage_pct": 100,
       "live_now": 1
     },
@@ -272,14 +270,14 @@
       "competition": "nhl",
       "name": "NHL",
       "sport": "hockey",
-      "events": 65,
+      "events": 68,
       "date_range": [
-        "2026-12-17",
-        "2026-12-27"
+        "2026-12-18",
+        "2026-12-28"
       ],
-      "explicit_status": 65,
+      "explicit_status": 68,
       "status_coverage_pct": 100,
-      "both_logos": 65,
+      "both_logos": 68,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -410,29 +408,54 @@
       "competition": "wwe",
       "name": "WWE",
       "sport": "wrestling",
-      "events": 1,
+      "events": 2,
       "date_range": [
         "2026-12-19",
-        "2026-12-19"
+        "2026-12-22"
       ],
-      "explicit_status": 1,
+      "explicit_status": 2,
       "status_coverage_pct": 100,
       "both_logos": 0,
       "logo_coverage_pct": 0,
       "live_now": 0
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "source": "motogp",
+      "date": "2026-12-17",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-18",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-19",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-20",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    },
+    {
+      "source": "motogp",
+      "date": "2026-12-21",
+      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
+    }
+  ],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
     "boxing": "Matchroom only; Top Rank / PBC / Golden Boy uncovered"
   },
   "replay_items": {
-    "total": 3,
+    "total": 1,
     "by_sport": {
-      "boxing": 2,
-      "mma": 1
+      "boxing": 1
     }
   },
   "stories": {
