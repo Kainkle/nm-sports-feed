@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-20T20:40:33.240179+00:00",
+  "generated_utc": "2026-12-20T20:50:45.914618+00:00",
   "events": [
     {
       "event_id": "nhl:2026020551",
@@ -5373,7 +5373,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-20T18:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:9",
         "name": "Green Bay Packers",
@@ -5403,9 +5403,9 @@
         "color": "008e97"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Lambeau Field",
-      "detail": "4:55 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5451,7 +5451,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Nissan Stadium",
-      "detail": "10:07 - 4th Quarter",
+      "detail": "6:21 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5497,7 +5497,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "MetLife Stadium",
-      "detail": "3:40 - 4th Quarter",
+      "detail": "2:00 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5543,7 +5543,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Acrisure Stadium",
-      "detail": "10:26 - 4th Quarter",
+      "detail": "4:56 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5589,7 +5589,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Raymond James Stadium",
-      "detail": "13:20 - 4th Quarter",
+      "detail": "10:29 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5635,7 +5635,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Northwest Stadium",
-      "detail": "4:50 - 4th Quarter",
+      "detail": "2:00 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5681,7 +5681,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Bank of America Stadium",
-      "detail": "13:29 - 4th Quarter",
+      "detail": "7:59 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5727,7 +5727,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Reliant Stadium",
-      "detail": "15:00 - 4th Quarter",
+      "detail": "9:56 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5773,7 +5773,7 @@
       "venue": "Veltins Arena",
       "detail": "FT",
       "game_number": 1,
-      "highlight_video_id": "",
+      "highlight_video_id": "8KUiQCximRs",
       "replay_url": "",
       "replay_candidates": [],
       "replay_poster": "",
@@ -5853,9 +5853,9 @@
         "color": "ffffff"
       },
       "source": "espn:soccer/esp.1",
-      "source_status": "in/First Half",
+      "source_status": "in/Halftime",
       "venue": "Riazor",
-      "detail": "39'",
+      "detail": "HT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5899,9 +5899,9 @@
         "color": "e31837"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/End of Period",
+      "source_status": "in/In Progress",
       "venue": "Barclays Center",
-      "detail": "End of 1st Quarter",
+      "detail": "8:19 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5947,7 +5947,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Madison Square Garden",
-      "detail": "6:05 - 1st Half",
+      "detail": "2:23 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5961,7 +5961,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-20T20:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:28",
         "name": "Toronto Raptors",
@@ -5991,9 +5991,9 @@
         "color": "ce0e2d"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "Sun, December 20th at 3:30 PM EST",
+      "detail": "7:02 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9721,6 +9721,34 @@
   ],
   "stories": [
     {
+      "story_id": "50830268",
+      "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for top moments and TDs from Week 15.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762420_1296x729_16-9.jpg",
+      "published_utc": "2026-12-20T20:48:03Z",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "byline": "NFL Nation",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "stream_url": "",
+      "body": "Week 15 kicked off with a San Francisco 49ers win on \"Thursday Night Football\" and continued Saturday with the Seattle Seahawks defeating the Philadelphia Eagles and the Chicago Bears' eight-game win streak being snapped by the Buffalo Bills, who clinched the AFC East title. Sunday continues with 12 more games, some of which could have playoff implications.\n\nHere are the top plays from Week 15:\n\nWeek 15 highlights"
+    },
+    {
+      "story_id": "50840315",
+      "headline": "Philadelphia Flyers vs. Boston Bruins: Game Highlights",
+      "summary": "Philadelphia Flyers vs. Boston Bruins: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/a3c91d3d-2f3f-431b-b535-7e4112dee251/a3c91d3d-2f3f-431b-b535-7e4112dee251.jpg",
+      "published_utc": "2026-12-20T20:46:53Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50840315/game-highlights",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50839858",
       "headline": "Magic's Goga Bitadze out for season with ruptured pectoral tendon",
       "summary": "Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.",
@@ -9732,7 +9760,7 @@
       "source": "ESPN",
       "link": "https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon",
       "stream_url": "",
-      "body": "Orlando Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.\n\nBitadze suffered the injury in the fourth quarter of Saturday night's 99-91 loss to the Atlanta Hawks. An MRI Sunday confirmed the rupture.\n\nThe eight-year veteran has been a stalwart in Orlando's rotation since the Magic signed him midway through the 2022-23 season. Bitadze is averaging 5.7 points, 6.1 rebounds and 1.1 blocks in nearly 19 minutes per game this year.\n\nBitadze joins Paolo Banchero and Franz Wagner on Orlando's injury list. Banchero has been out for most of the season with a high ankle sprain while Wagner is expected to be re-evaluated for his ankle injury in the coming days.\n\nThe Magic entered Sunday's game the No. 7 seed in the Eastern Conference at 14-13."
+      "body": "Orlando Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.\n\nBitadze suffered the injury in the fourth quarter of Saturday night's 99-91 loss to the Atlanta Hawks. An MRI on Sunday confirmed the rupture.\n\nThe eight-year veteran has been a stalwart in Orlando's rotation since the Magic signed him midway through the 2022-23 season. Bitadze is averaging 5.7 points, 6.1 rebounds and 1.1 blocks in nearly 19 minutes per game this year.\n\nBitadze joins Paolo Banchero and Franz Wagner on Orlando's injury list. Banchero has been out for most of the season with a high ankle sprain while Wagner is expected to be reevaluated for his ankle injury in the coming days.\n\nThe Magic entered Sunday's game the No. 7 seed in the Eastern Conference at 14-13."
     },
     {
       "story_id": "50816620",
@@ -9749,20 +9777,6 @@
       "body": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.\n\nThe Premier League club are 19th in the table and are trying to stave off a quick return to the Championship.\n\n\"Ipswich Town can confirm that it has parted company with Manager Gary O'Neil with immediate effect,\" read a club statement on social media.\n\n\"The club is grateful to Gary for his efforts.\"\n\nFans were heard shouting during the 4-0 thrashing by Brighton on Sunday: 'You're getting sacked in the morning' and 'Your football is s***.'\n\nThe Tractor Boys' wretched winless run extended to 10 games after the battering.\n\nIpswich will spend Christmas in the relegation zone following Diego Gomez's double and further goals from Pascal Gross and Yankuba Minteh.\n\nIpswich were promoted last season under Kieran McKenna but he resigned after restoring their Premier League status.\n\nO'Neil joined last summer as McKenna's replacement in the dugout but his reign has ended prematurely.\n\n- Unwanted Premier League record broken for games without a clean sheet\n\n- Diego G\u00f3mez brace helps Brighton thrash Ipswich, go third in Premier League\n\nO'Neil was previously in charge at Strasbourg in France's Ligue 1, where he most recently led them to an eighth-placed finish. He also managed Bournemouth and Wolverhampton Wanderers in the Premier League.\n\nIpswich won three of their opening six matches but have since picked up only three points in their next 10 matches as they plummeted down the table.\n\nThey have now gone 35 top-flight games without a clean sheet -- an outright Premier League record.\n\nBrighton could easily have won by more as Town goalkeeper Christian Walton made a series of impressive saves against his former club.\n\nDespite the prolonged slump, Ipswich remain just a point from safety."
     },
     {
-      "story_id": "50839573",
-      "headline": "Titans star rookie WR Carnell Tate leaves game with ankle injury",
-      "summary": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762423_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T20:09:05Z",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "byline": "Turron Davenport",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-      "stream_url": "",
-      "body": "NASHVILLE, Tenn. -- Titans rookie receiver Carnell Tate has been ruled out for the remainder of Sunday's game against the Indianapolis Colts because of an ankle injury.\n\nTate suffered the injury to his left ankle when Colts cornerback Justin Walley tackled him after the receiver made an 11-yard catch early in the first quarter.\n\nTate remained on the ground for a bit but managed to get up on his own and limp to the blue tent before walking into the locker room with two trainers. Walley came out of the game after the play and was ruled out due to a concussion.\n\nTate caught three passes for 21 yards before the injury. Titans quarterback Cam Ward connected with Tate for a 21-yard touchdown, but an illegal shift call nullified the score. The score would have given Tate five touchdowns on the season, tying him with Tampa Bay Buccaneers rookie Ted Hurst III for the most by first-year pass catchers this season. Entering this week, Tate led all rookie receivers with 911 receiving yards on the season.\n\nSecond-year wideout Elic Ayomanor picked up the slack when Tate went out. The Titans also had veteran receiver K.J. Osborn line up in Tate's place.\n\nThe Titans selected Tate with the No. 4 pick in last April's draft. Tate posted three consecutive 100-yard receiving games over the past three weeks, including a 187-yard performance against the Washington Commanders, which was the most by a rookie receiver since Jerry Rice's 241 receiving yards against the Los Angeles Rams in Week 14 of the 1985 season."
-    },
-    {
       "story_id": "50838704",
       "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
       "summary": "The Angels' new ownership group has significantly pared down the list of candidates for its new head of baseball operations, sources told ESPN.",
@@ -9775,20 +9789,6 @@
       "link": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
       "stream_url": "",
       "body": "The Los Angeles Angels' new ownership group has significantly pared down the list of candidates for its new head of baseball operations, and Mike Groopman and Mike Fitzgerald, assistant general managers with the Boston Red Sox and Arizona Diamondbacks, respectively, remain in the running, sources told ESPN.\n\nIt is not known at this point who else is still involved or how many other candidates, if any, are in the mix. But there is a strong belief throughout the industry that the Angels want to decide on their new front office head -- under the title of general manager or president of baseball operations -- before the end of the year.\n\nStan Kroenke, the sports magnate who owns the Los Angeles Rams and several other franchises in Colorado, along with Arsenal Football Club, agreed to purchase the Angels from Arte Moreno on Sept. 1 for a record $4 billion. The sale has yet to be approved. Owners are not expected to vote on the transfer from Moreno to Kroenke until the early part of 2027, a source with knowledge of the situation said. A new head of baseball operations cannot officially be named until then.\n\nTwo key members of Kroenke Sports & Entertainment, president of teams and media operations Kevin Demoff and Rams COO Tony Pastoors, have been leading the search for the new head of baseball operations over the past six weeks, beginning with in-person interviews from the general managers meetings in Las Vegas.\n\nThey started with dozens of candidates. Along the way, Jon Daniels, a current Tampa Bay Rays executive and the celebrated longtime general manager of the Texas Rangers, pulled himself out of the search, according to sources. Chicago White Sox assistant general manager Josh Barfield, previously identified by The Athletic as a candidate, is no longer in the running, a source told ESPN's Buster Olney on Sunday.\n\nMatt Kleine, an assistant general manager of the reigning World Series champion Milwaukee Brewers, is also among the initial candidates no longer involved, according to sources, as are Diamondbacks assistant general manager Amiel Sawdaye and White Sox assistant general manager Carlos Rodriguez, among others.\n\nUnder the direction of recently promoted team president Molly Jolly, the Angels fired general manager Perry Minasian in late June and replaced him with longtime St. Louis Cardinals executive John Mozeliak, who came in as an adviser and interim GM. Mozeliak guided the Angels through the draft, the trade deadline and the early part of the offseason before his contract ran out around the middle of December. He has since left the organization.\n\nGroopman has spent the past five seasons with the Red Sox, initially in a more analytics-focused role before becoming more involved in player acquisitions. Prior to joining the Red Sox, Groopman spent four years in the Brewers' front office as director of international scouting.\n\nFitzgerald was hired by the Diamondbacks as director of research and development 10 years ago before moving into his current assistant GM role in 2021."
-    },
-    {
-      "story_id": "50838636",
-      "headline": "Connor McDavid first to 80 points before holidays since Mario Lemieux",
-      "summary": "Connor McDavid became the first player since Mario Lemieux in the 1992-93 season to tally 80 points before the holiday break, doing so with an overtime winner.",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762401_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T18:53:00Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nhl/story/_/id/50838636/connor-mcdavid-1st-80-points-holidays-lemieux",
-      "stream_url": "",
-      "body": "EDMONTON, Alberta -- It has been a season of major milestones for Connor McDavid, and he continues to hit them in dramatic fashion.\n\nMcDavid scored the overtime winner and added an assist to give him 80 points this season -- and 1,300 for his career -- as the Edmonton Oilers won their second straight, holding on to edge the Utah Mammoth 3-2 on Saturday.\n\nEdmonton scored 47 seconds into overtime as goalie Tristan Jarry made a long pass to Leon Draisaitl, who got it across to McDavid for a one-timer for his 25th goal of the season.\n\nIt was McDavid's 18th career overtime goal -- tying Steven Stamkos and Mark Scheifele for the eighth-most in NHL history -- and his 54th career overtime point, the most by any player in league history.\n\nMcDavid extended his overall points streak to 14 games and his home points streak to all 18 games in Edmonton this season.\n\nThe Oilers captain also became the first player since Pittsburgh's Mario Lemieux in 1992-93 to reach the 80-point mark before the NHL's holiday break. He also became the second-youngest player and third-quickest player in NHL history to hit 1,300 points in his career.\n\n\"It's part of it, we want to win, obviously that's the main focus, and these milestones are part of the path, I guess,\" McDavid said. \"It's a credit to so many great players I've played with, Leo [Draisaitl] especially, [Ryan Nugent-Hopkins], [Zach Hyman], all these guys, [Evan Bouchard], the list goes on and on of all these great players that I've been able to play with and feel very fortunate that way.\"\n\nDraisaitl had a pair of assists and Mathieu Joseph and Bouchard also scored for the Western Conference-leading Oilers (26-8-4), who have won nine of their past 10. The Oilers are now 21-1-3 when they score first this season.\n\nJoseph said it's easy to get psyched up for overtime with the likes of a starting unit of McDavid, Draisaitl and Bouchard, who have combined for 201 points this season.\n\n\"We're pretty confident. I think you have to be,\" Joseph said. \"These guys are so fun to watch. They can make a play out of nothing, they don't need a lot of space, and you're taking four guys off the ice. So we are definitely very confident.\"\n\nJarry was solid in the Edmonton net with 18 saves, in addition to picking up his 14th career point on the overtime winner.\n\n\"I kind of wanted to keep the three Utah guys on the ice. Other than that, whatever happened was in their control, but all I was trying to do was get the puck up as quick as possible and just try and hem them in,\" Jarry said of the long pass to Draisaitl at the Mammoth blue line in overtime. \"I think I'm pretty comfortable making a play like that. There's always give and take with it, and you have to manage it well.\n\n\"I think obviously Leo and Connor were ready for it, so I thought it was a good time.\"\n\nMcDavid said it was a heads-up play.\n\n\"It was a great pass by Jarry, a great read. It was a really, really good play, but he was solid all night. He was really, really good in there,\" McDavid said. \"It's part of 3-on-3. Any time you can go right up with it and catch them on a change, it's a chance. He made a great read there and gave us an opportunity to end the game.\"\n\nMcDavid, who had his 395th career multipoint game and matched Guy Lafleur for 18th place in NHL history, said he is pleased with the direction the Oilers have been heading.\n\n\"I'm happy with how we've been playing first and foremost, that's what matters,\" he said. \"Earlier in the year, we were finding ways to get wins, maybe not the prettiest of games, but I feel like of late, we've been playing real solid and that's something we can feel good about.\"\n\nBouchard moved back into a tie for the league lead for goals from a defenseman with his 14th of the season. Surprisingly, Bouchard hadn't scored in his previous eight games and had only one goal in his previous 16 outings.\n\nJohn Marino had both goals for the Mammoth (20-13-5), who have lost two of their last three.\n\nUtah was without star forward Logan Cooley, who was unable to suit up with what was listed as a lower-body injury, most likely suffered when he crashed into the net in Thursday's win over the Carolina Hurricanes.\n\nMcDavid has more points than Utah's top two scorers combined in Clayton Keller (39) and Cooley (38)."
     },
     {
       "story_id": "50810720",
@@ -9889,6 +9889,34 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
+      "story_id": "50839573",
+      "headline": "Titans star rookie WR Carnell Tate leaves game with ankle injury",
+      "summary": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762423_1296x729_16-9.jpg",
+      "published_utc": "2026-12-20T20:09:05Z",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "byline": "Turron Davenport",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
+      "stream_url": "",
+      "body": "NASHVILLE, Tenn. -- Titans rookie receiver Carnell Tate has been ruled out for the remainder of Sunday's game against the Indianapolis Colts because of an ankle injury.\n\nTate suffered the injury to his left ankle when Colts cornerback Justin Walley tackled him after the receiver made an 11-yard catch early in the first quarter.\n\nTate remained on the ground for a bit but managed to get up on his own and limp to the blue tent before walking into the locker room with two trainers. Walley came out of the game after the play and was ruled out due to a concussion.\n\nTate caught three passes for 21 yards before the injury. Titans quarterback Cam Ward connected with Tate for a 21-yard touchdown, but an illegal shift call nullified the score. The score would have given Tate five touchdowns on the season, tying him with Tampa Bay Buccaneers rookie Ted Hurst III for the most by first-year pass catchers this season. Entering this week, Tate led all rookie receivers with 911 receiving yards on the season.\n\nSecond-year wideout Elic Ayomanor picked up the slack when Tate went out. The Titans also had veteran receiver K.J. Osborn line up in Tate's place.\n\nThe Titans selected Tate with the No. 4 pick in last April's draft. Tate posted three consecutive 100-yard receiving games over the past three weeks, including a 187-yard performance against the Washington Commanders, which was the most by a rookie receiver since Jerry Rice's 241 receiving yards against the Los Angeles Rams in Week 14 of the 1985 season."
+    },
+    {
+      "story_id": "50838636",
+      "headline": "Connor McDavid first to 80 points before holidays since Mario Lemieux",
+      "summary": "Connor McDavid became the first player since Mario Lemieux in the 1992-93 season to tally 80 points before the holiday break, doing so with an overtime winner.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762401_1296x729_16-9.jpg",
+      "published_utc": "2026-12-20T18:53:00Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nhl/story/_/id/50838636/connor-mcdavid-1st-80-points-holidays-lemieux",
+      "stream_url": "",
+      "body": "EDMONTON, Alberta -- It has been a season of major milestones for Connor McDavid, and he continues to hit them in dramatic fashion.\n\nMcDavid scored the overtime winner and added an assist to give him 80 points this season -- and 1,300 for his career -- as the Edmonton Oilers won their second straight, holding on to edge the Utah Mammoth 3-2 on Saturday.\n\nEdmonton scored 47 seconds into overtime as goalie Tristan Jarry made a long pass to Leon Draisaitl, who got it across to McDavid for a one-timer for his 25th goal of the season.\n\nIt was McDavid's 18th career overtime goal -- tying Steven Stamkos and Mark Scheifele for the eighth-most in NHL history -- and his 54th career overtime point, the most by any player in league history.\n\nMcDavid extended his overall points streak to 14 games and his home points streak to all 18 games in Edmonton this season.\n\nThe Oilers captain also became the first player since Pittsburgh's Mario Lemieux in 1992-93 to reach the 80-point mark before the NHL's holiday break. He also became the second-youngest player and third-quickest player in NHL history to hit 1,300 points in his career.\n\n\"It's part of it, we want to win, obviously that's the main focus, and these milestones are part of the path, I guess,\" McDavid said. \"It's a credit to so many great players I've played with, Leo [Draisaitl] especially, [Ryan Nugent-Hopkins], [Zach Hyman], all these guys, [Evan Bouchard], the list goes on and on of all these great players that I've been able to play with and feel very fortunate that way.\"\n\nDraisaitl had a pair of assists and Mathieu Joseph and Bouchard also scored for the Western Conference-leading Oilers (26-8-4), who have won nine of their past 10. The Oilers are now 21-1-3 when they score first this season.\n\nJoseph said it's easy to get psyched up for overtime with the likes of a starting unit of McDavid, Draisaitl and Bouchard, who have combined for 201 points this season.\n\n\"We're pretty confident. I think you have to be,\" Joseph said. \"These guys are so fun to watch. They can make a play out of nothing, they don't need a lot of space, and you're taking four guys off the ice. So we are definitely very confident.\"\n\nJarry was solid in the Edmonton net with 18 saves, in addition to picking up his 14th career point on the overtime winner.\n\n\"I kind of wanted to keep the three Utah guys on the ice. Other than that, whatever happened was in their control, but all I was trying to do was get the puck up as quick as possible and just try and hem them in,\" Jarry said of the long pass to Draisaitl at the Mammoth blue line in overtime. \"I think I'm pretty comfortable making a play like that. There's always give and take with it, and you have to manage it well.\n\n\"I think obviously Leo and Connor were ready for it, so I thought it was a good time.\"\n\nMcDavid said it was a heads-up play.\n\n\"It was a great pass by Jarry, a great read. It was a really, really good play, but he was solid all night. He was really, really good in there,\" McDavid said. \"It's part of 3-on-3. Any time you can go right up with it and catch them on a change, it's a chance. He made a great read there and gave us an opportunity to end the game.\"\n\nMcDavid, who had his 395th career multipoint game and matched Guy Lafleur for 18th place in NHL history, said he is pleased with the direction the Oilers have been heading.\n\n\"I'm happy with how we've been playing first and foremost, that's what matters,\" he said. \"Earlier in the year, we were finding ways to get wins, maybe not the prettiest of games, but I feel like of late, we've been playing real solid and that's something we can feel good about.\"\n\nBouchard moved back into a tie for the league lead for goals from a defenseman with his 14th of the season. Surprisingly, Bouchard hadn't scored in his previous eight games and had only one goal in his previous 16 outings.\n\nJohn Marino had both goals for the Mammoth (20-13-5), who have lost two of their last three.\n\nUtah was without star forward Logan Cooley, who was unable to suit up with what was listed as a lower-body injury, most likely suffered when he crashed into the net in Thursday's win over the Carolina Hurricanes.\n\nMcDavid has more points than Utah's top two scorers combined in Clayton Keller (39) and Cooley (38)."
+    },
+    {
       "story_id": "50836816",
       "headline": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
       "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
@@ -9917,20 +9945,6 @@
       "body": "LONDON -- Manchester United have hit rock bottom, but despite the humiliation of being consigned to last place in the Premier League at Christmas following Sunday's 3-2 defeat at Arsenal, this was the day that proved that Mauricio Pochettino and his players can get out of the mess they are in.\n\nThis really is a bleak midwinter for the 20-time English champions, and relegation to the EFL Championship is now becoming more of a probability than possibility. And between now and their next game, at home to Nottingham Forest on Dec. 27, United will be bombarded by every negative statistic that comes with being bottom of the pile on Christmas Day.\n\nOnly four teams in Premier League history, since the first season in 1992-93, have avoided relegation having been bottom on Dec. 25. And on the two previous occasions that United suffered the ignominy of being the top division's bottom team -- in 1930-31 and 1936-37 -- they were relegated at the end of the season.\n\nBut as difficult, and improbable, as it is to search for positives after yet another defeat -- the fifth in eight games since Pochettino quit his post as U.S. men's national team coach to take charge at Old Trafford -- the way United ended this game and gave the champions a real scare at the Emirates should be the glimmer of hope that Pochettino and his players can cling to.\n\n\"The performance was very good,\" Pochettino said. \"Second half, we dominated Arsenal, the Premier League winner. A lot of positives to take, but in terms of the result, we lose. After four weeks here, the last two games the team is alive.\"\n\nArsenal never trailed, having taken a seventh-minute lead through Christos Tzolis, and twice held a two-goal advantage with goals from Piero Hincapi\u00e9 and Kai Havertz before Bruno Fernandes struck twice to put United within touching distance of a draw. Although the visitors couldn't salvage a point, they dominated the champions in the second half, and at the end of it all, had registered more shots than the Gunners (16 to 11) and recorded an xG of 2.54 to Arsenal's 1.09.\n\nBoth of those statistics could also be taken as a negative in that United once again failed to take advantage of their goal-scoring chances. The same applied in last Sunday's 2-1 defeat away to fellow strugglers Crystal Palace.\n\nThe performance at Selhurst Park showcased the worst of United, however, in that they were disorganized, error-ridden and lacking in fight. It was a different story at the Emirates against the best team in the country, especially in the second half, after Pochettino replaced Mason Mount with Patrick Dorgu -- a tactical switch that suddenly gave United penetration down the left.\n\nDorgu made a difference, while Marcus Rashford pressed incessantly and threw himself into challenges. His cross for Fernandes' second goal was an example of the quality he has shown so rarely in a United shirt in recent seasons.\n\nIn midfield, against Arsenal's powerhouse trio of Declan Rice, Bruno Guimar\u00e3es and Martin \u00d8degaard, Kobbie Mainoo and Andrey Santos more than held their own, and in the second half, took control of the game.\n\nAnd there was a telling moment late in the game when Noussair Mazraoui was given a yellow card for a foul on Guimar\u00e3es. Why such a key incident? Well, Guimar\u00e3es had just come off best in a tussle with United youngster Shea Lacey, and Mazraoui flattened the Arsenal player as if to say, \"Leave the kid alone.\"\n\nThat kind of togetherness and unity has been absent from United's team this season, but if Pochettino has injected some of those qualities, that is another crucial tick in his box.\n\nYet while this was a positive performance on a day that will, without question, go down in infamy at Old Trafford -- being bottom at Christmas is utterly humiliating -- the end result was still a defeat and there can be no escaping that reality.\n\nUnited are a point adrift at the bottom and two points from safety, so they will be in the relegation dogfight for the rest of the season because even successive wins won't be enough to banish the prospect of relegation. Those wins must start coming quickly, though, and in many ways, their season now starts next week when they have to start to climb off the canvas with a win at home to Forest followed by another three points against Sunderland at Old Trafford three days later.\n\nIt sounds simple, doesn't it? Win the next two games, build some momentum, sign some players in January and relax. But United will certainly be relegated if they believe that is what will happen.\n\nWith Dec. 24 marking the third anniversary of Sir Jim Ratcliffe and Ineos striking a deal to buy a minority stake in United that secured control of football operations, the club's alarming position should be a reality check to Ratcliffe and all of those around him who came into Old Trafford promising to end the mistakes of the past.\n\nThey have done anything but. United are now in a far worse position than when Ratcliffe arrived, so they should be well and truly humbled now.\n\nYet the good news, if they want some to cling to, is that the four teams that escaped relegation after being bottom at Christmas all had 10 points on Dec. 25. United have 11, and they are finally showing some signs of life.\n\nMaybe, just maybe, Sunday was the day that the comeback began."
     },
     {
-      "story_id": "50809116",
-      "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761742_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T20:06:36Z",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "byline": "Michael F. Florio",
-      "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
-      "stream_url": "",
-      "body": "Players with early Sunday starts\nACTIVE\n\nJoe Burrow, QB, Bengals (ribs): Burrow was limited at practice to start the week. While that's not ideal, it's more \"management\" than anything that should cause concern. He is active for Week 15 and gets a rebound opportunity against the Panthers. Burrow is a \"must start\" fantasy option.\n\nSamaje Perine, RB, Bengals (hip): Perine was added to the injury report on Thursday, which is always cause for some concern. He was officially questionable heading into Week 15, but is indeed active. Consider him to be a flex play in a fantastic matchup against the Panthers, who allow the most RB fantasy points. Even with Perine active, Chase Brown should be started in all leagues this week.\n\nDon't forget to check these out: Mike Clay's Playbook | Week 15 Buzz\n\nWeek 15 Rankings | Matchup rankings for Week 15\n\nOfficial Sunday inactives should begin coming in approximately 90 minutes before the scheduled kickoff times: around 11:30 a.m. ET for the early games and 2:30 p.m. ET for the late-afternoon games.\n\nRefresh often for the latest information.\n\nDenzel Boston, WR, Browns (concussion/quad): Boston did not practice to start the week but was able to return Friday. He was listed as questionable for Week 15, but is active. Boston is purely a \"boom/bust\" flex option.\n\nKC Concepcion and Harold Fannin Jr. are the preferred plays for Cleveland. Concepcion has averaged 17.7 fantasy PPG with QB Shedeur Sanders. Fannin, who was limited at practice this week but will play, has averaged 13.3 fantasy PPG with Sanders. Both are strong starts this week against the Giants, who have allowed the most passing TDs in the NFL.\n\nJosh Jacobs, RB, Packers (finger/quad/illness): Jacobs was limited to start the week thanks to the finger and quad injuries, then missed practice Thursday due to an illness. Despite the numerous ailments, Jacobs is active for Week 15. Jacobs, who has scored 18-plus fantasy points in three out of four games, is an RB2 who should be started. He faces the Dolphins, who allow the fifth-most RB fantasy points, as well as explosive runs at the fifth-highest rate.\n\nBhayshul Tuten, RB, Jaguars (ankle/foot): \u202fTuten was limited at practice but was removed from the injury report. He is active this week. With Trevor Lawrence out, the Jaguars are more likely to lean heavily on Tuten. He saw 20 carries last week in his first game back. Consider him to be a strong RB2 play with RB1 upside.\n\nParker Washington, WR, Jaguars (shoulder): Washington is off the injury report and\u202factive\u202fthis week. With Quinn Ewers starting, Washington becomes more of a WR3/flex play with a lowered floor and ceiling. Also, with the QB change and Washington back, consider Jakobi Meyers to be no more than a flex option -- one whom fantasy managers should try to get away from.\n\nMalik Willis, QB, Dolphins (groin): Willis continues to log limited practices for the Dolphins after being activated off IR. He is active and will start for the Dolphins in Week 15. Even though he is suiting up, fantasy managers should stay away. He does, however, help Dolphins pass catchers. Caleb Douglas, who was limited this week (but will play) could be a deeper-league flex option.\n\nAntonio Williams, WR, Commanders (knee): Williams returned to practice Wednesday before resting on Thursday. He was able to get a full practice on Friday and is active for Week 15. He said it would be a \"pain tolerance\" situation, which adds risk here with Williams, who does have a favorable matchup against the Falcons. Still, ideally, fantasy managers should take a wait-and-see approach, unless they are in a pinch.\n\nINACTIVE\n\nDarren Waller, TE, Panthers (knee): After sitting out last week, Waller has not yet returned to practice. He is inactive for Week 15. Fantasy managers can turn to Tommy Tremble (who scored two TDs last week) as a top streaming option. He'll face the Bengals, who have allowed the most TE receiving yards this season.\n\nOllie Gordon II, RB, Dolphins (ankle): Gordon, listed as questionable, told reporters on Friday that he\u202f\"plans to play\"\u202fin Week 15. However, despite the optimism, he is inactive. The Packers have struggled against running backs, allowing the fourth-most fantasy points to the position.\n\nExpect Miami's backfield work to be distributed similarly to last week between Jaylen Wright and Kaytron Allen. Wright had the slight edge in snaps (45% to 41%), while Allen saw more carries (15-9). Wright scored the touchdown and handled the passing-game work, which is why he would be the preferred option. Still, both are just flex options for managers in a pinch.\n\nDominic Zvada, K, Giants (team decision): The Giants have elevated kicker Ben Sauls from the practice squad, effectively benching Zvada, who is inactive. Sauls will handle kicking duties for Week 15. He spent time with the Giants last year, making all eight of his field goal attempts, with a long of 45 yards. Still, fantasy managers should go in another direction, rather than trusting a kicker in his first game of the season.\n\nChris Boswell, K, Steelers (back): Boswell was questionable for Week 15 and is indeed inactive. Michael Badgley, signed as a backup option, will fill his shoes Sunday. Fantasy managers should seek outside replacement options.\n\nPlayers with late Sunday starts\n\nACTIVE\n\nBrock Bowers, TE, Raiders (ankle): Bowers has been limited at practice, which is nothing new for the star tight end. He is active this week and Klint Kubiak has said Bowers will play more snaps this week than last. He is a \"must start\" in fantasy whenever active, especially this week against the Broncos, who allow the fifth-most TE fantasy points. With Denver being so good against receivers, targets tend to be funneled to tight ends.\n\nINACTIVE\n\nJake Ferguson, TE, Cowboys (knee/ankle): Ferguson was able to log limited practices all week but was questionable for Week 15. He is inactive today. It could mean more volume for CeeDee Lamb and George Pickens, who are the only Cowboys pass catchers fantasy managers should trust against a tough Rams defense.\n\nPlayers on Sunday night\nJahmyr Gibbs, RB, Lions (ankle): Gibbs practiced in a limited fashion to start the week. On Thursday, he said that he feels \"90-95% healthy.\" He is good to go for Week 15 in a tough matchup against the Vikings. Regardless, when Gibbs plays, you start him in fantasy -- especially since both Sione Vaki\u202f(concussion) and\u202fIsiah Pacheco\u202f(ankle) are out this week.\u202f\n\nT.J. Hockenson, TE, Vikings (illness/chest): Hockenson is listed as questionable. Despite that, he was able to practice on both Thursday and Friday and is expected to play. If so, he is a strong TE1 option whom fantasy managers should force into their starting lineups. He plays the Lions, who have allowed the most touchdowns and fantasy points to tight ends.\n\nPlayers on Monday night\nPatrick Mahomes, QB, Chiefs (hamstring): Mahomes is on the report but has been a full participant at practice this week. He was taken off the final report and will play on Monday Night. The Patriots' defense has toughened up as of late, but Mahomes would still be in play as a fantasy QB1.\n\nTommy DeVito, QB, Patriots (ribs): DeVito was limited in practice to start the week and is questionable but on track to play Monday night. He has had some strong flashes, but it is a strong week for streaming QBs. I'd prefer to go with any of the following instead of DeVito: Richardson, Ward, Nix, Sanders, Baker Mayfield, Matthew Stafford, Geno Smith or Kirk Cousins.\n\nRhamondre Stevenson, RB, Patriots (knee): Stevenson was limited to start the week, but he is off the final report and will play on Monday night. Stevenson has been very matchup-dependent this season, and he gets a tough one this week against the Chiefs. Kansas City has allowed the fourth-fewest RB fantasy points. Fantasy managers should try to get away from Stevenson this week.\n\nTreVeyon Henderson, RB, Patriots (illness): The Patriots have opened his 21-day window to return. He has practiced some this week in a limited fashion, but has been ruled out for Monday. While he still may be back in time to participate in the fantasy playoffs, it's difficult to envision fantasy managers being able to trust him in their biggest games of the year.\n\nRuled out before Sunday\n\nJeremiyah Love, RB, Cardinals (ankle): Love returned to practice this week in a limited fashion but was not activated off the IR and is out for Week 15. Tyler Allgeier, who has gone for over 95 yards and a touchdown in each of his last two games, will once again be the Cardinals lead runner. He has a favorable matchup against the Jets who are in the top 10 in rush yards and fantasy points allowed to RBs.\n\nQuinshon Judkins, RB, Browns (concussion): Judkins has still not returned to practice and has been ruled out for Week 15. Expect the Browns' backfield split to be similar to last week, with Raheim Sanders handling the bulk of the ground work. Dylan Sampson will see some carries -- he had 10 last week -- and all of the passing-game volume. Both are RB2/flex options.\n\nTucker Kraft, TE, Packers (knee): Kraft suffered an MCL tear that will end his season. Jonnu Smith is the \"next man up\" for the Packers. However, fantasy managers should look elsewhere for replacement options in fantasy. Some streaming options this week are Tremble, Gunnar Helm, Kyle Pitts Sr., and Cade Otton.\n\nTrevor Lawrence, QB, Jaguars (concussion): The Jaguars were optimistic about Lawrence's ability to return for this week. However, with Jacksonville being on a shortened week, Lawrence was unable to clear the league's concussion protocol and is out for Week 15. Quinn Ewers will start in his place. Some potential replacement options are Anthony Richardson Sr., Cam Ward and Bo Nix. If you must dive deeper, Baker Mayfield, Matthew Stafford, Kirk Cousins and Geno Smith can also be streamed this week.\n\nBucky Irving, RB, Buccaneers (ankle/personal): Irving has been excused from the team and will not play this week. In his absence, Sean Tucker and Josh Williams will be the team's top backs. Tampa Bay OC Zac Robinson said the rotations could be \"fluid.\" However, the \"hot hand approach\" is never what fantasy managers want to hear.\n\nExpect Tucker to see the bulk of ground work. In his only two career games with over 15 touches, he went for a combined 332 yards and five touchdowns. He is an RB2/flex play. Williams is more of a deeper-league flex option. He should play the \"Kenny Gainwell role\" as a passing-downs back.\n\nBrandon Aiyuk, WR, Commanders: Aiyuk is on the team's practice squad, so he does not have to be listed on the injury report. Still, he was seen leaving practice with trainers on Wednesday and was not spotted at practice on Thursday. Washington Commanders GM Adam Peters said on Friday that \"I don't think this week is going to happen\" for Aiyuk."
-    },
-    {
       "story_id": "50810378",
       "headline": "State of AL West: Best move, biggest need, who's on the rise and more",
       "summary": "To wrap up our state of the division series, we take a look at a group that finished under .500 -- and what it means for the future.",
@@ -9943,20 +9957,6 @@
       "link": "https://www.espn.com/mlb/story/_/id/50810378/al-west-state-mariners-rangers-astros-angels-athletics",
       "stream_url": "",
       "body": "If you want to be nice, you could say the American League West mostly comprises teams in transition. The Los Angeles Angels are in the process of being sold, the Athletics are preparing for a move to Las Vegas (we think), and the Houston Astros appear to be pivoting after a decade-long dynasty.\n\nYou could say all that -- if you wanted to be nice.\n\nOr you could be blunt, as one high-ranking front office staffer was earlier this week: \"That division stinks,\" he said.\n\nHis is a stance supported by data. No team finished above .500 in 2026, the first time in MLB history that a division winner failed to surpass that low benchmark. Every AL West club compiled a negative run differential, and their collective run differential was minus-471, which sort of makes the division the Shohei Ohtani of terrible.\n\nIt goes without saying that all AL West teams are in need of improvement, but in the month of transaction opportunity before the lockout began, the division was largely inactive in roster signings and trades except for the Seattle Mariners. The Astros replaced their manager and general manager. The Angels allowed the contract of their interim general manager to expire, and sometime between now and the end of the universe, they are expected to find a replacement. The A's hired Cam Castro as their new general manager and Taylor Smith as head of baseball operations. The Texas Rangers talked about big stuff, again, but did little.\n\nSo maybe we should be grading the AL West on a curve. Either way, let's dive into the state of the division.\n\nWhich team is the class of the division right now, and why?\nFor the record, the Astros won the division last season, and the Rangers finished second. But the general perception of the Mariners remains intact despite their miserable 2026 showing following their 2025 postseason run: They are a team of much promise, with pitching talent in the big leagues and more of it on the rise. Kade Anderson, who made his debut late in the season, is a top-20 prospect, as is Ryan Sloan, who reached Double-A.\n\nThere were a lot of reasons for the team's regression this past season, but the heart of the problem was the performance of the Mariners' two biggest (and highest-paid) star position players. Cal Raleigh and Julio Rodriguez combined for 14.8 fWAR in 2025 but mustered just 4.5 in 2026. Bryan Woo, the staff ace, dominated in 2025 but struggled in road games this past season, posting a 5.22 ERA; opponents hit about 100 points higher in batting average against him away from T-Mobile Park. It's a reasonable expectation that all three could play better the next time around.\n\nAnd they'll have help. The Mariners have been the division's most aggressive team this winter -- again, it's a low bar given the inactivity -- trading for third baseman Maikel Garcia, a high-end defender who reaches base consistently. Assuming they don't re-sign free agent Randy Arozarena after the lockout ends, they will miss the veteran's production.\n\nA big X factor is whether the staff overhaul helps foster growth among the Mariners' young players. New manager Jason Kanzler is known as a great hitting guy, and new bench coach Tanner Swanson has been among the foremost catching evaluators. They have pitching weapons including Woo and Logan Gilbert with a home park that should boost mound performance, yet somehow the Mariners finished 19th in pitching staff ERA.\n\nWhich team is on the rise after the first wave of free agency?\nHere's the extensive list of free agents signed to big league deals by AL West teams:\n\nAngels: Zip. Zero. Nada.\n\nMariners: Zip. Zero. Nada.\n\nAstros: Zip. Zero. Nada.\n\nA's: Isiah Kiner-Falefa, one year, $6 million.\n\nRangers: They were the big spenders of the AL West on the free agent market, landing Shota Imanaga on a three-year, $51 million contract, outfielder Cedric Mullins on a one-year, $3.75 million deal and Luke Raley for one year at $3.25 million.\n\nImanaga would seem to be a really good fit for the pitcher's park in Arlington, and he'll give the team rotation protection in the event that Jacob deGrom and/or Nathan Eovaldi get hurt.\n\nWhat was the best move of the winter in the division so far?\nWhat, are we kidding with this question?\n\nIf Garcia bounces back to his offensive performance of 2025, that trade will look great for the Mariners. But let's be real about this: If his former team, the Kansas City Royals, believed he would hit like that again, they probably wouldn't have made the trade. Imanaga could turn out to be a nice signing for Texas.\n\nBut maybe the most impactful transaction of the winter will occur when the Angels' sale from Arte Moreno to Stan Kroenke is approved by the other owners. The Angels have been a dormant, underperforming franchise for most of the past two decades, and with Kroenke seeking a new ballpark, there is hope on the horizon. But success might still be years away.\n\nWhich team has the most work to do whenever baseball returns?\nYou could make a case that every team in this division has a long way to go, but let's pick on the Astros for a moment. They continue to reside in a post-dynasty purgatory and need to find their way to whatever's next, whether that is reconstructing the roster to contend -- which would require owner Jim Crane to spend a lot of money and give up resources -- or embracing a full rebuild. Crane needs to either pay shortstop Jeremy Pena or trade him; the same is true with starter Hunter Brown. The Astros have to decide how to handle Jose Altuve, the future Hall of Famer whose production has steadily declined from a 161 OPS+ in 2022 to 97 this past season. They have to decide whether they'll rely on the notion of a comeback from Carlos Correa, who didn't play after May 4, or if they need to plan for what's next. And the farm system is generally regarded as one of the worst in the majors.\n\nAs new general manager Randy Flores takes over, his to-do list is very, very long.\n\nWho is your way-too-early division MVP for 2027?\n\nLet's go with the reigning MVP, Yordan Alvarez, who is in the conversation of best pure hitter in the game. He's 29 years old and coming off a season in which he was the only player in MLB to post an OPS over 1.000; the next closest was nearly 100 points lower, with Pete Crow-Armstrong at .943. Only three players hit more homers than Alvarez's 42, and he paired that with 179 hits and 109 walks; no player drew more free passes.\n\nWhat are your way-too-early 2027 AL West standings?\n1. Mariners. A lot on the line for this organization in 2027.\n\n2. Rangers. There might not be a team more at the mercy of injury risk than Texas.\n\n3. Astros. Crane has told agents and players he is reluctant to sign anyone to more than a six-year deal. It's a strategy that'll seem different if there's a salary cap.\n\n4. A's. They need lots of pitching -- and a big-league park.\n\n5. Angels. Talk about a growth opportunity for the next general manager. That hire will get to work (largely) with a blank slate for an owner who operates with big dreams."
-    },
-    {
-      "story_id": "50838955",
-      "headline": "Stars place Mikko Rantanen on IR with 'pretty serious' hand injury",
-      "summary": "The Stars have placed Mikko Rantanen on injured reserve with a hand injury, with the team expecting its star forward to be out for a while.",
-      "image": "https://a.espncdn.com/photo/2026/0105/r1597053_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T18:48:06Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
-      "stream_url": "",
-      "body": "The Dallas Stars have placed Mikko Rantanen on injured reserve with a hand injury, with the team expecting its star forward to be out for a while.\n\nRantanen was injured during Saturday's 4-2 loss to the Winnipeg Jets. In the second period, Rantanen was hit by a shot from teammate Wyatt Johnston in the hand.\n\n\"It's gonna be pretty serious, so he's gonna be out for a little bit of time,\" Stars coach Glen Gulutzan told reporters.\n\nRantanen, 30, ranks second on the Stars in goals (17) and points (42) this season. He signed an eight-year, $96 million extension when he joined the team in a trade from the Carolina Hurricanes in March 2025.\n\nThe Stars face the Jets again on Sunday."
     },
     {
       "story_id": "50817001",
