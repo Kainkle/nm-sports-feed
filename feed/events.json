@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-21T00:04:09.244884+00:00",
+  "generated_utc": "2026-12-21T00:14:15.082412+00:00",
   "events": [
     {
       "event_id": "espn:football:401874405",
@@ -5418,7 +5418,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-20T21:05Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:22",
         "name": "Arizona Cardinals",
@@ -5448,9 +5448,9 @@
         "color": "115740"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "State Farm Stadium",
-      "detail": "3:20 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5496,7 +5496,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Allegiant Stadium",
-      "detail": "8:13 - 4th Quarter",
+      "detail": "3:43 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5542,7 +5542,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "SoFi Stadium",
-      "detail": "4:41 - 4th Quarter",
+      "detail": "2:54 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "Hat_3MjQcQQ",
       "replay_url": "",
@@ -5724,9 +5724,9 @@
         "color": "4e008e"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Rocket Arena",
-      "detail": "2:18 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5770,9 +5770,9 @@
         "color": "5a2d81"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Kaseya Center",
-      "detail": "44.5 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5786,7 +5786,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-21T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:1",
         "name": "New Jersey Devils",
@@ -5816,7 +5816,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Prudential Center",
       "detail": "",
       "game_number": 1,
@@ -5832,7 +5832,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-21T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:2",
         "name": "New York Islanders",
@@ -5862,7 +5862,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "UBS Arena",
       "detail": "",
       "game_number": 1,
@@ -5878,7 +5878,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-21T00:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:22",
         "name": "Edmonton Oilers",
@@ -5908,7 +5908,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Rogers Place",
       "detail": "",
       "game_number": 1,
@@ -5924,7 +5924,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-21T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:1",
         "name": "Atlanta Hawks",
@@ -5954,9 +5954,9 @@
         "color": "007ac1"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "State Farm Arena",
-      "detail": "Sun, December 20th at 7:00 PM EST",
+      "detail": "10:38 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -5970,7 +5970,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-21T00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:3",
         "name": "New Orleans Pelicans",
@@ -6000,9 +6000,9 @@
         "color": "000000"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Smoothie King Center",
-      "detail": "Sun, December 20th at 7:00 PM EST",
+      "detail": "10:46 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9998,18 +9998,18 @@
   ],
   "stories": [
     {
-      "story_id": "50842704",
-      "headline": "Panthers douse Canales, party with fans after clinching NFC South",
-      "summary": "The Panthers made sure to enjoy clinching the NFC South after a dominant win over the Bengals, showering the head coach in a Gatorade bath and going back out to celebrate with fans and family.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/b17e97e5-1978-47cf-ab89-03d3fc23ba33/b17e97e5-1978-47cf-ab89-03d3fc23ba33.jpg",
-      "published_utc": "2026-12-20T23:58:14Z",
+      "story_id": "50842986",
+      "headline": "New York Jets vs. Arizona Cardinals: Game Highlights",
+      "summary": "New York Jets vs. Arizona Cardinals: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.jpg",
+      "published_utc": "2026-12-21T00:11:56Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Mike Kaye",
+      "byline": "",
       "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50842704/panthers-party-fans-clinching-nfc-south",
+      "link": "https://www.espn.com/video/clip/_/id/50842986/game-highlights",
       "stream_url": "",
-      "body": "CHARLOTTE, N.C. -- The Carolina Panthers had just given out their typical post-victory superlatives in their home locker room following their 45-20 win over the Cincinnati Bengals Sunday at Bank of America Stadium.\n\nThat's when they realized there were around two minutes left in the New Orleans Saints' 32-20 win over the Tampa Bay Buccaneers. So, the team turned on the TV and watched together as their NFC South foes checked off the final box for the Panthers' repeat division championship.\n\nLinebacker Tyrel Dodson, who joined the team in September, was sitting on a Gatorade container. When the clock ran out in Tampa and Carolina was deemed the 2026 NFC South champions, Dodson looked inside the container to discover it was full of orange Gatorade. He then recruited tight end Tommy Tremble -- who was part of an explosive offense that produced six touchdowns against Cincinnati -- to dump the liquid on coach Dave Canales, who had just put on his newly minted division championship shirt.\n\n\"It was pretty good,\" Tremble said about Canales' Gatorade bath. \"I thought the execution of it was pretty good. We didn't get a chance to do it last year, so the first time around, not too bad.\"\n\nCanales would wear the Gatorade soaked shirt onto the field -- and later, the postgame lectern for a news conference -- following an extended locker room celebration that bled back onto the field with fans filling the lower bowls of the stadium to celebrate with their team. Canales credited long snapper JJ Jansen -- who was part of the team's run to the Super Bowl following the 2015 season -- with the curtain call.\n\n\"JJ said that it's a tradition, if you clinch the division at home, we go back out and spend some time with our fans,\" Canales said. \"And there were a lot of family and friends out there. And for the fans that stayed behind, in the tunnels, the guys came out, and were able to spend a little time and celebrate that.\n\n\"That's the first thing we talk about when we get together in April, is winning that first (divisional) championship first. To have it happen here at home was special.\"\n\nThe Panthers outdueled MVP candidate Joe Burrow, All-Pro wide receiver Ja'Marr Chase and the rest of the Bengals' typically high-powered offense at home.\n\n\"That's a good team,\" Burrow said. \"Credit to them. They beat our ass today.\"\n\nSaid Chase: \"They whooped our ass.\"\n\nQuarterback Bryce Young threw for four touchdowns in a second consecutive game. Running back Chuba Hubbard scored multiple touchdowns for the seventh time this season, which is a team record. Wide receiver Tetairoa McMillan had three catches for 111 yards and two touchdowns midway through the second quarter. And the defense held Burrow and company in check for the bulk of the game.\n\nDuring the curtain call, Tremble -- whose six touchdowns are the most by a Panthers tight end since 2015 -- and Hubbard -- whose 19 total touchdowns are the second-most in team history -- walked onto the field together. Both had been through the previous doldrums of the franchise. Both the team and the two players were heavily scrutinized when they arrived in 2021. They've played under three permanent head coaches and two interim coaches during their time in Carolina.\n\nAnd now, they're back-to-back division champions.\n\n\"It was one of the best moments that I've ever had here,\" Tremble said. \"We've been for the two-win season (in 2022), been through the grinder. A lot of people didn't believe in us as players. A lot of people didn't want us to be on this team. And so, for us to be able to have the success as a whole team and go out there -- been here six years now -- and have that kind of moment, it's once in a lifetime.\"\n\nThe Panthers put together their most complete performance of the season with the division title on the line. Last year, they moonwalked into the playoffs while needing help from others during season-finale weekend.\n\nThings are different this time around, especially with an offense that is among the most complete in the NFC -- on that has collected 97 points over the team's past two games. The offense and defense have two different playcallers than the units had last year, and offensive coordinator Brad Idzik will receive plenty of coaching carousel buzz with how his unit has performed down the stretch.\n\n\"He's a beast -- Brad's a guy that's super personable in our offense,\" Tremble said. \"He's a guy that comes in and loves what he does. And I think he's one of the best in the league at dicing these things up. It's hard to have success in the NFL, and he's calling [the offense] at an insane level.\"\n\nThe postgame celebration was full of smiles. The postgame locker room was full of confidence.\n\nWith three games left to go, no one in the building wants to slow down. And with an offense like the one led by Idzik and Young, it's hard to imagine they'll take their foot off the gas.\n\n\"It's a great moment to celebrate,\" Canales said. \"We've got a lot of football left in front of us.\"\n\nESPN's Ben Baby contributed to this report."
+      "body": ""
     },
     {
       "story_id": "50842744",
@@ -10166,18 +10166,18 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
-      "story_id": "50841695",
-      "headline": "Fantasy winners and losers: Panthers deliver in big way; Taylor, Warren go quiet",
-      "summary": "Tetairoa McMillian, Caleb Williams and Josh Allen propelled fantasy teams in Week 15, while Jonathan Taylor and Jaylen Warren were among the biggest disappointments.",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762571_3_1296x729_16-9.jpg",
-      "published_utc": "2026-12-20T23:55:23Z",
+      "story_id": "50842743",
+      "headline": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls",
+      "summary": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762581_608x342_16-9.jpg",
+      "published_utc": "2026-12-21T00:04:31Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Matt Bowen and Tristan H. Cockcroft",
+      "byline": "Anthony Gharib",
       "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50841695/nfl-week-15-fantasy-football-winners-losers-injuries-rankings-more",
+      "link": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls",
       "stream_url": "",
-      "body": "It's win or go home time in the fantasy football playoffs, and so much of that comes down to how the biggest names on your fantasy roster perform.\n\nIn Week 15, the start of the fantasy playoffs in standard ESPN leagues, we saw three Carolina Panthers come up huge in the blowout win over the Cincinnati Bengals. Plus, the standout efforts by Josh Allen and Caleb Williams came at the perfect time for fantasy managers.\n\nOn the other hand, managers with Jonathan Taylor, Matthew Golden and Jaylen Warren weren't as fortunate. All three underperformed this week, which proved costly in many fantasy leagues.\n\nSo, who were the big winners and losers around the league in Week 15? Matt Bowen and Tristan H. Cockcroft offer their analysis.\n\nJump to a topic:\n\nRanking winners | Ranking losers\n\nBiggest injuries and what's next\n\nRanking fantasy winners of Week 15\n1. Bryce Young, QB, and Tetairoa McMillian, WR, Carolina Panthers\nIn Sunday's blow-out win over the Bengals, Young scored 30.5 points (his most since Week 1), throwing for 340 yards and four touchdowns, plus he had one rush for nine yards. McMillian had 34.1 points (his most since Week 4) as he caught five of six targets for 171 yards and two touchdowns. But with two tough upcoming matchups in the fantasy playoffs (@PIT, SEA) plus a Carolina offense that will lean on the run game, managers should level expectations here. Young can be played as a QB2/Superflex starter in Week 16 versus the Steelers, while McMillian fits as a WR2. -- Bowen\n2. Caleb Williams, QB, Chicago Bears\nFacing one of his tougher matchups on the schedule, Williams scored 32.54 fantasy points against the Buffalo Bills on Saturday night, his most in a game since Week 1. Though his Bears ultimately lost 34-28, Williams was largely in command in the game's early stages, and he even chipped in his first rushing score since that season opener. Williams continues to demonstrate his top five positional status, and while his Christmas Day matchup against the Green Bay Packers presents one of his more challenging assignments, he should be up to the task of leading your team in the fantasy semifinals. -- Cockcroft\n\n3. Josh Allen, QB; D.J. Moore, WR; Kahlil Shakir, WR, Buffalo Bills\nIn Saturday night's win over the Bears versus a beat-up secondary, Allen scored 32.54 points -- his second straight game with 30 or more points -- as he threw for 296 yards and four touchdowns (with one interception), while rushing for 47 yards on 7 carries. Moore scored a season-best 29.3 points, catching six of eight targets for 113 yards and two touchdowns -- on end zone throws. Shakir's 25 points were also a season-high, as he caught all five of his targets for 130 yards and a score, plus he rushed for 10 yards on one carry. With Allen playing at an elite level again, Moore (20 or more points in his last two) should be a WR2 in Week 16 versus Denver, while Shakir (three straight games of 20 or more points) fits as a Flex. -- Bowen\n\n4. Chuba Hubbard, RB, Carolina Panthers\nA top candidate for best fantasy value of 2026, Hubbard's 26.0 fantasy points represented the fifth time in the past six weeks alone that he has scored that many. His 182.9 points during that six-week span is a league-leading number, and he now has 329.5 points for the season, a heck of a total for a player who was selected outside of the first 10 rounds of ESPN drafts on average. Hubbard's first of two touchdowns on the day also set an NFL record for the most in a season by any player born outside of the United States, as he hails from Canada. Hubbard remains a clear fantasy RB1 for Week 16 against the Pittsburgh Steelers, and while he has a tough matchup in Week 17 against the Seattle Seahawks, his 56.2 point total against similarly challenging assignments in Weeks 12-13 (@TB, @MIN) demonstrate his ability to succeed in any situation. -- Cockcroft\n\n5. Jordan Love, QB, Green Bay Packers\nLove played a dual-threat role in Sunday's win over the Dolphins, throwing for 215 yards and two touchdowns, plus he rushed for a season-best 47 yards (and a score) on six receptions. Love finished with 27.3 points, his third straight game with 23 or more points. With the Bears -- and their ravaged secondary -- up next on Christmas Day, Love will have QB1 value in Week 16. -- Bowen\n\n6. Malik Nabers, WR, New York Giants\nHe hasn't been the most consistent player since J.J. McCarthy took over as the team's quarterback, but his 13.1 fantasy points per game average in McCarthy's eight starts ranks just outside the position's top 20. Nabers' 21.4 fantasy points in Week 15 were also his best in any of those eight games. His value should vault closer to the top 10 in extremely favorable matchups the next two weeks (at Detroit, at Dallas). -- Cockcroft\n\n7. Sean Tucker, RB, Tampa Bay Buccaneers\nIn his first start of 2026, Tucker played 60% of the offensive snaps and had a 75% rushing share, scoring 21.3 fantasy points. If he's their starter going forward, he shapes up as a high-end fantasy RB2 with RB1 upside, especially for an extremely favorable matchup against the Atlanta Falcons next. -- Cockcroft\n\nRanking fantasy losers of Week 15\n1. Jonathan Taylor, RB, Indianapolis Colts\nIt's not easy to succeed as a running back when your team is down 14-0 less than seven minutes into the game and before you've even had a chance to touch the football. Taylor hardly performed even when given the opportunity, however, getting stuffed on three of his 11 carries and finishing his day with 9.6 fantasy points on 16 touches. He could be in danger of similarly poor game script in a Saturday game against the Bengals, so be cautious regarding him as anything more than a fringe fantasy RB1. -- Cockcroft\n2. Matthew Golden, WR, Green Bay Packers\nAfter back-to-back games of at least 25 points, Golden scored only 8.4 points in the Week 15 win over the Dolphins. Golden caught four of five targets for 38 yards, and he added 10 yards rushing on one attempt. It was a quiet day for Golden, but he gets a positive matchup versus the Bears secondary in Week 16. Golden, who scored 20.3 points in the Week 4 head-to-head game against Chicago, will be a lower-tier WR1 in my rankings. -- Bowen\n\n3. Baker Mayfield, QB; Emeka Egbuka, WR, Tampa Bay Buccaneers\nIn a positive matchup versus the Saints, Mayfield completed just 50% of his passes, throwing for 150 yards - with two interceptions and a fumble - while rushing for 32 yards on four carries. Mayfield finished with just 3.88 points, his lowest total since Week 8. Egbuka caught two of three targets for 23 yards (4.1 points). The second-year receiver (a popular 2026 breakout candidate) has scored fewer than 10 points in four of his last six games, and he's struggled to sustain production all season long. With a Week 16 matchup versus the Falcons, Mayfield will be in my QB2 ranks and Egbuka slides down into the Flex/WR3 range. -- Bowen\n\n4. Jaylen Warren, RB, Pittsburgh Steelers\nHe was stuffed on seven of his 13 rushing attempts and matched his season low with 4.9 fantasy points, continuing a troubling downward trend during the season's second half. Warren scored 15-plus fantasy points in five of his first eight games; he has scored fewer than 10 points in five of six games since and never topped Week 13's 11.7. Rico Dowdle's workload also edged ever closer, as he played 44% of the offensive snaps (Warren played 56%) and carried the football 12 times. It wouldn't be shocking to see the Steelers go with a straight split of the rushing chores between the two, diluting both to RB2/flex candidates despite their extremely favorable schedule (CAR, @TEN). -- Cockcroft\n\n5. Jayden Daniels, QB, Washington Commanders\nDaniels scored 13.78 points in Sunday's upset loss (at home) to the Falcons. Daniels did throw multiple touchdowns for the first time since Week 10, but he also turned the ball over twice (two interceptions), and he managed only 21 yards rushing on six carries. With limited passing numbers (three straight complete games under 200 yards), and a Week 16 matchup versus the Vikings' blitz-happy defense, Daniels should be on the bench in 10-team leagues. --Bowen\n\nInjury impact\nBijan Robinson, RB, Atlanta Falcons\n\nWhat we know: Robinson left the game versus Washington late in the fourth quarter with a knee injury. Robinson was listed as questionable, and remained on the sideline with his pads on, but he did not return to the game.\n\nWhat's next: While we wait for updates, managers can add some insurance here with Falcons No.2 running back Brian Robinson Jr. Available in over 85% of ESPN leagues, Brian would be in-line for a volume role if Bijan has to sit versus the Bucs in Week 16. -- Bowen\n\nCarnell Tate, WR, Tennessee Titans\n\nWhat we know: Tate suffered an ankle injury on a first quarter reception versus the Colts. Tate was deemed questionable to return, but later ruled out for the game. Before exiting, Tate had three receptions for 21 yards (5.1 points).\n\nWhat's next: If Tate can't go for the Week 16 game at Las Vegas, managers can pivot to Elic Ayomanor as a streaming option. Ayomanor caught all six of his targets for 70 yards and a touchdown on Sunday (19 points), and he's had double digit production in four of his last six games. Ayomanor is available in over 90% of ESPN leagues. -- Bowen\n\nDrake London, WR, Atlanta Falcons\n\nWhat we know: London left with a concussion in the second versus the Commanders. London went to the locker room and was ruled out for the game. London saw one target and didn't record a reception.\n\nWhat's next: London will be in concussion protocol this week ahead of the Week 16 game versus the Bucs. If London is down, Jahan Dotson (18 points versus Washington) has value as a Flex/WR3. -- Bowen\n\nZach Charbonnet, RB, Seattle Seahawks\n\nWhat we know: Charbonnet left Saturday's game against the Philadelphia Eagles in the fourth quarter with a concussion. He finished his day with 7.7 fantasy points, his fewest in any game since Week 8, on 16 touches.\n\nWhat's next: Charbonnet will need to clear the league's concussion protocol in time to play the Seahawks' Christmas night game against the Los Angeles Rams, which is a poor matchup. With Jadarian Price (torn ACL, IR) out for the season, the Seahawks would need to lean on Emanuel Wilson and Velus Jones Jr. for that game if Charbonnet is unable to play. Neither is a recommended fantasy option. -- Cockcroft"
+      "body": "It's beginning to look a lot like Christmas, but some NFL teams were more interested in spreading jeers than cheer with their Week 15 postgame trolls.\n\nAmong them were the Carolina Panthers, who dominated the Cincinnati Bengals 45-20 on Sunday.\n\nPanthers quarterback Bryce Young threw for 340 yards and four touchdowns, including two for wide receiver Tetairoa McMillan. McMillan finished with five receptions for 171 yards, 155 of which he had in the first half. Carolina running back Chuba Hubbard added 100 rushing yards and two scores.\n\nIn a battle between two teams with cat namesakes, the Panthers asserted their superiority after the game. They wrote \"Top Cats\" in their victory post, before sharing a graphic of a Bengal tiger's paw stamped with the Panthers' logo.\n\nCarolina then resurfaced comments from Cincinnati wide receiver Ja'Marr Chase earlier in the week. Chase was asked about finding extra motivation knowing that Carolina could clinch the division with a win. Chase said: \"Obviously, we want to crush the dream.\" The wide receiver also said \"there's a lot of space on the field\" in regards to Carolina's defense.\n\nThe Panthers included Chase's quotes in a video with highlights from the game, including a caption that read: \"Whole lotta space for this dub.\"\n\nHere are the top trolls from Week 15.\n\nNew York Giants 21, Cleveland Browns 13\nThe New York Giants picked up a big home win against the Cleveland Browns.\n\nCleveland held a 10-0 halftime lead before New York shut them out until late in the fourth quarter. The Browns had a chance to get the ball back, needing a stop with 1:46 left in the game. However, Giants running back Cam Skattebo iced the game with a 41-yard dash -- pushing his game total to 117 yards plus a touchdown.\n\nNew York used Skattebo to troll Cleveland, sharing an image of the \"I got that dog in me\" meme alongside Skattebo posing with his two dogs. The Giants then posted an edited video of a dog wearing a Giants hat stealing a towel that included \"W\" on it.\n\nAtlanta Falcons 22, Washington Commanders 21\nIt came down to the final minute of the game, but the Atlanta Falcons pulled off a wild road win over the Washington Commanders.\n\nAtlanta regained possession facing a touchdown deficit with 2:10 left in the game. Falcons quarterback Andy Dalton drove the team down the field, connecting on a 29-yard touchdown with Zachariah Branch with 25 seconds left. Commanders quarterback Jayden Daniels then threw an interception, clinching the Falcons' victory.\n\nThe Falcons posted a video of a Commanders fan in the crowd dressed as the Grinch, with the final score below it.\n\nBuffalo Bills 34, Chicago Bears 28\nIn a matchup between two Super Bowl contenders, the Buffalo Bills had a statement victory against the Chicago Bears on Saturday.\n\nBuffalo held Chicago scoreless in the second and third quarters, then put up 17 fourth quarter points to secure the win. Bills quarterback Josh Allen threw for 296 yards and four touchdowns, while Bears quarterback Caleb Williams had 391 passing yards and two total touchdowns.\n\nWhile Buffalo didn't directly troll Chicago after the win, it opted for a collective group to poke fun at: the NFC North. The Bills shared an image of the Grim Reaper going door-by-door, highlighting their four wins against the division this season.\n\nSeattle Seahawks 25, Philadelphia Eagles 17\nThe Seattle Seahawks are winners of three straight after taking down the Philadelphia Eagles.\n\nSeattle utilized a 10-point final frame that also included picking off Philadelphia quarterback Tanner McKee for the victory. Sam Darnold had 221 passing yards and two touchdowns for the Seahawks.\n\nWhen it comes to trolling, the reigning Super Bowl champions aren't afraid to let it all out. Seattle started simple, captioning three separate posts: \"It's a Seattle thing,\" a spin on \"It's a Philly thing,\" then \"Flew in. Took the W\" and finally \"Wit a W,\" referring to \"Wit Whiz,\" a common way of ordering Philly cheesesteaks. The cheesesteak returned in another post as the cheese spelled out a \"W.\"\n\nThis victory marked Seattle's ninth straight including the playoffs against Philadelphia. The Seahawks commemorated that with a \"Declaration of Windepence\" that highlighted each of those final scores. It also wouldn't be a petty post aimed at the city without a spin on the Rocky statue, and Chestnut Street.\n\nSan Francisco 49ers 31, Los Angeles Chargers 21\nThe San Francisco 49ers can't stop winning, this time defeating the Los Angeles Chargers on the road.\n\n49ers quarterback Brock Purdy continued his MVP case, throwing for 327 yards and three touchdowns. Running back Christian McCaffrey led the team with 113 receiving yards plus a touchdown.\n\nSan Francisco kept it simple post game. It shared an edited image of key players in front of the Paul Smith Pink Wall, a tourist attraction in Los Angeles, with an Erewhon smoothie that included a \"49ers\" label. The caption read: \"When in LA.\""
     },
     {
       "story_id": "50842514",
