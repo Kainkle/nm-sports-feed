@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T22:54:02.797781+00:00",
+  "generated_utc": "2026-12-22T23:04:24.128080+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401879203",
@@ -6217,51 +6217,6 @@
       "card": ""
     },
     {
-      "event_id": "espn:basketball:401926139",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-22T21:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:26",
-        "name": "UCLA Bruins",
-        "abbrev": "UCLA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
-        "logo_dark": null,
-        "aliases": [
-          "Bruins",
-          "UCLA",
-          "UCLA Bruins"
-        ],
-        "color": "2774ae"
-      },
-      "away": {
-        "id": "espn:27",
-        "name": "UC Riverside Highlanders",
-        "abbrev": "UCR",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
-        "logo_dark": null,
-        "aliases": [
-          "Highlanders",
-          "UC Riverside",
-          "UC Riverside Highlanders",
-          "UCR"
-        ],
-        "color": "14234F"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "Pauley Pavilion",
-      "detail": "1:57 - 2nd Half",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
       "event_id": "espn:basketball:401929376",
       "sport": "basketball",
       "competition_id": "ncaam",
@@ -6297,9 +6252,54 @@
         "color": "ffc72c"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Mississippi Coast Coliseum",
-      "detail": "3:39 - 2nd Half",
+      "detail": "End of 2nd Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401926139",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-22T21:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:26",
+        "name": "UCLA Bruins",
+        "abbrev": "UCLA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "logo_dark": null,
+        "aliases": [
+          "Bruins",
+          "UCLA",
+          "UCLA Bruins"
+        ],
+        "color": "2774ae"
+      },
+      "away": {
+        "id": "espn:27",
+        "name": "UC Riverside Highlanders",
+        "abbrev": "UCR",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
+        "logo_dark": null,
+        "aliases": [
+          "Highlanders",
+          "UC Riverside",
+          "UC Riverside Highlanders",
+          "UCR"
+        ],
+        "color": "14234F"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "post/Final",
+      "venue": "Pauley Pavilion",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6346,7 +6346,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Acrisure Bounce House",
-      "detail": "End of 1st Quarter",
+      "detail": "11:30 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6360,7 +6360,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-22T23:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:99",
         "name": "LSU Tigers",
@@ -6389,9 +6389,9 @@
         "color": "ce181e"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Pete Maravich Assembly Center",
-      "detail": "Tue, December 22nd at 6:00 PM EST",
+      "detail": "18:38 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -6452,7 +6452,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-22T23:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:2305",
         "name": "Kansas Jayhawks",
@@ -6483,9 +6483,9 @@
         "color": "00669a"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Allen Fieldhouse",
-      "detail": "Tue, December 22nd at 6:00 PM EST",
+      "detail": "19:06 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9975,6 +9975,48 @@
   ],
   "stories": [
     {
+      "story_id": "50862104",
+      "headline": "NBA owners unanimously approve Las Vegas expansion team",
+      "summary": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_173230496_3795245/ss_20261217_173230496_3795245.jpg",
+      "published_utc": "2026-12-22T22:59:14Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+      "stream_url": "",
+      "body": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, the league announced on Tuesday.\n\nThe vote comes a week after ESPN's Shams Charania reported that the team was sold to the Walton Laurie family for $10.5 billion. As part of the deal, the Lauries are committing an extra $2.5 billion to build a new arena in Las Vegas.\n\nSeattle is expected to join Las Vegas as an expansion team, though talks are continuing to close the purchase at an $8 billion valuation, sources told Charania. The goal is to conduct a vote early in 2027, sources said.\n\nThe expansion franchises would bring the NBA to 32 teams, with Seattle and Las Vegas scheduled to join the league for the 2029-30 season, sources told ESPN.\n\n\"Las Vegas is one of the world's most dynamic sports and entertainment markets, and we are thrilled to bring an NBA franchise to the city,\" NBA commissioner Adam Silver said in a statement. \"Nancy and Bill Laurie bring valuable experience as team owners and have deep ties to the Las Vegas community, which they have called home for two decades.\n\n\"They share our commitment to building a first-class organization and delivering an exceptional experience for fans in a new arena designed specifically for NBA basketball.\"\n\nNancy Walton Laurie is the daughter of Walmart co-founder James \"Bud\" Walton. Bill is a former owner of the NHL's St. Louis Blues. The two have a home in Henderson, Nevada, a suburb of Las Vegas, and they have a net worth of $17 billion, according to Forbes. Walton Laurie's sister is Ann Walton Kroenke, whose husband, Stan, is the governor and owner of the Denver Nuggets.\n\nThe NHL had two of its recent expansions come in Las Vegas with the Golden Knights (2017) and Seattle with the Kraken (2021). In the NFL, the Raiders moved to Las Vegas in 2020, and MLB's Athletics are in the process of doing the same for the 2028 season. Las Vegas also has been home to the WNBA's Aces since 2018.\n\nThe Lauries called it a \"tremendous honor\" to bring an NBA franchise to Las Vegas.\n\n\"Las Vegas is one of the world's premier sports destinations, and we look forward to building an organization that reflects the energy, passion and spirit of this incredible community,\" their statement said. \"Our family recognizes the responsibility that comes with NBA ownership and is committed to making fans across Las Vegas proud for generations to come.\""
+    },
+    {
+      "story_id": "50664996",
+      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+      "published_utc": "2026-12-22T22:57:26Z",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "byline": "ESPN",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "stream_url": "",
+      "body": "It's Bakemas time in Massachusetts.\n\nAnn Michael Maye, the wife of New England Patriots quarterback Drake Maye, has commenced her annual Bakemas tradition. On her TikTok account, Ann Michael posts one delicious holiday recipe each day leading up to Christmas, along with Drake's rating of each finished product.\n\nGiven Ann Michael's baking talent, it's no surprise that Bakemas has become a new tradition among Patriots fans. Here's a look at each of her recipes -- and Drake's ratings when he's reviewed them -- for the 2026 edition.\n\nDec. 22: Hot cocoa peppermint cookies\n\nDec. 21: Green Funfetti cookies\n\nDec. 20: Sugar cookie thumb print kiss cookies\n\nDec. 19: Christmas crack crackers\n\nDec. 18: Mini Christmas shortbread cookies\n\nDec. 17: White chocolate cranberry popcorn\n\nDec. 16: Chocolate chunk cookies\n\nDec. 15: White chocolate peppermint cookies\n\nDec. 14: White chocolate cranberry blondies\n\nDec. 13: M&M rolo pretzel\n\nDec. 12: Cinnamon roll snickerdoodle cookies\n\nDec. 10: Football peanut butter blossoms\n\nDrake's rating: Though he didn't verbally share his thoughts, a head nod after the first bite might just cover it.\n\nDec. 9: Cherry pie bars\n\nDec. 8: Mini Pop-Tart cookies\n\nDec. 7: Christmas truffle balls\n\nDec. 6: Chocolate chip cookies with M&Ms\n\nDec. 5: Peppermint bark rice krispies treat\n\nDec. 4: Raspberry pistachio date bark\n\nDec. 3: Red velvet cheesecake brownies\n\nDec. 2: Banana bread\nDrake's rating: Fire, but a \"no\" vote on chocolate chips in banana bread\n\nDec. 1: M&M cookies\nDrake's rating: 9.1"
+    },
+    {
+      "story_id": "50862277",
+      "headline": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
+      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076/dm_261222_COM_SOC_Analysis_Leboeuf_believes_Palmer1076.jpg",
+      "published_utc": "2026-12-22T22:56:26Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50860920",
       "headline": "Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates",
       "summary": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
@@ -9986,49 +10028,7 @@
       "source": "ESPN",
       "link": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
       "stream_url": "",
-      "body": "Diana Taurasi has received just about every basketball honor there is and is in line for one more.\n\nTaurasi leads a list of first-time candidates for the Naismith Basketball Hall of Fame's Class of 2027 that also includes former NBA MVP Derrick Rose, Indiana Pacers coach Rick Carlisle, Utah Jazz executive Danny Ainge, Minnesota Lynx head coach Cheryl Reeve and the 1997-2000 Houston Comets, who won the WNBA's first four titles.\n\n\"The candidates for the Class of 2027 reflect just how many ways there are to shape this game,\" said Jerry Colangelo, chairman of the Naismith Basketball Hall of Fame's board of governors. \"From a dynasty that won the WNBA's first four championships, to players who carried franchises, coaches who built programs from the ground up, and contributors who grew the sport around the world, these nominees have each earned a place in the conversation. We look forward to honoring their stories as the selection process moves ahead.\"\n\nA six-time Olympic gold medalist, three-time WNBA champion and three-time NCAA champion, Taurasi won at every level. The Phoenix Mercury star was a five-time scoring champ, the 2009 WNBA MVP and an 11-time All-Star. She is also the WNBA's all-time leader in points, 3-pointers and free throws.\n\nTaurasi is not the only former No. 1 overall pick eligible for the first time.\n\nFormer MVP Derrick Rose\n\nRose was picked first overall by his hometown Chicago Bulls in the 2008 draft. A 15-year veteran, few players had as meteoric a start to their NBA career as Rose. He won Rookie of the Year, then was named an All-Star his second season and league MVP in his third. The trajectory of his career was forever changed in his fourth season as he suffered an ACL tear in the playoffs and was never the same player again.\n\nDanny Ainge and Rick Carlisle\n\nFormer Boston Celtics teammates Ainge and Carlisle are also up for Hall of Fame induction, but for their work after their playing careers were over.\n\nFrom 2003 to 2021, Ainge worked in the Celtics front office, eventually rising to the title of president of basketball ops. He was the architect of the Celtics' 2008 NBA championship team after executing trades to acquire Kevin Garnett and Ray Allen to team with Paul Pierce. After ending Boston's 22-year title drought, he eventually traded Garnett and Pierce for a package that included the picks that would become Jaylen Brown and Jayson Tatum -- the cornerstones of the Celtics' 2024 title. Ainge is currently CEO of basketball operations and alternate governor for the Jazz.\n\nAfter a five-year playing career that saw him win a title with the Celtics, Carlisle became an assistant coach, first with the New Jersey Nets then the Portland Trail Blazers and Indiana Pacers before he was named head coach of the Detroit Pistons in 2001 and earned NBA Coach of the Year honors in 2002. After Detroit, he had stints with the Pacers, Dallas Mavericks and Pacers again, where he has been the coach since 2021. In 2010, Carlisle led a Dirk Nowitzki-powered Mavs team to the franchise's only championship. The 67-year-old Carlisle served as president of the NBA's Coaches Association for 20 years before stepping down in 2025.\n\nCheryl Reeve\n\nReeve has been the coach of the Minnesota Lynx since 2010, and is a five-time winner of the WNBA's Coach of the Year award. A four-time WNBA champion head coach, Reeve added general manager to her r\u00e9sum\u00e9 in 2017, and in 2022 was elevated to president of basketball operations. She has been honored as the WNBA's executive of the year three times, while still serving as the team's head coach. Reeve also holds the record for most WNBA postseason victories with 52.\n\nHouston Comets\n\nThe 1997-2000 Comets' consideration for Hall of Fame entry is fitting as the team will be relaunched in the upcoming WNBA season. Houston was the league's first dynasty, winning the first four WNBA championships thanks to a Big Three of Cynthia Cooper, Sheryl Swoopes and Tina Thompson. Cooper's retirement and an ACL injury to Swoopes signaled the beginning of the end to the golden age of the Comets. Front office upheaval eventually led to the team being disbanded in 2008. But the name is coming back this WNBA season with the Connecticut Sun moving to Houston and taking over the Comets branding.\n\nOther noteworthy candidates\n\nJennifer Azzi, Blake Griffin and Kelvin Sampson are also among the noteworthy eligible candidates who were finalists for the honor in 2026. As was Rong \"Krystal\" Niu, better known as Chinese American acrobat Red Panda, a staple of NBA halftime shows for over three decades.\n\nThe Class of 2027 will be announced on April 3, with the Hall of Fame enshrinement taking place in Springfield, Massachusetts, on Aug. 21."
-    },
-    {
-      "story_id": "50862236",
-      "headline": "Why these Dolphins DEs are great IDP streaming options in Week 16",
-      "summary": "Why these Dolphins DEs are great IDP streaming options in Week 16",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Dolphins_Defense/dm_261222_Dolphins_Defense.jpg",
-      "published_utc": "2026-12-22T22:50:22Z",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50801947",
-      "headline": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
-      "summary": "The NBA is nearing official expansion into Las Vegas and Seattle. Here's what that means for the league and cities involved.",
-      "image": "https://a.espncdn.com/photo/2018/0927/r438103_1296x729_16-9.jpg",
-      "published_utc": "2026-12-22T22:37:37Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "NBA Insiders",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
-      "stream_url": "",
-      "body": "For the first time since the 2004-05 season, the NBA is expanding.\n\nAfter sources told ESPN's Shams Charania last week that the league has selected ownership groups in Las Vegas and Seattle -- giving the NBA its 31st and 32nd franchises -- the Board of Governors on Tuesday voted unanimously to formally award the Las Vegas expansion team to an ownership group led by Nancy and Bill Laurie. (Sources told Charania that the league's goal is to conduct the formal vote on Seattle in early 2027.)\n\nThe NBA last agreed to expand in 2003, when Charlotte was awarded a franchise to replace the original incarnation of the Hornets, who'd moved to New Orleans after the 2001-02 season. The Bobcats began play two seasons later, and the NBA has been at 30 teams since.\n\nThe new expansion franchises are expected to begin play in 2029-30, bringing NBA basketball back to Seattle for the first time since the 2007-08 season and putting a team in what has been the longtime home of the NBA's summer league.\n\nHere's everything we know so far about Las Vegas, Seattle and the next steps for the NBA's 31st and 32nd teams.\n\nWhat do we know about the ownership group that was awarded the Las Vegas franchise?\nNancy Walton Laurie and her husband, Bill Laurie, lead the group that was awarded the Las Vegas expansion franchise.\n\nThe heiress to the Walmart family fortune is the younger sister of Ann Walton Kroenke, whose husband, Stan Kroenke, owns the Denver Nuggets, Colorado Avalanche and Los Angeles Rams, among others, and is awaiting MLB approval to become owner of the Los Angeles Angels.\n\nThe group won out over the two other finalists in large part because of its strong financial structure and plans to build a world-class arena for the new franchise.\n\nAdding Las Vegas Raiders majority owner Mark Davis and minority owner Egon Durban to the NBA expansion ownership group helped assuage concerns from local leaders about the depth of the Lauries' connections to the city. -- Ramona Shelburne\n\nHow about the Holloway group in Seattle?\nSeattle Kraken owner Samantha Holloway leads a group that also includes Melinda French Gates, Amazon CEO Andy Jassy and former NBA player Jamal Crawford, who is advising the group.\n\nCountless other SuperSonics legends have lined up to support the group, which has created what's essentially a turnkey situation in Seattle with the renovations to Climate Pledge Arena, which was rebuilt a few years ago and hosts the Kraken and the WNBA's Storm. -- Shelburne\n\nWhat do these prices -- $10.5 billion for the Las Vegas franchise and $8 billion for Seattle -- mean for future franchise sales?\nThe NBA's business continues to boom.\n\nThe expansion fees for Las Vegas and Seattle rank among the largest franchise transactions in league history, and they both far outpaced the $6 billion estimate that was widely cited as recently as a few years ago. The only comparable previous franchise sales involved the Los Angeles Lakers, who sold for $10 billion in 2025 and $12.5 billion earlier this year.\n\nBoth expansion prices easily topped the $6.1 billion price for the Boston Celtics in 2025, which is the league's second-largest franchise sale. For perspective, the original Seattle SuperSonics sold for $350 million in 2006 -- just 4.4% of the new Seattle franchise's expansion fee.\n\nThough Las Vegas and Seattle are both lucrative destinations, they would both rank outside the NBA's 10 largest markets. In other words, any current owners who are considering selling their franchises should be thrilled by the size of the winning bids. The baseline price just keeps going up. -- Ben Golliver\n\nWhat are the next steps in the expansion process?\nThe devil is going to be in the details. The NBA, the new owners and the 30 other teams are going to spend the next year or more haggling over the details on how the teams will enter the league. It is not yet clear if some of these terms were part of the historic expansion fees (roughly $600 million per franchise) these two groups are paying.\n\nIn the modern era, expansion teams have never been given a top-three pick in the first draft. The last expansion team, the Charlotte Bobcats were awarded the No. 4 pick (they later traded up to No. 2 and selected Emeka Okafor) in 2004. The last time two teams joined, in 1995 when the Toronto Raptors and Vancouver Grizzlies entered, they were limited to picks No. 6 and 7, respectively. Where the Seattle and Vegas teams pick, and whether they will enter the lottery, will be a negotiation point.\n\nThere is also the matter of the use of the salary cap. The Bobcats were allowed to use 66% of the cap in Year 1 and 75% in Year 2 before getting the full cap in their third season. This was also a negotiating point when the Bobcats paid the then going rate of $300 million to join the league.\n\nPerhaps the biggest issue to decide is the terms of the expansion draft. In the previous two expansion drafts, teams were allowed to protect eight players. But there's a lot within that to negotiate, such as whether restricted free agents or players with contract options would have to be protected.\n\nThere will certainly be discussion about conference realignment and the simplest option could be to have one of the West teams located on the Mississippi River -- New Orleans, Memphis or Minnesota -- be moved to the East. But it is possible other realignment scenarios could be examined over the next three years. -- Brian Windhorst\n\nCommissioner Adam Silver said the plan is for the two teams to enter the league in the 2029-30 season. What preparation happens between now and then?\nThe biggest agenda item concerns the arenas in both cities: The Las Vegas ownership group is expected to build a new one, and Silver said the Seattle group is anticipated to make updates to Climate Pledge Arena, the former home of the SuperSonics.\n\nFrom a marketing standpoint, the franchises must come up with names, color schemes and logos. Silver suggested last week that Seattle would adopt the SuperSonics' previous yellow and green color scheme, and that the Oklahoma City Thunder would hand over the Sonics' history and records to the new franchise.\n\nThere's also the matter of conference structure and alignment. Currently, the NBA's 30 teams are split into two conferences of 15 teams and a total of six divisions of five teams.\n\nSilver said the move to 32 teams probably will require a current Western Conference team to move to the Eastern Conference. The Memphis Grizzlies and Minnesota Timberwolves are among the likeliest candidates.\n\nFrom there, the league plans to reassess its conference structure in a \"holistic\" manner, Silver said. The NBA could follow the NFL's model by dividing its 32 teams into two conferences of 16 teams, with four divisions of four teams within each conference.\n\nBefore the Las Vegas and Seattle teams take the court, the NBA will hold an expansion draft to help the Las Vegas and Seattle franchises fill their rosters. In the most recent expansion draft, which was held in 2004, each existing team was allowed to protect up to eight players from being drafted by the incoming Charlotte franchise. -- Golliver"
-    },
-    {
-      "story_id": "50855946",
-      "headline": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-      "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
-      "published_utc": "2026-12-22T21:21:21Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "ESPN",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "stream_url": "",
-      "body": "Manchester United are poised to reignite their interest in USMNT and Fulham left back Antonee Robinson, while FC Porto midfielder Victor Froholdt is on the radar of Arsenal. Join us for the latest transfer news and rumors from around the globe.\n\nTransfers home page | Men's summer grades | Women's grades\n\nTrending rumors\n\n- Manchester United are poised to reignite their interest in USMNT and Fulham left back Antonee Robinson in January, as per The Sun. The 29-year-old previously worked under United head coach Mauricio Pochettino during his spell in charge of the U.S. and has 18 months remaining on his contract at Craven Cottage. However, Fulham could be reluctant to negotiate with United given that both clubs are embroiled in a Premier League relegation battle.\n\n- Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt, according to Correio da Manh\u00e3. The Gunners are considering submitting an offer to sign the versatile 20-year-old Denmark international in January or at the end of the season. Froholdt recently signed a contract extension until 2031, which saw his release clause increase from \u20ac85 million to \u20ac100 million, and, as things stand, Porto are unwilling to sanction his departure in January unless that clause is met. Mikel Arteta's side are also prioritizing a move for a left winger.\n\n- United have identified Espanyol striker Roberto Fern\u00e1ndez as a potential January transfer target, the Daily Mail reports. The Red Devils reportedly have a \u00a350 million budget for the upcoming window, with Pochettino prioritizing the arrival of a left back and a center back. Director of recruitment Christopher Vivell is exploring options outside the Premier League, despite the club hierarchy's preference for players with experience in the English top flight. United are expected to make three signings in January, with at least one set to arrive on loan, and have reportedly made initial contact with Al Nassr over a potential loan move for center back Mohamed Simakan.\n\n- Bayern Munich are interested in signing Manchester City midfielder Phil Foden, TEAMtalk reports. Bayern head coach Vincent Kompany has greenlit a move for the 26-year-old England international, with whom he played during his time at the Etihad Stadium. Foden's future at City has been the subject of speculation in recent weeks amid increased competition for minutes under new head coach Enzo Maresca.\n\nDone deals\n- Chelsea have announced that their joint all-time top goal scorer Sam Kerr, 33, will return to the club just six months after leaving the club as a free agent in July. Kerr's permanent move will be made official on Jan. 4 and she has signed a 3\u00bd-year contract. Read\n\nESPN sources\n- Richarlison has verbally agreed to join Trabzonspor as Tottenham finalise a deal worth around \u20ac12 million. The 29-year-old's career at Spurs has ground to a halt after he was left out of their 25-man Premier League squad this season having requested to leave the club. Read\n\nOther rumors\n- Liverpool are unwilling to let winger Rio Ngumoha join Bayern Munich in January. (TEAMtalk)\n\n- Chelsea and Bayern Munich are keeping tabs on Tornike Kvaratskhelia -- the brother of PSG star Khvicha -- who is currently under contract at Dinamo Tbilisi. (Sacha Tavolieri)\n\n- Barcelona left back Alejandro Balde would prefer a move to the Premier League over Serie A and his agent, Jorge Mendes, is exploring a potential transfer to Liverpool. (Tuttomercato)\n\n- Al Hilal striker Ollie Watkins is on Manchester United's shortlist. For the time being, however, Saudi sources remain confident that he'll remain in the SPL. (TalkSPORT)\n\n- Manchester United are set to recall young forward Chido Obi to the club after his disappointing loan spell at Willem II. (TalkSPORT)\n\n- Manchester United forward Joshua Zirkzee is emerging as a realistic transfer option for Como. (Matteo Moretto)\n\n- Liverpool winger Federico Chiesa is ready to leave Anfield in January, with his preference being a return to Serie A. (Fabrizio Romano)\n\n- Frosinone have secured a deal to sign striker Paulos Abraham from Hammarby in a \u20ac4 million deal and a medical is set to take place soon. (Fabrizio Romano)\n\n- Sochaux youngster Bakary Diawara is being \"closely monitored\" by Paris FC, Club Brugge and Juventus. (Footmercato)\n\n- Polish youngster Antoni Burkiewicz is attracting interest from the likes of Lazio, Roma and Genoa. (Rudy Galetti)\n\n- Brighton & Hove Albion and Liverpool are vying to sign Newell's Old Boys teenager Jer\u00f3nimo G\u00f3mez Mattar. (Sport Witness)\n\n- Lazio are planning to trigger an option to sign midfielder Davide Frattesi on a permanent deal from Internazionale. (Nicolo Schira)\n\n- Lloyd Kelly, Douglas Luiz and Edon Zhegrova could all leave Juventus in January. (Nicolo Schira)"
+      "body": "Diana Taurasi has received just about every basketball honor there is and is in line for one more.\n\nTaurasi leads a list of first-time candidates for the Naismith Basketball Hall of Fame's Class of 2027 that also includes former NBA MVP Derrick Rose, Indiana Pacers coach Rick Carlisle, Utah Jazz executive Danny Ainge, Minnesota Lynx head coach Cheryl Reeve and the 1997-2000 Houston Comets, who won the WNBA's first four titles.\n\n\"The candidates for the Class of 2027 reflect just how many ways there are to shape this game,\" said Jerry Colangelo, chairman of the Naismith Basketball Hall of Fame's board of governors. \"From a dynasty that won the WNBA's first four championships, to players who carried franchises, coaches who built programs from the ground up, and contributors who grew the sport around the world, these nominees have each earned a place in the conversation. We look forward to honoring their stories as the selection process moves ahead.\"\n\nA six-time Olympic gold medalist, three-time WNBA champion and three-time NCAA champion, Taurasi won at every level. The Phoenix Mercury star was a five-time scoring champ, the 2009 WNBA MVP and an 11-time All-Star. She is also the WNBA's all-time leader in points, 3-pointers and free throws.\n\nTaurasi is not the only former No. 1 overall pick eligible for the first time.\n\nFormer MVP Derrick Rose\n\nRose was picked first overall by his hometown Chicago Bulls in the 2008 draft. A 15-year veteran, few players had as meteoric a start to their NBA career as Rose. He won Rookie of the Year, then was named an All-Star his second season and league MVP in his third. The trajectory of his career was forever changed in his fourth season as he suffered an ACL tear in the playoffs and was never the same player again.\n\nDanny Ainge and Rick Carlisle\n\nFormer Boston Celtics teammates Ainge and Carlisle are also up for Hall of Fame induction, but for their work after their playing careers were over.\n\nFrom 2003 to 2021, Ainge worked in the Celtics front office, eventually rising to the title of president of basketball ops. He was the architect of the Celtics' 2008 NBA championship team after executing trades to acquire Kevin Garnett and Ray Allen to team with Paul Pierce. After ending Boston's 22-year title drought, he eventually traded Garnett and Pierce for a package that included the picks that would become Jaylen Brown and Jayson Tatum -- the cornerstones of the Celtics' 2024 title. Ainge is currently CEO of basketball operations and alternate governor for the Jazz.\n\nAfter a five-year playing career that saw him win a title with the Celtics, Carlisle became an assistant coach, first with the New Jersey Nets then the Portland Trail Blazers and Indiana Pacers before he was named head coach of the Detroit Pistons in 2001 and earned NBA Coach of the Year honors in 2002. After Detroit, he had stints with the Pacers, Dallas Mavericks and Pacers again, where he has been the coach since 2021. In 2010, Carlisle led a Dirk Nowitzki-powered Mavs team to the franchise's only championship. The 67-year-old Carlisle served as president of the NBA's Coaches Association for 20 years before stepping down in 2025.\n\nCheryl Reeve\n\nReeve has been the coach of the Minnesota Lynx since 2010, and is a five-time winner of the WNBA's Coach of the Year award. A four-time WNBA champion head coach, Reeve added general manager to her r\u00e9sum\u00e9 in 2017, and in 2022 was elevated to president of basketball operations. She has been honored as the WNBA's executive of the year three times, while still serving as the team's head coach. Reeve also holds the record for most WNBA postseason victories with 52.\n\nHouston Comets\n\nThe 1997-2000 Comets' consideration for Hall of Fame entry is fitting as the team will be relaunched in the upcoming WNBA season. Houston was the league's first dynasty, winning the first four WNBA championships thanks to a Big Three of Cynthia Cooper, Sheryl Swoopes and Tina Thompson. Cooper's retirement and an ACL injury to Swoopes signaled the beginning of the end to the golden age of the Comets. Front office upheaval eventually led to the team being disbanded in 2008. But the name is coming back this WNBA season with the Connecticut Sun moving to Houston and taking over the Comets branding.\n\nRed Panda\n\nRong \"Krystal\" Niu, better known as Chinese American acrobat Red Panda, has been a staple of halftime shows for 33 years. Her act is composed of her riding on a unicycle and balancing custom-made bowls on her lower leg before flipping them atop her head. She has been a mainstay not just at NBA games but also WNBA and college basketball games.\n\nOther noteworthy candidates\n\nJennifer Azzi, Blake Griffin and Kelvin Sampson are also among the noteworthy eligible candidates who were finalists for the honor in 2026. The Class of 2027 will be announced on April 3, with the Hall of Fame enshrinement taking place in Springfield, Massachusetts, on Aug. 21."
     },
     {
       "story_id": "50859260",
@@ -10143,6 +10143,48 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
+      "story_id": "50801947",
+      "headline": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+      "summary": "The NBA is nearing official expansion into Las Vegas and Seattle. Here's what that means for the league and cities involved.",
+      "image": "https://a.espncdn.com/photo/2018/0927/r438103_1296x729_16-9.jpg",
+      "published_utc": "2026-12-22T22:37:37Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "NBA Insiders",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
+      "stream_url": "",
+      "body": "For the first time since the 2004-05 season, the NBA is expanding.\n\nAfter sources told ESPN's Shams Charania last week that the league has selected ownership groups in Las Vegas and Seattle -- giving the NBA its 31st and 32nd franchises -- the Board of Governors on Tuesday voted unanimously to formally award the Las Vegas expansion team to an ownership group led by Nancy and Bill Laurie. (Sources told Charania that the league's goal is to conduct the formal vote on Seattle in early 2027.)\n\nThe NBA last agreed to expand in 2003, when Charlotte was awarded a franchise to replace the original incarnation of the Hornets, who'd moved to New Orleans after the 2001-02 season. The Bobcats began play two seasons later, and the NBA has been at 30 teams since.\n\nThe new expansion franchises are expected to begin play in 2029-30, bringing NBA basketball back to Seattle for the first time since the 2007-08 season and putting a team in what has been the longtime home of the NBA's summer league.\n\nHere's everything we know so far about Las Vegas, Seattle and the next steps for the NBA's 31st and 32nd teams.\n\nWhat do we know about the ownership group that was awarded the Las Vegas franchise?\nNancy Walton Laurie and her husband, Bill Laurie, lead the group that was awarded the Las Vegas expansion franchise.\n\nThe heiress to the Walmart family fortune is the younger sister of Ann Walton Kroenke, whose husband, Stan Kroenke, owns the Denver Nuggets, Colorado Avalanche and Los Angeles Rams, among others, and is awaiting MLB approval to become owner of the Los Angeles Angels.\n\nThe group won out over the two other finalists in large part because of its strong financial structure and plans to build a world-class arena for the new franchise.\n\nAdding Las Vegas Raiders majority owner Mark Davis and minority owner Egon Durban to the NBA expansion ownership group helped assuage concerns from local leaders about the depth of the Lauries' connections to the city. -- Ramona Shelburne\n\nHow about the Holloway group in Seattle?\nSeattle Kraken owner Samantha Holloway leads a group that also includes Melinda French Gates, Amazon CEO Andy Jassy and former NBA player Jamal Crawford, who is advising the group.\n\nCountless other SuperSonics legends have lined up to support the group, which has created what's essentially a turnkey situation in Seattle with the renovations to Climate Pledge Arena, which was rebuilt a few years ago and hosts the Kraken and the WNBA's Storm. -- Shelburne\n\nWhat do these prices -- $10.5 billion for the Las Vegas franchise and $8 billion for Seattle -- mean for future franchise sales?\nThe NBA's business continues to boom.\n\nThe expansion fees for Las Vegas and Seattle rank among the largest franchise transactions in league history, and they both far outpaced the $6 billion estimate that was widely cited as recently as a few years ago. The only comparable previous franchise sales involved the Los Angeles Lakers, who sold for $10 billion in 2025 and $12.5 billion earlier this year.\n\nBoth expansion prices easily topped the $6.1 billion price for the Boston Celtics in 2025, which is the league's second-largest franchise sale. For perspective, the original Seattle SuperSonics sold for $350 million in 2006 -- just 4.4% of the new Seattle franchise's expansion fee.\n\nThough Las Vegas and Seattle are both lucrative destinations, they would both rank outside the NBA's 10 largest markets. In other words, any current owners who are considering selling their franchises should be thrilled by the size of the winning bids. The baseline price just keeps going up. -- Ben Golliver\n\nWhat are the next steps in the expansion process?\nThe devil is going to be in the details. The NBA, the new owners and the 30 other teams are going to spend the next year or more haggling over the details on how the teams will enter the league. It is not yet clear if some of these terms were part of the historic expansion fees (roughly $600 million per franchise) these two groups are paying.\n\nIn the modern era, expansion teams have never been given a top-three pick in the first draft. The last expansion team, the Charlotte Bobcats were awarded the No. 4 pick (they later traded up to No. 2 and selected Emeka Okafor) in 2004. The last time two teams joined, in 1995 when the Toronto Raptors and Vancouver Grizzlies entered, they were limited to picks No. 6 and 7, respectively. Where the Seattle and Vegas teams pick, and whether they will enter the lottery, will be a negotiation point.\n\nThere is also the matter of the use of the salary cap. The Bobcats were allowed to use 66% of the cap in Year 1 and 75% in Year 2 before getting the full cap in their third season. This was also a negotiating point when the Bobcats paid the then going rate of $300 million to join the league.\n\nPerhaps the biggest issue to decide is the terms of the expansion draft. In the previous two expansion drafts, teams were allowed to protect eight players. But there's a lot within that to negotiate, such as whether restricted free agents or players with contract options would have to be protected.\n\nThere will certainly be discussion about conference realignment and the simplest option could be to have one of the West teams located on the Mississippi River -- New Orleans, Memphis or Minnesota -- be moved to the East. But it is possible other realignment scenarios could be examined over the next three years. -- Brian Windhorst\n\nCommissioner Adam Silver said the plan is for the two teams to enter the league in the 2029-30 season. What preparation happens between now and then?\nThe biggest agenda item concerns the arenas in both cities: The Las Vegas ownership group is expected to build a new one, and Silver said the Seattle group is anticipated to make updates to Climate Pledge Arena, the former home of the SuperSonics.\n\nFrom a marketing standpoint, the franchises must come up with names, color schemes and logos. Silver suggested last week that Seattle would adopt the SuperSonics' previous yellow and green color scheme, and that the Oklahoma City Thunder would hand over the Sonics' history and records to the new franchise.\n\nThere's also the matter of conference structure and alignment. Currently, the NBA's 30 teams are split into two conferences of 15 teams and a total of six divisions of five teams.\n\nSilver said the move to 32 teams probably will require a current Western Conference team to move to the Eastern Conference. The Memphis Grizzlies and Minnesota Timberwolves are among the likeliest candidates.\n\nFrom there, the league plans to reassess its conference structure in a \"holistic\" manner, Silver said. The NBA could follow the NFL's model by dividing its 32 teams into two conferences of 16 teams, with four divisions of four teams within each conference.\n\nBefore the Las Vegas and Seattle teams take the court, the NBA will hold an expansion draft to help the Las Vegas and Seattle franchises fill their rosters. In the most recent expansion draft, which was held in 2004, each existing team was allowed to protect up to eight players from being drafted by the incoming Charlotte franchise. -- Golliver"
+    },
+    {
+      "story_id": "50862236",
+      "headline": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "summary": "Why these Dolphins DEs are great IDP streaming options in Week 16",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Dolphins_Defense/dm_261222_Dolphins_Defense.jpg",
+      "published_utc": "2026-12-22T22:50:22Z",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
+      "stream_url": "",
+      "body": ""
+    },
+    {
+      "story_id": "50862271",
+      "headline": "Are Arsenal's attacking options worst than last season?",
+      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas debate Arsenal's attacking options under Mikel Arteta.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22/dm_261222_COM_SOC_Analysis_Are_ArsenalE28099s_attacking_options_worst_than_last_season3F__GLOBAL_2026-12-22.jpg",
+      "published_utc": "2026-12-22T22:54:50Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50850529",
       "headline": "Chicago Sky hire ex-WNBA player, assistant Roneeka Hodges as associate head coach",
       "summary": "The Chicago Sky announced Monday that they've hired former WNBA player and Connecticut Sun assistant Roneeka Hodges as associate head coach.",
@@ -10155,48 +10197,6 @@
       "link": "https://www.espn.com/wnba/story/_/id/50850529/chicago-sky-hire-roneeka-hodges-associate-head-coach",
       "stream_url": "",
       "body": "The Chicago Sky have hired Roneeka Hodges as associate head coach under Tyler Marsh, the team announced Monday afternoon.\n\nHodges joins the staff after spending the past two seasons as an assistant with the Connecticut Sun. Her WNBA coaching career began in 2022 as an assistant with the New York Liberty, where she spent three seasons and was part of the 2024 championship team. The Liberty went 80-36 during her time in New York and advanced to the Finals twice.\n\n\"Roneeka's coaching philosophy, proven record, and ability to contribute to a winning culture will have a big influence on the Sky,\" Marsh said in a statement. \"I'm confident every player on the Sky in 2027 will be positively impacted by her contributions.\n\nHodges played 15 years in the league after being drafted by the Houston Comets No. 15 in 2005. She played with the Comets, Minnesota Lynx, San Antonio Silver Stars, Indiana Fever, Tulsa Shock and Atlanta Dream, retiring after the 2015 season.\n\n\"Roneeka is one of the brightest young coaching minds working today,\" Sky general manager Jeff Pagliocca said in a statement. \"It's an honor to bring on a fantastic coach who will bring new strategic insights and support our goals to compete at the highest level.\""
-    },
-    {
-      "story_id": "50862222",
-      "headline": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
-      "summary": "Is Brock Purdy a top-10 fantasy QB vs. Chiefs in Week 16?",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16/dm_261222_Is_Brock_Purdy_a_top10_fantasy_QB_vs_Chiefs_in_Week_16.jpg",
-      "published_utc": "2026-12-22T22:45:58Z",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50862222/is-brock-purdy-top-10-fantasy-qb-vs-chiefs-week-16",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50862122",
-      "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-      "summary": "The 76ers, who were already going to be without Joel Embiid, have no ruled LeBron James out for Wednesday night's game against the Rockets.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/fd5c6d26-b604-4515-a862-f156f7071923/fd5c6d26-b604-4515-a862-f156f7071923.jpg",
-      "published_utc": "2026-12-22T22:37:24Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Kris Rhim",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
-      "stream_url": "",
-      "body": "PHILADELPHIA -- LeBron James will miss Wednesday night's game against the Houston Rockets as the Philadelphia 76ers continue to manage his lower back.\n\nThe Sixers will also be without center Joel Embiid, who has a left ankle sprain and a bone bruise, and won't be reevaluated until December 27th.\n\nLosing James for Wednesday is a big blow to a Sixers team that is looking to avoid losing six of its last seven games. James has been this team's most consistent three-point shooter in recent weeks, beginning 4-4 in the first quarter in a loss to the Charlotte Hornets on Monday night.\n\nThe Sixers are 5-1 without James this season and are 2-1 in games where he and Embiid are out. That lone loss came against the Rockets, who gave the Sixers their worst loss of the season last month in a 131-93 drubbing in Houston.\n\nJames is averaging 17.8 points, 6.4 rebounds and 6.5 assists per game this season. Two way forward Rayan Rupert is also doubtful for Wednesday for personal reasons; he missed Monday's loss against the Hornets for the same issue."
-    },
-    {
-      "story_id": "50368109",
-      "headline": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
-      "summary": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
-      "image": "https://a.espncdn.com/photo/2026/1109/r1743726_2500x1405cc.jpg",
-      "published_utc": "2026-12-22T10:41:26Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "Paul Watson",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
-      "stream_url": "",
-      "body": "In soccer leagues over the world, whenever the new season's schedule is announced, fans scour the list of upcoming matches to identify the ones they are looking forward to and those they are dreading. However, they don't do that on the Isles of Scilly; there, every fixture in the entire season is the same.\n\nLocated around 30 miles southwest of the coast of Land's End, itself the most southwestern point of mainland England, the Isles of Scilly is proudly home to the world's smallest football league. There are just two teams, both named after the island's historic fortifications: Garrison Gunners and Woolpack Wanderers.\n\nThe two rivals share the same pitch, Garrison Field. They meet 20 times over the course of the league \"season,\" broken only by the Galley Cup -- a two-legged encounter between the same sides. The curtain-raiser for the new campaign each October is the Charity Shield, and the season finale is the Scillonian Club Cup. Both matches are contested by -- you guessed it -- the Garrison Gunners and Woolpack Wanderers.\n\n- Humbug! Rating 2026's ugliest Christmas sweaters from top soccer teams\n\n- Back to the future: Meet the soccer team that plays all its games tomorrow\n\n- How world record for longest unbeaten streak in men's soccer was broken\n\nThe only times that players from the two clubs get to experience different opposition are the annual visits from a team from the mainland called Mal De Mers (the name means \"seasick\" in French, an allusion to the frequently rough ferry crossing) and competing for the Lyonesse Cup -- the world's smallest football trophy, measuring just 6 millimeters tall (less than a quarter of an inch) -- against Dynamo Choughs from Penzance, the nearest major town across the water. On Boxing Day, there is also the annual Old Men vs. Young Men match. (For these purposes, anyone over 35 is eligible for the Old Men.)\n\nDespite the clear potential for tedium, soccer remains a beloved pastime on St Mary's, the main population center of the Scilly Isles inhabited by around 2,000 people. Indeed, this year may well be the centenary year for organized soccer in the Isles of Scilly. According to the Rec.Sport.Soccer Statistics Foundation (RSSSF) -- a prominent home of historical statistics about the sport -- the first structured tournament on the island took place in the 1925-26 season. That said, other soccer events did take place before that, but records are sparse. Even local historians can't say with any certainty exactly when the first matches were played there.\n\nEach year as October approaches, a traditional meeting takes place to pick the teams, usually over a pint or two of beer in the pub. Two captains volunteer; one will lead the Garrison Gunners, one the Woolpack Wanderers. If neither captain has a strong preference over which team they will take charge of, it is decided by a coin toss. All prospective players for the season are divided into positions and the captains take it in turns to pick, schoolyard-style, until every player has a team.\n\n\"Most players are happy to be either Gunners or Wanderers, but there are those who want to play for one and not the other,\" Isles of Scilly Football League chair Will Lethbridge tells ESPN. \"Usually, it's Arsenal fans who want to play for Garrison Gunners, or Tottenham Hotspur fans who would refuse to wear a Gunners shirt.\n\n\"Some players are superstitious and feel like they always play better for one of the teams than the others, so they try and stick with that side.\"\n\nThis season, the Wanderers started strong by winning a dramatic Charity Shield clash -- battling back from 4-0 down to draw 5-5 after extra time and then winning the penalty shootout, 11-10 -- and then claiming victories in in each their opening three league matches. But the Gunners have emphatically hit back by winning the next seven games, with Sunday's 6-2 win sending them 12 points clear at the top of the league at Christmas.\n\n\"Obviously both teams want to win, but everybody hopes one side doesn't run away with the league,\" Lethbridge says. \"Last season it was very one-sided. Woolpack Wanderers won the Charity Shield and then when the league started the Gunners were unstoppable. It quickly became clear they couldn't be caught.\"\n\nWhen there are just two teams in a league, a lead at the top can quickly become unassailable. Last term, injuries and family commitments left the Wanderers struggling to compete, but this year a new measure has been introduced to try to level things up should one side become too dominant.\n\n\"If we needed one, we are going to have a midseason transfer window,\" Lethbridge says. \"The captains will sit down. A few pints will be bought, maybe a bag of pork scratchings, and they'll work out a way to level the teams up.\"\n\nAs you might expect, the player pool in the Isles of Scilly is limited as many young people leave. There is also a dearth of housing, so for those intending to return to Scilly as adults, the only option is often to live with their parents. In footballing terms, it means there's a reliance on seasonal workers -- 85% of Scilly's economy is tourism, meaning an influx of people between early spring and late autumn -- and tradespeople working on projects on the islands.\n\nAt 46, Matt Thompson is the second-oldest regular player in this year's league -- the oldest is 49 -- and has been playing in the competition since he was 14.\n\n\"Some weeks you can end up with one team having fewer than 11 players,\" Thompson tells ESPN. \"In the old days we used to swap a player over to the other team to even the numbers out, but these days captains don't always do that. It can be a tough afternoon if you end up playing two men down.\n\n\"But there have also been years where there were so many players that not everyone could play each week. We had to have a rotation system. Still, the biggest fear is always that players for one of the teams lose interest if they are having a bad season.\"\n\nThe conditions for the Sunday morning matches are often not for the faint-hearted. Garrison Field is on the high headland, where it's exposed to wild and windy conditions from the Atlantic for much of the year. Unsurprisingly, there are few spectators stood around the sidelines for most of the matches.\n\n\"The wind is a big part of the game here,\" Thompson says. \"Sometimes you launch the ball from a goal kick or free kick, and it comes straight back to you. Despite all that, the standard is surprisingly good.\n\n\"It's proper football, really the opposite of all the big-money Premier League world. The pitches do get waterlogged, too, and that causes a fixture pile-up because we can't play midweek to catch up as we don't have any floodlights.\"\n\nDespite the forbidding conditions and the potential for monotony, football remains a crucial part of the fabric of island life.\n\n\"Scilly is a very happy and fun-loving place, but in winter it is wet and stormy and if you're having a difficult time, it can feel isolated,\" Lethbridge says. \"This weekly chance to play football, talk nonsense and have a drink in the pub is a really important outlet for mental health.\"\n\nOver the years, Scilly's unique league has brought attention to the island. Perhaps most notably, Adidas featured the league in its \"Dream Big\" Euro 2008 campaign, bringing a host of stars including David Beckham, Steven Gerrard and Patrick Vieira to the island.\n\nWhen Scilly won the most recent edition of the Lyonesse Cup -- played every three to four years, like a FIFA World Cup -- in October 2023, they only celebrated with a replica trophy. The original is in the FIFA Museum in Zurich, Switzerland.\n\nAs a result of its evocative story and its media profile, the league gets a regular stream of requests for shirts from around the world. There are also those intrepid enough to visit the Isles of Scilly to see the league firsthand, and possibly even play a part in it.\n\nTourists are allowed to play for a team should a captain find a space for them. This season, the league welcomed Joerg Moelck, a visitor from Leipzig in Germany.\n\nBut getting to the island is no mean feat. He flew to London Heathrow and drove for around five hours to Penzance before taking a helicopter to St. Mary's. The Scillonian III passenger ferry is cheaper, but still costly, and entails nearly three hours of potentially rough seas. This makes a helicopter or a flight an attractive option, but poor visibility leading to cancelled flights is frequently an issue.\n\nMoelck, 53, is a keen goalkeeper and packed his gloves in the hope of being called into action for either the Gunners or Wanderers.\n\n\"Not that many people know about this game in Germany,\" he told ESPN before making the trip for the Nov. 15 fixture. \"I heard about it when the league was recognized in the Guinness Book of World Records [as the world's smallest affiliated football league, in 2016].\n\n\"I've always dreamed of coming to Scilly. I'm paying my respects to these people who do this for the love of the game, and if I can get a game that's even better.\"\n\nMoelck got his wish, as he was drafted to play in goal for the Wanderers. But it was hardly a dream debut -- the Gunners won 9-3.\n\n\"Poor Joerg spent a lot of time getting the ball out the net,\" says Lethbridge. \"[He] made some great saves and [the result] wasn't his fault at all ... Just one of those days.\"\n\nThe Isles of Scilly occupy a place on the bucket list of many a ground-hopping soccer fan, and there are not many places in the world where you could end up pulling on boots and getting involved in the game you've traveled to see. Yet, as the years pass, it has become steadily harder to fill the teamsheets, so visitors are warmly welcomed.\n\nAnything that helps ensure the world's smallest league continues pitting two teams against each other, as well as the elements, for another century."
     },
     {
       "story_id": "50858473",
