@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T01:05:11.884921+00:00",
+  "generated_utc": "2026-12-23T01:15:01.462387+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401874836",
@@ -3979,7 +3979,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Acrisure Bounce House",
-      "detail": "9:35 - 4th Quarter",
+      "detail": "7:23 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3993,7 +3993,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-22T23:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:99",
         "name": "LSU Tigers",
@@ -4022,9 +4022,9 @@
         "color": "ce181e"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Pete Maravich Assembly Center",
-      "detail": "1:15 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4440,7 +4440,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Capital One Arena",
-      "detail": "5:36 - 2nd Quarter",
+      "detail": "1:13 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4484,9 +4484,9 @@
         "color": "72293c"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Simon Skjodt Assembly Hall",
-      "detail": "Halftime",
+      "detail": "19:42 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4500,7 +4500,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-23T01:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:18",
         "name": "Nashville Predators",
@@ -4530,7 +4530,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Bridgestone Arena",
       "detail": "",
       "game_number": 1,
@@ -4546,7 +4546,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-23T01:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:25",
         "name": "Dallas Stars",
@@ -4576,7 +4576,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "American Airlines Center",
       "detail": "",
       "game_number": 1,
@@ -4592,7 +4592,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-23T01:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:30",
         "name": "Minnesota Wild",
@@ -4622,7 +4622,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Grand Casino Arena",
       "detail": "",
       "game_number": 1,
@@ -4674,7 +4674,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-23T01:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:25",
         "name": "Oklahoma City Thunder",
@@ -4704,9 +4704,9 @@
         "color": "1d428a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Paycom Center",
-      "detail": "Tue, December 22nd at 8:00 PM EST",
+      "detail": "10:57 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9345,6 +9345,24 @@
     }
   ],
   "replays": [
+    {
+      "id": "nflv:3129",
+      "title": "New England Patriots vs. Kansas City Chiefs - Full Game Replay - NFL Week 15 - December 21, 2026",
+      "date": "2026-12-21",
+      "sport": "american-football",
+      "competition": "NFL",
+      "replay_url": "https://ok.ru/videoembed/17364189579948",
+      "replay_candidates": [
+        {
+          "url": "https://ok.ru/videoembed/17364189579948",
+          "label": "OK.ru",
+          "part": false,
+          "live": false
+        }
+      ],
+      "poster": "",
+      "source_url": "https://nfl-video.com/new-england-patriots-vs-kansas-city-chiefs-full-game-replay-nfl-week-15-december-21-2026"
+    },
     {
       "id": "ffr:761",
       "title": "Devin Haney vs. Liam Paro - Full Fight Replay - December 19, 2026 Boxing",
