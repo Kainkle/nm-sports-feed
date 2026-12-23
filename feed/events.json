@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-23T05:01:34.323925+00:00",
+  "generated_utc": "2026-12-23T05:12:25.106163+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401874836",
@@ -4720,7 +4720,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-23T01:40Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:264",
         "name": "Washington Huskies",
@@ -4751,9 +4751,9 @@
         "color": "ffc627"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Independence Stadium",
-      "detail": "1:56 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4767,7 +4767,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-23T02:30:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:24",
         "name": "Anaheim Ducks",
@@ -4797,7 +4797,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "FINAL/OK",
       "venue": "Honda Center",
       "detail": "",
       "game_number": 1,
@@ -4843,7 +4843,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Climate Pledge Arena",
       "detail": "",
       "game_number": 1,
@@ -4891,7 +4891,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Galen Center",
-      "detail": "7:41 - 2nd Half",
+      "detail": "3:24 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4937,7 +4937,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Chase Center",
-      "detail": "11:29 - 3rd Quarter",
+      "detail": "6:23 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8314,6 +8314,28 @@
   ],
   "shows": [
     {
+      "id": "ww:c8d0ad29126cd7abaf7fe289c88d0640",
+      "title": "NJPWWORLD RADIO WK21 SP 12/23/2026",
+      "date": "2026-12-23",
+      "replay_url": "https://dailywrestling.cc/embed/wpjn/12-23-2026/select-post-1/1/1",
+      "replay_candidates": [
+        {
+          "url": "https://dailywrestling.cc/embed/wpjn/12-23-2026/select-post-1/1/1",
+          "label": "Source 1 \u2013 Mstream (Japanese) \u2014 Live HD (CH 33)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wpjn/12-23-2026/select-post-1/1/2",
+          "label": "Source 1 \u2013 Mstream (Japanese) \u2014 Live SD (CH 34)",
+          "part": false,
+          "live": false
+        }
+      ],
+      "poster": "",
+      "source_url": "https://watch-wrestling.eu/njpwworld-radio-wk21-sp-12-23-2026/c8d0ad29126cd7abaf7fe289c88d0640"
+    },
+    {
       "id": "ww:wwe-nxt-live-1k",
       "title": "WWE NxT 12/22/26 \u2013 December 22, 2026",
       "date": "2026-12-22",
@@ -9351,24 +9373,6 @@
     }
   ],
   "replays": [
-    {
-      "id": "nflv:3129",
-      "title": "New England Patriots vs. Kansas City Chiefs - Full Game Replay - NFL Week 15 - December 21, 2026",
-      "date": "2026-12-21",
-      "sport": "american-football",
-      "competition": "NFL",
-      "replay_url": "https://ok.ru/videoembed/17364189579948",
-      "replay_candidates": [
-        {
-          "url": "https://ok.ru/videoembed/17364189579948",
-          "label": "OK.ru",
-          "part": false,
-          "live": false
-        }
-      ],
-      "poster": "",
-      "source_url": "https://nfl-video.com/new-england-patriots-vs-kansas-city-chiefs-full-game-replay-nfl-week-15-december-21-2026"
-    },
     {
       "id": "ffr:761",
       "title": "Devin Haney vs. Liam Paro - Full Fight Replay - December 19, 2026 Boxing",
