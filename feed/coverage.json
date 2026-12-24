@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-24T01:15:47.668812+00:00",
+  "generated_utc": "2026-12-24T01:26:00.449745+00:00",
   "window_days": 2,
-  "total_events": 136,
+  "total_events": 139,
   "competitions": [
     {
       "competition": "aew",
@@ -208,14 +208,14 @@
       "competition": "nba",
       "name": "NBA",
       "sport": "basketball",
-      "events": 30,
+      "events": 33,
       "date_range": [
         "2026-12-22",
         "2026-12-26"
       ],
-      "explicit_status": 30,
+      "explicit_status": 33,
       "status_coverage_pct": 100,
-      "both_logos": 30,
+      "both_logos": 33,
       "logo_coverage_pct": 100,
       "live_now": 11
     },
@@ -232,7 +232,7 @@
       "status_coverage_pct": 100,
       "both_logos": 11,
       "logo_coverage_pct": 100,
-      "live_now": 1
+      "live_now": 2
     },
     {
       "competition": "ncaam",
@@ -412,23 +412,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "espn:football/nfl",
-      "date": "2026-12-23",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261223: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
-    {
-      "source": "espn:basketball/nba",
-      "date": "2026-12-22",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261222: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    },
-    {
-      "source": "espn:basketball/wnba",
-      "date": "2026-12-23",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/scoreboard?dates=20261223: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
