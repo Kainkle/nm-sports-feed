@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T19:30:35.112688+00:00",
+  "generated_utc": "2026-12-24T19:40:25.265559+00:00",
   "window_days": 2,
   "total_events": 139,
   "competitions": [
@@ -232,7 +232,7 @@
       "status_coverage_pct": 100,
       "both_logos": 11,
       "logo_coverage_pct": 100,
-      "live_now": 0
+      "live_now": 1
     },
     {
       "competition": "ncaam",
@@ -412,41 +412,11 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "motogp",
-      "date": "2026-12-21",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-22",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-23",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-24",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-25",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
     "boxing": "Matchroom only; Top Rank / PBC / Golden Boy uncovered"
-  },
-  "live_intersection": {
-    "live_events": 0,
-    "carried": 0
   },
   "replay_items": {
     "total": 2,
