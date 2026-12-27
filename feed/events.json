@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T20:53:34.651758+00:00",
+  "generated_utc": "2026-12-27T21:10:43.719938+00:00",
   "events": [
     {
       "event_id": "espn:football:401874415",
@@ -2381,7 +2381,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-27T18:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:1",
         "name": "Atlanta Falcons",
@@ -2411,9 +2411,9 @@
         "color": "bd1c36"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Mercedes-Benz Stadium",
-      "detail": "3:27 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2427,7 +2427,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-27T18:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:15",
         "name": "Miami Dolphins",
@@ -2457,9 +2457,9 @@
         "color": "0080c6"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Hard Rock Stadium",
-      "detail": "1:56 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2473,7 +2473,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-27T18:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:18",
         "name": "New Orleans Saints",
@@ -2503,55 +2503,9 @@
         "color": "a40227"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Caesars Superdome",
-      "detail": "8:05 - 4th Quarter",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:football:401873151",
-      "sport": "football",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "start_utc": "2026-12-27T18:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:20",
-        "name": "New York Jets",
-        "abbrev": "NYJ",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "logo_dark": null,
-        "aliases": [
-          "Jets",
-          "NYJ",
-          "New York",
-          "New York Jets"
-        ],
-        "color": "115740"
-      },
-      "away": {
-        "id": "espn:17",
-        "name": "New England Patriots",
-        "abbrev": "NE",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-        "logo_dark": null,
-        "aliases": [
-          "NE",
-          "New England",
-          "New England Patriots",
-          "Patriots"
-        ],
-        "color": "002a5c"
-      },
-      "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
-      "venue": "MetLife Stadium",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2597,7 +2551,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "Acrisure Stadium",
-      "detail": "5:03 - 4th Quarter",
+      "detail": "0:18 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2641,9 +2595,55 @@
         "color": "472a08"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "M&T Bank Stadium",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "End of 4th Quarter",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:football:401873151",
+      "sport": "football",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "start_utc": "2026-12-27T18:00Z",
+      "status": "final",
+      "home": {
+        "id": "espn:20",
+        "name": "New York Jets",
+        "abbrev": "NYJ",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+        "logo_dark": null,
+        "aliases": [
+          "Jets",
+          "NYJ",
+          "New York",
+          "New York Jets"
+        ],
+        "color": "115740"
+      },
+      "away": {
+        "id": "espn:17",
+        "name": "New England Patriots",
+        "abbrev": "NE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "logo_dark": null,
+        "aliases": [
+          "NE",
+          "New England",
+          "New England Patriots",
+          "Patriots"
+        ],
+        "color": "002a5c"
+      },
+      "source": "espn:football/nfl",
+      "source_status": "post/Final",
+      "venue": "MetLife Stadium",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2657,7 +2657,7 @@
       "competition_id": "eng.1",
       "competition_name": "Premier League",
       "start_utc": "2026-12-27T19:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:384",
         "name": "Crystal Palace",
@@ -2684,9 +2684,9 @@
         "color": "e20520"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Selhurst Park",
-      "detail": "90'+6'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2700,7 +2700,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-27T19:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2184",
         "name": "Duquesne Dukes",
@@ -2731,9 +2731,9 @@
         "color": null
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "UPMC Cooper Fieldhouse",
-      "detail": "1:40 - 2nd Half",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2866,9 +2866,9 @@
         "color": null
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Chaifetz Arena",
-      "detail": "0:29 - 1st Half",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2912,9 +2912,9 @@
         "color": "007ac1"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Toyota Center (Houston)",
-      "detail": "5:33 - 1st Quarter",
+      "detail": "End of 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2961,7 +2961,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Bernard G. Johnson Coliseum",
-      "detail": "9:58 - 1st Half",
+      "detail": "3:52 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2975,7 +2975,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-27T21:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:2244",
         "name": "George Mason Patriots",
@@ -3005,9 +3005,9 @@
         "color": null
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "EagleBank Arena",
-      "detail": "Sun, December 27th at 4:00 PM EST",
+      "detail": "15:57 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3021,7 +3021,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-27T21:05Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:13",
         "name": "Las Vegas Raiders",
@@ -3051,9 +3051,9 @@
         "color": "4495d2"
       },
       "source": "espn:football/nfl",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Allegiant Stadium",
-      "detail": "Sun, December 27th at 4:05 PM EST",
+      "detail": "12:00 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -7058,32 +7058,32 @@
   ],
   "stories": [
     {
-      "story_id": "50894003",
-      "headline": "Pochettino: I want Rashford to stay at Manchester United",
-      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
-      "published_utc": "2026-12-27T20:51:44Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "stream_url": "",
-      "body": ""
-    },
-    {
-      "story_id": "50858086",
-      "headline": "Fantasy football Week 16 inactives: Who is playing, who is out?",
-      "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1764014_1296x729_16-9.jpg",
-      "published_utc": "2026-12-27T20:15:45Z",
+      "story_id": "50867730",
+      "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764712_608x342_16-9.jpg",
+      "published_utc": "2026-12-27T21:08:36Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
-      "byline": "Michael F. Florio",
+      "byline": "NFL Nation",
       "source": "ESPN",
-      "link": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+      "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
       "stream_url": "",
-      "body": "Biggest concerns for Week 16\nPlayers with early Sunday starts\nACTIVE\n\nKyle Pitts Sr., TE, Falcons (foot): Pitts was limited at practice this week but off the injury report. He is active for Week 16. Consider him to be a streaming option as the Buccaneers allow the seventh-most yards and fantasy points to tight ends. However, he does brings more volatility with Daniel Jones starting at quarterback. He should see an increase in usage with Drake London out.\n\nJeremiyah Love, RB, Cardinals (ankle): Love was activated off the IR this week. He does not carry an injury designation and is active this week for a strong matchup against the Saints, albeit on a likely snap count. While we are not sure exactly how the workload will be distributed, the fact that New Orleans is one of the three most generous defenses in RB rushing yards, touchdowns and fantasy points allowed, both Love and Tyler Allgeier are in play as flex options.\n\nDon't forget to check these out: Mike Clay's Playbook | Week 16 Buzz\n\nWeek 16 Rankings | Matchup rankings for Week 16\n\nOfficial Sunday inactives should begin coming in approximately 90 minutes before the scheduled kickoff times: around 11:30 a.m. ET for the early games and 2:30 p.m. ET for the late-afternoon games.\n\nRefresh often for the latest information.\n\nQuinshon Judkins, RB, Browns (concussion): Judkins returned to practice in full fashion this week. He is off the injury report and active Sunday. He should regain his spot as lead back for the Browns and is a fantasy RB2 in a tough matchup against the Ravens. Expect Dylan Sampson to handle the passing-down work, making him a flex option for those in deeper leagues.\n\nKC Concepcion, WR, Browns (knee): Concepcion was limited at practice this week, but that's nothing new for him this season. He is off the final report and\u202factive for Week 16. Consider him to be a WR2 against the Ravens, who allow the seventh-most WR fantasy points.\n\nOllie Gordon II, RB, Dolphins (ankle): Gordon returned to practice this week and was able to get off the final injury report, meaning he\u202fis active for Week 16. He is in the RB2/flex range against the Chargers, who allow the seventh-most RB fantasy points.\n\nRhamondre Stevenson, RB, Patriots (knee): Stevenson was limited at practice all week but is active for Week 16. Consider him to be a solid RB2 for fantasy football purposes. He has surpassed 15 fantasy points in three of his past four games, with four catches in each of those games. The Jets rank top 10 in terms of the most rushing yards and fantasy points allowed per game to RBs.\u202fAdditionally, TreVeyon Henderson\u202fdid not practice this week and is once again out.\n\nTommy DeVito, QB, Patriots (chest): DeVito was limited at practice, but is indeed active for Week 16, once again playing through pain. Still, some preferred streaming QB options would be Fernando Mendoza, Spencer Rattler and Baker Mayfield.\n\nChris Boswell, K, Steelers (back): After missing last week, Boswell was limited at practice to open this week. However, he was elevated to full participation on Thursday and was not on the final injury report. He is active for Week 16. Boswell is more volatile as the Steelers have a QB (Will Howard) making his first NFL start. Ideally, fantasy managers should look elsewhere for their fantasy kicker.\n\nPlayers with late Sunday starts\nACTIVE\n\nBrock Bowers, TE, Raiders (ankle): Bowers continues to be limited in action to open weeks but was elevated to full participation on Thursday. He continues to suit up and is active once again this week. He is a \"must start\" in fantasy football.\n\nPlayers on Sunday night\nTrevor Lawrence, QB, Jaguars (concussion): Lawrence returned to full practice Wednesday and has cleared the league's concussion protocol. He will play Sunday night in a fantastic matchup against the Cowboys, who allow the fourth-most QB fantasy points. He is a QB1 who should be started this week.\n\nBhayshul Tuten, RB, Jaguars (ankle/foot): Tuten was limited to open the week but is off the injury report and will play in Week 16. He should be started against the Cowboys, who allow the most rushing yards and RB fantasy points. They have also allowed the fifth-most RB rushing touchdowns. Get Tuten, who has seen 20-plus carries in three of his past four games, into lineups.\n\nPlayers on Monday night\nAmon-Ra St. Brown, WR, Lions (ribs): St. Brown exited early last week and did not practice to start this week. He did practice in a limited fashion on Friday and Saturday. His status is up in the air for Monday night. If he were to play, fantasy managers should obviously start him, even with the added risk. However, you cannot risk taking a zero, so make sure to put St. Brown in your flex spot and have a pivot option in place. Options from this game who could be on the waiver wire in your league include Tyrone Tracy Jr, Isaac TeSlaa or Malachi Fields.\n\nRuled out before Sunday\nBijan Robinson, RB, Falcons (knee): Robinson did not practice this week and has been ruled out for Week 16. Brian Robinson Jr. will start in his place. Brian should see volume, but this is a tough matchup against Tampa Bay, ranked in the bottom 10 in rushing yards and RB fantasy points allowed. Plus, you cannot bank on passing-game usage and there will be a new QB (Daniel Jones) for the Falcons. Consider Brian to be a volume flex play with the hope of him finding the end zone.\n\nDrake London, WR, Falcons (concussion): London was limited at practice to open the week. He remains in the league's concussion protocol and is out for Week 16. Some potential replacement options are Harrison Wallace III, Elic Ayomanor, Xavier Restrepo or Tre Tucker.\n\nMichael Mayer, TE, Raiders (knee): Mayer did not practice at all this week and has been ruled out for Week 16. While he was a streaming option earlier in the season, he has reached double-digit fantasy points just once since Week 9. This could mean more targets for Tre Tucker, who is an upside streaming option this week against the Titans, who allow explosive pass plays to WRs at the third-highest rate.\n\nMason Rudolph, QB, Steelers (hamstring): Rudolph is out for Week 16 and is expected to miss multiple games. Will Howard will start in his place in what will be his first NFL start. That makes it tough to trust any of the Pittsburgh pass catchers. Even in a favorable matchup against the Panthers, DK Metcalf is merely a \"boom-or-bust\" flex option.\n\nPat Freiermuth, TE, Steelers (knee/hamstring): Freiermuth did not practice at all this week and is out for Week 16. Darnell Washington will likely be the top tight end for Pittsburgh with him out. There are many better streaming options available, such as Gunnar Helm, Juwan Johnson, Tommy Tremble, Kyle Pitts Sr., Hunter Henry, Eli Raridon or Dalton Kincaid.\n\nMike Evans, WR, 49ers (Achilles): Evans put up good numbers last week, but left early once again. He has not been 100% for some time now and did not practice Wednesday or Thursday this week. He is out for Week 16.\n\nDeebo Samuel Sr., WR, 49ers (shoulder): Samuel has not practiced this week and is also ruled out for Week 16. Keenan Allen will see increased usage in the undermanned passing game, but due to the tough matchup against Kansas City, he is just a WR3/flex option. Expect bigger days from George Kittle and Christian McCaffrey.\n\nCarnell Tate, WR, Titans (ankle): Tate did not practice this week and is out for Week 16. The Raiders rank top five for the most yards, touchdowns and fantasy points allowed to WRs. They also give up explosive pass plays to receivers at the highest rate. As such, both Elic Ayomanor and Xavier Restrepo become upside flex plays."
+      "body": "After one game on Christmas Eve and three on Christmas Day, the Bengals routed the Colts to kick off the weekend NFL action. Samaje Perine led a rejuvenated Bengals ground game, and Anthony Richardson Sr. became the first player with five turnovers in a game this season. In the nightcap Saturday, the Commanders helped their playoff hopes with a comeback win over the Vikings.\n\nThe early window Sunday featured backup quarterbacks galore, including Jets rookie Cade Klubnik stepping in for an injured Geno Smith. Klubnik threw for 260 and two touchdowns to shut out the Patriots, who played backup quarterback Tommy DeVito.\n\nOur NFL Nation reporters react to all the action, answering lingering questions coming out of each game. Fantasy football analysts Matt Bowen and Tristan Cockcroft also have fantasy takeaways from each matchup.\n\nLet's get to it with the biggest lessons from the weekend.\n\nJump to:\n\nNE-NYJ | WSH-MIN | CIN-IND\n\nCatch up on Thursday-Friday:\n\nLAR-SEA | BUF-DEN\n\nGB-CHI | HOU-TEN\n\nN.Y. Jets 34, New England 0\nCatch up on the action: Box score | Recap\n\nJets\nDid the Jets save Aaron Glenn's job with their dominant win? It sure looks that way. Glenn, who appeared to be a goner when the team was 2-8, has won four of his past five games to double last season's win total. Sunday was significant for two reasons: It marked only the second time in Glenn's 34-game tenure that the Jets beat a team with a winning record. Also, they showed resilience by playing most of the game without QB Geno Smith (knee), who was injured late in the first quarter. Rookie Cade Klubnik was fantastic in relief. This was a resounding statement by the Jets' players in support of Glenn, who finally has his signature win.\n\nTrend to watch: For the second week in a row, the Jets owned a 17-0 halftime lead. How rare is that? The last time they held consecutive 17-plus-point halftime leads was 2000, when Glenn was a starting cornerback, Bill Parcells was the GM and Woody Johnson was in his first season as owner. -- Rich Cimini\n\nNext game: vs. Vikings (Sunday, 1 p.m. ET)\n\nPatriots\nHow concerning was this performance for their playoff run? It was a total meltdown. All the energy and good vibes from the team's Monday night comeback win in Kansas City were extinguished, which spark questions which Patriots team is going to show up over the final two weeks. Among the top areas of concern were the defense losing its poise in the first half, continued struggles stopping the run, pass protection breakdowns from offensive tackles Will Campbell and Morgan Moses, a limited Tommy DeVito-led passing offense, and a lost Marcus Jones fumble on a punt return. Through Week 16, the Patriots have shown they can beat the NFL's best teams, but also lose badly to others who are out of the playoff race.\n\nMost surprising performance: Defensive tackle Milton Williams was penalized three times in the first quarter for a total of 45 yards -- unnecessary roughness, facemask and roughing the passer. The final penalty came on a play in which Williams appeared to be making the case to officials that he was blocked/pushed into QB Geno Smith, who remained down after Williams barreled into his lower legs. -- Mike Reiss\n\nNext game: vs. Broncos (Sunday, 8:20 p.m. ET)\n\nFantasy football takeaway: Jets RB Braelon Allen has outperformed Breece Hall for much of the year, but especially so over the past two weeks. Allen has scored 20-plus fantasy points in both games, while Hall has totaled 13.9. Allen's hefty usage is a promising sign ahead of a tough-as-nails matchup against the Vikings, for which he should be a borderline RB2/flex. -- Cockcroft\n\nWashington 17, Minnesota 10\nCatch up on the action: Box score | Recap\n\nCommanders\nDoes Washington really have a chance to make the playoffs? Yes, especially if the Giants lose at Detroit on Monday night. That would leave the Commanders one game out of first place with two to play. But they likely need to beat Jacksonville (away) and Dallas (home) to have a shot. The confounding part is that the Commanders have beaten Seattle, Cincinnati and Minnesota with a road win over the Giants. The Commanders have also lost to Indianapolis, Tennessee and Atlanta. But one thing they've done is respond, and Saturday's win gave them their fourth straight victory after a loss this season.\n\nMost surprising performance: Running back Jacory Croskey-Merritt rushed for 128 yards on 23 carries against the NFL's 12th-best run defense. The Commanders used two- and three-tight end sets on 46 of their 53 plays and wore down the Vikings -- as was their plan. Croskey-Merritt ran with patience and vision, but the run blocking was good. -- John Keim\n\nNext game: at Jaguars (Saturday, 4:30 p.m. ET)\n\nVikings\nAre we sure the Vikings will make the playoffs? In the biggest picture, the Vikings are a 10-win team in a conference that has only five teams with more than eight wins. It would take quite a surge from the Rams and/or Packers to overtake them, even if the Vikings don't win another game. But the Vikings have now missed two consecutive chances to clinch with a victory. They are 4-5 after a 6-0 start and, at the very least, aren't performing at a playoff level as the postseason approaches. Fans at U.S. Bank Stadium booed loudly throughout the second half, directed mostly at the offense, and the tension around the team is high.\n\nTrend to watch: For only the fifth time in 83 games under coach Kevin O'Connell, the Vikings had more designed runs (18) than dropbacks (15) in the first half Saturday, a dramatic response to their inability to protect quarterback Kirk Cousins in a loss last week to the Detroit Lions. It worked at times, but ultimately, the Vikings set a season high with seven consecutive scoreless drives -- two of which ended in red zone turnovers -- after taking a 10-0 lead. -- Kevin Seifert\n\nNext game: at Jets (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: Commanders RB Jacory Croskey-Merritt scored a season-high 21.2 points in Saturday night's win. Croskey-Merritt was decisive and physical with the ball versus a tough Minnesota defensive front, rushing 23 times for 128 yards and a touchdown and adding one reception for 14 yards. The Jaguars' run defense looms next week (No. 1 versus opposing running backs), however, Croskey-Merritt has rushed for at least 100 yards in two of his past three games, and the Commanders should bring another run-heavy approach to the game plan. Managers can play Croskey-Merritt as a lower-tier RB2 on the road in Week 16. -- Bowen\n\nCincinnati 41, Indianapolis 23\nCatch up on the action: Box score | Recap\n\nBengals\nDid the Bengals inspire real confidence? Even after Saturday's win, that might be a bit of a stretch for a couple of reasons. For starters, Joe Burrow doesn't appear to be 100%. He was limited all week because of a rib injury and had just one completion of 15-plus air yards, per Next Gen Stats. Cincinnati took care of business against a Colts team that committed a slew of turnovers, but Saturday still doesn't answer whether the Bengals are a consistent team. Cincinnati is .500 during the past six weeks and hasn't had back-to-back wins since Week 10.\n\nKey stat to know: Samaje Perine's 58-yarder set a record in the Zac Taylor era. It was the longest rush by a Bengals player since Taylor was hired in 2019, breaking the mark Trayveon Williams set in 2020 with a 55-yarder. With starter Chase Brown out, Perine rushed for a career-high 137 yards and had two total touchdowns (one rushing, one receiving).\n\nBest quote out of the locker room: Burrow: \"Still didn't feel like I did much today. But that's great. You get four touchdowns, you only throw the ball 23 times and you win 41 to whatever the score was. I'll take that every day of the week. -- Ben Baby\n\nNext game: vs. Ravens (Thursday, 8:15 p.m. ET)\n\nColts\nAfter four starts, who is the real Anthony Richardson Sr.? The Colts were very encouraged by the performance of Anthony Richardson Sr. in his first two starts after the team's decision to move on from veteran Daniel Jones. But in Richardson's third and fourth starts, including Saturday, he has opened the door to some of the same questions that dogged him in his first two seasons in the lineup. Richardson's five-turnover performance -- the first for any player in the NFL this season -- undermined so much of the good he did earlier this month. Richardson is scheduled to be a free agent after the season, and this stint as a starter was seen as an audition. Saturday felt like a big blow.\n\nMost surprising performance: The score doesn't reflect it, but the Colts' defense kept the Bengals' high-octane offense in check despite widespread injuries across the unit. The defense held up in sudden-change situations to force field goals multiple times. But eventually, the deluge of turnovers proved too much to overcome, and the proverbial dam broke. The Colts actually outgained the Bengals by a significant margin: 383 yards to 299.\n\nBest quote out of the locker room: Richardson on his struggles after a strong first two starts: \"Everybody was high on me after the [Eagles] game and you can't really focus on the highs of the highs. Now I'm experiencing the lows of the lows right now and it's just up to me to keep being consistent with my work, keep putting the work in, keep trying to be the best version of myself for this squad.\" -- Stephen Holder\n\nNext game: at Browns (Sunday, 1 p.m. ET)\n\nFantasy football takeaway: -- Filling in for Brown, Perine set career highs with his 166 yards from scrimmage and 31.6 fantasy points. Four of his 20 carries went for double-digit yardage, and he totaled 51 more yards than expected (per Next Gen Stats). It was a well-timed performance by Perine (a UFA this offseason), and if he gets another chance to start in Week 17 against the Ravens -- a tougher matchup -- he'd be a high-end fantasy RB2. -- Cockcroft"
+    },
+    {
+      "story_id": "50813212",
+      "headline": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+      "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action/dm_261223_Arteta_wont_rush_Bukayo_Saka_back_into_Arsenal_action.jpg",
+      "published_utc": "2026-12-27T21:05:40Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "PA",
+      "source": "ESPN",
+      "link": "http://www.espn.com/soccer/report/_/gameId/401878735",
+      "stream_url": "",
+      "body": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.\n\nMax Dowman was awarded his second Premier League start at the same venue where he made his first, on the final day of last season, the same afternoon the Gunners lifted the trophy in south London.\n\nDowman twice attempted to open the scoring in the first half, but it was Kai Havertz who finally broke the deadlock in the 71st minute, an opener cancelled out by Disasi's header nine minutes later.\n\nThe result also rescues the Eagles from dropping back down to the foot of the table, where they sit second-from-bottom, separated by Ipswich below them and Fulham above them on goal difference alone.\n\nArsenal were looking to restore a six-point lead over Manchester City at the top of the table, but the draw saw them finish the day just four points ahead of Enzo Maresca's side."
     },
     {
       "story_id": "50892707",
@@ -7226,32 +7226,32 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
-      "story_id": "50851408",
-      "headline": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-      "summary": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764659_1296x729_16-9.jpg",
-      "published_utc": "2026-12-27T20:43:48Z",
-      "competition_id": "eng.1",
-      "competition_name": "Premier League",
-      "byline": "ESPN",
-      "source": "ESPN",
-      "link": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "stream_url": "",
-      "body": "The Premier League continues after Boxing Day's feast of seven games.\n\nIn the day's first game, Chelsea striker Jo\u00e3o Pedro returned to the side and scored a hat trick against Frank Lampard's Coventry City in a 3-1 win, but then went off injured.\n\nThen, struggling Manchester United managed to get off the foot of the table, beating Nottingham Forest 2-0 at Old Trafford through goals from Youri Tielemans and Marcus Rashford.\nTo close out the day, Crystal Palace cross the River Thames for a London derby at Arsenal, who have their sights set on solidifying their advantage at the top of the table.\n\nThree big games and a day full of coverage: Join ESPN for live updates, instant analysis and insights into all the day's action."
-    },
-    {
       "story_id": "50893338",
       "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
       "summary": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764652_1296x729_16-9.jpg",
-      "published_utc": "2026-12-27T20:10:44Z",
+      "published_utc": "2026-12-27T21:02:42Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "byline": "Rich Cimini",
       "source": "ESPN",
       "link": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
       "stream_url": "",
-      "body": "EAST RUTHERFORD, N.J. -- New York Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter and was ruled out for the second half Sunday against the New England Patriots at MetLife Stadium.\n\nSmith was furious as he limped off the field, screaming at the Patriots' defense. He went down while dropping back to pass in the end zone, where defensive tackle Milton Williams rolled into his knees. Clearly, Smith felt it was a cheap shot.\n\nWilliams was penalized for roughing the passer, his third personal foul of the game -- and it was only late in the first quarter.\n\nSmith was replaced by rookie Cade Klubnik, who made his third relief appearance of the season.\n\nThe injury occurred on the second series of the game. Smith threw a 22-yard touchdown on the first series, giving the Jets a 7-0 lead.\n\nKlubnik led the Jets to a 17-0 halftime lead, their largest against the Patriots since 1999."
+      "body": "EAST RUTHERFORD, N.J. -- New York Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter and was ruled out for the second half Sunday against the New England Patriots at MetLife Stadium.\n\nSmith was furious as he limped off the field, screaming at the Patriots' defense. He went down while dropping back to pass in the end zone, where defensive tackle Milton Williams rolled into his knees. Clearly, Smith felt it was a cheap shot.\n\nWilliams was penalized for roughing the passer, his third personal foul of the game -- and it was only late in the first quarter.\n\nSmith was replaced by rookie Cade Klubnik, who made his third relief appearance of the season.\n\nThe injury occurred on the second series of the game. Smith threw a 22-yard touchdown on the first series, giving the Jets a 7-0 lead.\n\nKlubnik led the Jets to a 17-0 halftime lead, their largest against the Patriots since 1999. He finished the game 18 of 27 for 260 yards with two touchdown passes as the Jets completed the shutout, winning 34-0."
+    },
+    {
+      "story_id": "50894003",
+      "headline": "Pochettino: I want Rashford to stay at Manchester United",
+      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27/dm_261227_COM_SOC_Analysis_Pochettino3A_I_want_Rashford_to_stay_at_Manchester_United_GLOBAL_2026-12-27.jpg",
+      "published_utc": "2026-12-27T20:51:44Z",
+      "competition_id": "eng.1",
+      "competition_name": "Premier League",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
+      "stream_url": "",
+      "body": ""
     },
     {
       "story_id": "50890572",
