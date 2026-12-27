@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T03:34:02.152101+00:00",
+  "generated_utc": "2026-12-27T03:43:39.763949+00:00",
   "events": [
     {
       "event_id": "espn:football:401874415",
@@ -1427,7 +1427,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "TD Garden",
       "detail": "",
       "game_number": 1,
@@ -1519,7 +1519,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Centre Bell",
       "detail": "",
       "game_number": 1,
@@ -1657,7 +1657,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "FINAL/OK",
+      "source_status": "OFF/OK",
       "venue": "Grand Casino Arena",
       "detail": "",
       "game_number": 1,
@@ -1750,7 +1750,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Mountain America Stadium",
-      "detail": "4:24 - 4th Quarter",
+      "detail": "1:06 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1800,7 +1800,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-27T01:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:15",
         "name": "Washington Capitals",
@@ -1830,7 +1830,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Capital One Arena",
       "detail": "",
       "game_number": 1,
@@ -1846,7 +1846,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-27T01:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:4",
         "name": "Chicago Bulls",
@@ -1876,9 +1876,9 @@
         "color": "1d428a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "United Center",
-      "detail": "32.5 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1892,7 +1892,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-27T01:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:6",
         "name": "Dallas Mavericks",
@@ -1922,9 +1922,9 @@
         "color": "29127a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "American Airlines Center",
-      "detail": "38.8 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1970,7 +1970,7 @@
       "source": "espn:football/nfl",
       "source_status": "in/In Progress",
       "venue": "U.S. Bank Stadium",
-      "detail": "10:03 - 4th Quarter",
+      "detail": "6:20 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "SlOn5TvKoDg",
       "replay_url": "",
@@ -2122,7 +2122,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-27T03:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:12",
         "name": "LA Clippers",
@@ -2152,9 +2152,9 @@
         "color": "5d76a9"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Intuit Dome",
-      "detail": "Sat, December 26th at 10:30 PM EST",
+      "detail": "10:52 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2994,7 +2994,7 @@
         "id": "espn:14632",
         "name": "McDaniel Green Terror",
         "abbrev": "MCD",
-        "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
+        "logo": null,
         "logo_dark": null,
         "aliases": [
           "Green Terror",
