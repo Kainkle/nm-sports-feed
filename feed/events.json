@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T05:25:48.934921+00:00",
+  "generated_utc": "2026-12-27T05:36:14.968679+00:00",
   "events": [
     {
       "event_id": "espn:football:401874415",
@@ -1984,7 +1984,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-27T03:00:00Z",
-      "status": "live",
+      "status": "unknown",
       "home": {
         "id": "nhl:20",
         "name": "Calgary Flames",
@@ -2014,7 +2014,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "OVER/OK",
       "venue": "Scotiabank Saddledome",
       "detail": "",
       "game_number": 1,
@@ -2060,7 +2060,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Crypto.com Arena",
       "detail": "",
       "game_number": 1,
@@ -2154,7 +2154,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Intuit Dome",
-      "detail": "34.0 - 3rd Quarter",
+      "detail": "9:06 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2994,7 +2994,7 @@
         "id": "espn:14632",
         "name": "McDaniel Green Terror",
         "abbrev": "MCD",
-        "logo": "",
+        "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
         "logo_dark": null,
         "aliases": [
           "Green Terror",
@@ -7399,16 +7399,46 @@
       "id": "ww:7e07f483573134e0e69399574dbc1db4",
       "title": "DDT RING FINALE 2026 ~DDT\u2019s Final Event of the Year~ 12/27/2026",
       "date": "2026-12-27",
-      "replay_url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/1/1",
+      "replay_url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/2/1",
       "replay_candidates": [
         {
-          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/1/1",
-          "label": "Source 1 \u2013 Mstream \u2014 Live HD (CH 81)",
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/2/1",
+          "label": "OK.ru HD \u2014 Full Show",
           "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/3/1",
+          "label": "Other Hosts \u2014 Abyss (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/3/2",
+          "label": "Other Hosts \u2014 StreamW (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/3/3",
+          "label": "Other Hosts \u2014 NetU (SD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/1/1",
+          "label": "Dailymotion HD \u2014 Part 1",
+          "part": true,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/userorup/12-27-2026/select-post-1/1/2",
+          "label": "Dailymotion HD \u2014 Part 2",
+          "part": true,
           "live": false
         }
       ],
-      "poster": "",
+      "poster": "https://watch-wrestling.eu/wp-content/uploads/2023/04/Watch-DDT-Pro-wrestling-Full-Show-Online.jpg",
       "source_url": "https://watch-wrestling.eu/ddt-ring-finale-2026-ddts-final-event-of-the-year-12-27-2026/7e07f483573134e0e69399574dbc1db4"
     },
     {
