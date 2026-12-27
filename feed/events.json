@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T00:34:03.008571+00:00",
+  "generated_utc": "2026-12-27T00:44:40.419198+00:00",
   "events": [
     {
       "event_id": "espn:football:401874415",
@@ -1166,7 +1166,7 @@
       "competition_id": "nfl",
       "competition_name": "NFL",
       "start_utc": "2026-12-26T21:30Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:11",
         "name": "Indianapolis Colts",
@@ -1196,9 +1196,9 @@
         "color": "fb4f14"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Lucas Oil Stadium",
-      "detail": "1:57 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1212,7 +1212,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-26T22:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:26",
         "name": "Utah Jazz",
@@ -1242,9 +1242,9 @@
         "color": "0c2340"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Delta Center",
-      "detail": "3.0 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1291,7 +1291,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Hancock Whitney Stadium",
-      "detail": "12:45 - 3rd Quarter",
+      "detail": "8:56 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1383,7 +1383,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Barclays Center",
-      "detail": "7:11 - 3rd Quarter",
+      "detail": "3:25 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1703,9 +1703,9 @@
         "color": "d91244"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Kia Center",
-      "detail": "3:53 - 1st Quarter",
+      "detail": "End of 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -1719,7 +1719,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-27T00:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:2116",
         "name": "UCF Knights",
@@ -1748,9 +1748,9 @@
         "color": "5e0a2f"
       },
       "source": "espn:football/college-football",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Mountain America Stadium",
-      "detail": "Sat, December 26th at 7:30 PM EST",
+      "detail": "10:46 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2994,7 +2994,7 @@
         "id": "espn:14632",
         "name": "McDaniel Green Terror",
         "abbrev": "MCD",
-        "logo": null,
+        "logo": "https://a.espncdn.com/guid/b9ddfb0f-8725-3c08-8ca1-a7c2e93b30d7/logos/default.png",
         "logo_dark": null,
         "aliases": [
           "Green Terror",
