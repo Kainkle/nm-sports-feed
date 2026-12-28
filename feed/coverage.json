@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-28T16:22:57.165331+00:00",
+  "generated_utc": "2026-12-28T16:33:42.997769+00:00",
   "window_days": 2,
-  "total_events": 188,
+  "total_events": 154,
   "competitions": [
     {
       "competition": "aew",
@@ -206,14 +206,14 @@
       "competition": "nba",
       "name": "NBA",
       "sport": "basketball",
-      "events": 38,
+      "events": 22,
       "date_range": [
         "2026-12-25",
         "2026-12-30"
       ],
-      "explicit_status": 38,
+      "explicit_status": 22,
       "status_coverage_pct": 100,
-      "both_logos": 38,
+      "both_logos": 22,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -221,14 +221,14 @@
       "competition": "ncaaf",
       "name": "College Football",
       "sport": "football",
-      "events": 10,
+      "events": 2,
       "date_range": [
-        "2026-12-26",
-        "2026-12-30"
+        "2026-12-28",
+        "2026-12-28"
       ],
-      "explicit_status": 10,
+      "explicit_status": 2,
       "status_coverage_pct": 100,
-      "both_logos": 10,
+      "both_logos": 2,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -251,14 +251,14 @@
       "competition": "nfl",
       "name": "NFL",
       "sport": "football",
-      "events": 15,
+      "events": 5,
       "date_range": [
         "2026-12-25",
-        "2026-12-29"
+        "2026-12-27"
       ],
-      "explicit_status": 15,
+      "explicit_status": 5,
       "status_coverage_pct": 100,
-      "both_logos": 15,
+      "both_logos": 5,
       "logo_coverage_pct": 100,
       "live_now": 0
     },
@@ -412,7 +412,38 @@
       "live_now": 0
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "source": "espn:football/nfl",
+      "date": "2026-12-27",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "espn:football/nfl",
+      "date": "2026-12-28",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261228: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "espn:football/college-football",
+      "date": "2026-12-26",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261226: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "espn:football/college-football",
+      "date": "2026-12-29",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261229: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "espn:basketball/nba",
+      "date": "2026-12-27",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261227: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "espn:basketball/nba",
+      "date": "2026-12-28",
+      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261228: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
