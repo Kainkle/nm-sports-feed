@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T02:32:41.546777+00:00",
+  "generated_utc": "2026-12-29T02:43:29.621405+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401878737",
@@ -3613,7 +3613,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Amerant Bank Arena",
       "detail": "",
       "game_number": 1,
@@ -3629,7 +3629,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-29T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:15",
         "name": "Washington Capitals",
@@ -3659,7 +3659,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Capital One Arena",
       "detail": "",
       "game_number": 1,
@@ -3675,7 +3675,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-29T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:12",
         "name": "Carolina Hurricanes",
@@ -3705,7 +3705,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Lenovo Center",
       "detail": "",
       "game_number": 1,
@@ -3721,7 +3721,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-29T00:00:00Z",
-      "status": "live",
+      "status": "unknown",
       "home": {
         "id": "nhl:52",
         "name": "Winnipeg Jets",
@@ -3751,7 +3751,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "OVER/OK",
       "venue": "Canada Life Centre",
       "detail": "",
       "game_number": 1,
@@ -3892,7 +3892,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "11:02 - 4th Quarter",
+      "detail": "7:04 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4021,7 +4021,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "TD Garden",
-      "detail": "11:39 - 3rd Quarter",
+      "detail": "7:22 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4067,7 +4067,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Pete Maravich Assembly Center",
-      "detail": "8:23 - 2nd Half",
+      "detail": "4:00 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4111,9 +4111,9 @@
         "color": "003c7f"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Ford Field",
-      "detail": "1:10 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4159,7 +4159,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "1:42 - 1st Quarter",
+      "detail": "10:10 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4205,7 +4205,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "McKale Center at ALKEME Arena",
-      "detail": "7:58 - 1st Half",
+      "detail": "3:33 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4219,7 +4219,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-29T02:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:23",
         "name": "Vancouver Canucks",
@@ -4249,7 +4249,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Rogers Arena",
       "detail": "",
       "game_number": 1,
@@ -9477,6 +9477,20 @@
   ],
   "stories": [
     {
+      "story_id": "50905136",
+      "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
+      "summary": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
+      "image": "https://a.espncdn.com/photo/2026/0520/r1661024_608x342_16-9.jpg",
+      "published_utc": "2026-12-29T02:33:34Z",
+      "competition_id": "nfl",
+      "competition_name": "NFL",
+      "byline": "Ben Baby",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
+      "stream_url": "",
+      "body": "CINCINNATI -- Bengals quarterback Joe Burrow saw stars ahead of last Saturday's game against the Indianapolis Colts.\n\nStripes, too, after he was trapped underneath a giant American flag.\n\nSpeaking to reporters two days later, Burrow described the experience of being covered by the flag as it was being unfurled across the field at Lucas Oil Stadium for the national anthem.\n\nBurrow said he was on the field warming up during his normal pregame routine. The most mundane of events during a typical NFL game day.\n\n\"Then, they decided to run me over with the flag,\" Burrow said.\n\nIt's unknown when the incident occurred, and Burrow estimates it lasted \"over a minute and a half, for sure.\" At the very least, longer than Burrow wanted it to be.\n\n\"I just started trying to claw my way out of it,\" Burrow said. \"Just felt like an endless scratch and claw because they were pulling me that way. So, I just took a squat and accepted my fate until I saw some daylight and got out of there.\"\n\nBurrow was eventually rescued in time for the rest of the pregame pageantry. Then, despite playing with sore ribs, he threw four touchdowns and helped the Bengals pick up a needed 41-23 victory over the Colts. Because of that win and other results over the weekend, Cincinnati can clinch its first playoff berth and AFC North title since 2022 with a win over the Baltimore Ravens on Thursday."
+    },
+    {
       "story_id": "50902680",
       "headline": "Nuggets grant veteran DeMar DeRozan his release",
       "summary": "The Nuggets granted veteran wing DeMar DeRozan his release on Monday, ending the partnership less than halfway through DeRozan's lone season in Denver.",
@@ -9488,21 +9502,7 @@
       "source": "ESPN",
       "link": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
       "stream_url": "",
-      "body": "The Denver Nuggets granted veteran wing DeMar DeRozan his release on Monday, ending the partnership less than halfway through DeRozan's lone season in Denver.\n\nIf he clears waivers, DeRozan (currently on a $3.9 million veteran minimum deal) will be an unrestricted free agent eligible to sign with any team.\n\nDeRozan had a handful of helpful sequences as a member of Denver's revamped bench, but the fit between player and organization never materialized considering the reduced role the 18-year veteran was struggling to accept.\n\nThe Nuggets recently completed a trade that altered their rotation, sending out starting wing Aaron Gordon for Rui Hachimura, Derrick Jones Jr. and Kris Dunn -- three rotation players that created a logjam ahead of DeRozan.\n\nIn the second game after the trade, DeRozan was limited to six first-half minutes and removed himself from the game after halftime, leaving the team and eventually getting his release.\n\n\"It happens,\" Nuggets star Nikola Jokic said. \"I'm sad. But that's his decision. I still think he's a great player -- 15th on the all-time scoring list.\"\n\nAfter a brief period as a reserve in his rookie season, DeRozan started all 1,187 games he played in during over the past 16 seasons, producing in a high-usage capacity for the Toronto Raptors, San Antonio Spurs, Chicago Bulls and Sacramento Kings.\n\nBut DeRozan was released by Sacramento this summer, a cost-cutting move because only $10 million of his $25.7 million salary was guaranteed. That sent him into unrestricted free agency, where he eventually landed on a veteran minimum deal with the Nuggets that included an expectation that he'd slide into a bench role.\n\nDeRozan was a major part of the picture to open Denver's season, playing 24 or more minutes his first five games. But as coach David Adelman continued to tinker with his struggling bench, DeRozan's opportunity slowly eroded, generating frustration.\n\n\"I have nothing ill to say about him,\" Adelman said. \"But stuff happens in professional sports.\"\n\nDeRozan served as a reserve in all 26 of his Nuggets games, averaging 9.8 points in 20.4 minutes after 14 straight seasons averaging at least 18 points in at least 30 minutes.\n\nAfter DeRozan left the Nuggets before the Christmas game, a few teammates expressed hope he could return to the fold. But DeRozan and the Nuggets opted for a divorce.\n\n\"We're good,\" Nuggets guard Jamal Murray said. \"I'll let him speak for himself, but I talked to him. Hopefully, he's in good spirits now.\""
-    },
-    {
-      "story_id": "50905136",
-      "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
-      "summary": "Before throwing four touchdowns against the Colts, the Bengals quarterback had to navigate an unexpected pregame obstacle.",
-      "image": "https://a.espncdn.com/photo/2026/0520/r1661024_608x342_16-9.jpg",
-      "published_utc": "2026-12-29T02:17:25Z",
-      "competition_id": "nfl",
-      "competition_name": "NFL",
-      "byline": "Ben Baby",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts",
-      "stream_url": "",
-      "body": "CINCINNATI -- Cincinnati Bengals quarterback Joe Burrow saw stars ahead of last Saturday's game against the Indianapolis Colts.\n\nStripes, too. Because he was trapped underneath a giant American flag.\n\nSpeaking to reporters two days later, Burrow described the experience of being engulfed by the flag as it was being unfurled across the field at Lucas Oil Stadium for the national anthem.\n\nAs Burrow tells the story, he was on the field warming up like he has for every game during his seven-year career. The most mundane of events during a typical NFL gameday.\n\n\"Then they decided to run me over with the flag,\" Burrow said.\n\nThe exact time that the star quarterback was beneath Old Glory is unknown. Burrow estimates it was \"over a minute and a half, for sure.\" At the very least, longer than Burrow wanted to be.\n\n\"I just started trying to claw my way out of it,\" Burrow said. \"Just felt like an endless scratch and claw because they were pulling me that way. So I just took a squat and accepted my fate until I saw some daylight and got out of there.\"\n\nBurrow was eventually rescued in time for the rest of the pre-game pageantry. Then, with a set of sore ribs, he threw four touchdowns and helped the Bengals pick up a needed 41-23 victory over the Colts. Because of that win and other results over the weekend, Cincinnati can clinch its first playoff berth and AFC North title since 2022 with a win over the Baltimore Ravens on New Year's Eve."
+      "body": "The Denver Nuggets granted veteran wing DeMar DeRozan his release on Monday, ending the partnership less than halfway through DeRozan's lone season in Denver.\n\nIf he clears waivers, DeRozan (currently on a $3.9 million veteran minimum deal) will be an unrestricted free agent eligible to sign with any team.\n\nDeRozan had a handful of helpful sequences as a member of Denver's revamped bench, but the fit between player and organization never materialized considering the reduced role the 18-year veteran was struggling to accept.\n\n\"The way it ended is not the way I wanted it to,\" coach David Adelman told reporters. \"I said this last week, but respect for him is obviously very high, all-time player in this generation. He felt like he was having a hard time finding his rhythm with the minutes he was playing, and they were short-burst minutes.\"\n\nThe Nuggets recently completed a trade that altered their rotation, sending out starting wing Aaron Gordon for Rui Hachimura, Derrick Jones Jr. and Kris Dunn -- three rotation players that created a logjam ahead of DeRozan.\n\nIn the second game after the trade, DeRozan was limited to six first-half minutes and removed himself from the game after halftime, leaving the team and eventually getting his release.\n\n\"In the conversations that happened with him, through the front office, his agent, his people, myself, leadership here, I just think we all agreed it just was better to move on, instead of pulling him through this when he wasn't happy with the situation,\" Adelman said.\n\nAfter a brief period as a reserve in his rookie season, DeRozan started all 1,187 games he played in during over the past 16 seasons, producing in a high-usage capacity for the Toronto Raptors, San Antonio Spurs, Chicago Bulls and Sacramento Kings.\n\nBut DeRozan was released by Sacramento this summer, a cost-cutting move because only $10 million of his $25.7 million salary was guaranteed. That sent him into unrestricted free agency, where he eventually landed on a veteran minimum deal with the Nuggets that included an expectation that he'd slide into a bench role.\n\nDeRozan was a major part of the picture to open Denver's season, playing 24 or more minutes his first five games. But as coach David Adelman continued to tinker with his struggling bench, DeRozan's opportunity slowly eroded, generating frustration.\n\nDeRozan served as a reserve in all 26 of his Nuggets games, averaging 9.8 points in 20.4 minutes after 14 straight seasons averaging at least 18 points in at least 30 minutes.\n\nAfter DeRozan left the Nuggets before the Christmas game, a few teammates expressed hope he could return to the fold. But DeRozan and the Nuggets opted for a divorce.\n\n\"Like I said, I have full respect for him as a professional, more importantly as a person, and the way he acted here,\" Adelman said. \"I couldn't think of anything that he did wrong, even in the situation in L.A. A lot of guys do that. A lot of guys go to the back and try to figure themselves out, and in a weird way, I think he was trying to not be seen in front of the team in a frustrated way, because he cares about the team winning.\""
     },
     {
       "story_id": "50905241",
@@ -9645,20 +9645,6 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
-      "story_id": "50905088",
-      "headline": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
-      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/bb0f7110-e596-48aa-91d0-20f06a50b76a/bb0f7110-e596-48aa-91d0-20f06a50b76a.jpg",
-      "published_utc": "2026-12-29T01:13:51Z",
-      "competition_id": "nba",
-      "competition_name": "NBA",
-      "byline": "Anthony Slater",
-      "source": "ESPN",
-      "link": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
-      "stream_url": "",
-      "body": "The Golden State Warriors consider star guard Stephen Curry day-to-day because of a right knee bone bruise, which provides a significant sigh of relief for the organization after he hyperextended that knee in Sunday night's 105-104 win over the Minnesota Timberwolves.\n\nCurry didn't travel to Phoenix and missed Monday night's game against the Suns, staying in San Francisco to undergo an MRI.\n\nThe results revealed no structural damage, and team sources are confident that this will be a brief absence for Curry. The Warriors next play Wednesday night at home against the Houston Rockets before two off days and a Saturday night home game against the Brooklyn Nets.\n\nCurry sustained the injury in the late stages of the win over the Timberwolves. Trailing 101-100 with 2:40 left, Curry leaped for a crucial defensive rebound under his own basket, and his knee bent slightly backward when he landed awkwardly, sending him limping in pain toward the sideline while the home crowd groaned in concern.\n\nWarriors coach Steve Kerr called timeout, and Curry limped straight to the locker room, followed by trainer Drew Yoder, a signal that Curry's night was done.\n\nBut the Timberwolves called timeout after only four more seconds of game action, and Curry emerged from the tunnel during the break as the crowd gave him a standing ovation.\n\n\"He didn't have to convince me [to let him play],\" Kerr said. \"I was putting him back in the game.\"\n\nCurry entered, played the final 2:29 and helped lead the Warriors to a needed comeback win, bumping their record to 16-16. Golden State is 12-7 with Curry in the lineup this season and 4-9 when he sits.\n\nCurry missed two months late last season because of persistent pain, swelling and a bone bruise in his right knee."
-    },
-    {
       "story_id": "50905521",
       "headline": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
       "summary": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
@@ -9671,6 +9657,20 @@
       "link": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
       "stream_url": "",
       "body": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.\n\nJeremiah Trotter Jr. was injured during the Philadelphia Eagles' 17-13 loss to the Houston Texans last Thursday night, a source told NFL Network's Mike Garafolo on Monday morning. Josiah Trotter sustained his torn ACL during the Tampa Bay Buccaneers' 26-9 victory over the Atlanta Falcons on Sunday, sources told ESPN's Adam Schefter on Monday night.\n\nThe nature of both brothers' knee injuries was revealed through MRIs.\n\nThe Eagles' Trotter, 24, was enjoying a breakout third season. The linebacker leads the team with 61 solo tackles and is second in total tackles (97), while also adding 1.5 sacks.\n\nThe Buccaneers' Trotter, 21, has 133 tackles in his rookie season -- fourth among rookie linebackers behind only the Tennessee Titans' Anthony Hill Jr. (146), the Miami Dolphins' Jacob Rodriguez (143) and the Washington Commanders' Sonny Styles (139). He also has two sacks and an interception.\n\nThe Buccaneers selected Josiah Trotter in the second round (No. 48) in the 2026 NFL draft. Jeremiah Trotter Jr. was a fifth-round selection (No. 155) by the Eagles in the 2024 draft.\n\nThe brothers are the sons of Eagles Hall of Famer Jeremiah Trotter, a four-time Pro Bowl selection and a first team All-Pro (2000)."
+    },
+    {
+      "story_id": "50905088",
+      "headline": "Warriors' Stephen Curry day-to-day with right knee bone bruise",
+      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/bb0f7110-e596-48aa-91d0-20f06a50b76a/bb0f7110-e596-48aa-91d0-20f06a50b76a.jpg",
+      "published_utc": "2026-12-29T01:13:51Z",
+      "competition_id": "nba",
+      "competition_name": "NBA",
+      "byline": "Anthony Slater",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nba/story/_/id/50905088/warriors-stephen-curry-day-day-right-knee-bone-bruise",
+      "stream_url": "",
+      "body": "The Golden State Warriors consider star guard Stephen Curry day-to-day because of a right knee bone bruise, which provides a significant sigh of relief for the organization after he hyperextended that knee in Sunday night's 105-104 win over the Minnesota Timberwolves.\n\nCurry didn't travel to Phoenix and missed Monday night's game against the Suns, staying in San Francisco to undergo an MRI.\n\nThe results revealed no structural damage, and team sources are confident that this will be a brief absence for Curry. The Warriors next play Wednesday night at home against the Houston Rockets before two off days and a Saturday night home game against the Brooklyn Nets.\n\nCurry sustained the injury in the late stages of the win over the Timberwolves. Trailing 101-100 with 2:40 left, Curry leaped for a crucial defensive rebound under his own basket, and his knee bent slightly backward when he landed awkwardly, sending him limping in pain toward the sideline while the home crowd groaned in concern.\n\nWarriors coach Steve Kerr called timeout, and Curry limped straight to the locker room, followed by trainer Drew Yoder, a signal that Curry's night was done.\n\nBut the Timberwolves called timeout after only four more seconds of game action, and Curry emerged from the tunnel during the break as the crowd gave him a standing ovation.\n\n\"He didn't have to convince me [to let him play],\" Kerr said. \"I was putting him back in the game.\"\n\nCurry entered, played the final 2:29 and helped lead the Warriors to a needed comeback win, bumping their record to 16-16. Golden State is 12-7 with Curry in the lineup this season and 4-9 when he sits.\n\nCurry missed two months late last season because of persistent pain, swelling and a bone bruise in his right knee."
     },
     {
       "story_id": "50903898",
