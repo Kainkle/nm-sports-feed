@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T00:35:39.875097+00:00",
+  "generated_utc": "2026-12-29T00:46:01.322627+00:00",
   "events": [
     {
       "event_id": "espn:soccer:401878737",
@@ -3523,7 +3523,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Snapdragon Stadium",
-      "detail": "3:26 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3800,7 +3800,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "The Sandy and John Black Pavilion at Ole Miss",
-      "detail": "5:38 - 1st Half",
+      "detail": "2:06 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3844,9 +3844,9 @@
         "color": "c12535"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Rupp Arena",
-      "detail": "4:14 - 1st Half",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3860,7 +3860,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-29T00:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:28",
         "name": "Toronto Raptors",
@@ -3890,9 +3890,9 @@
         "color": "0a2240"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "Mon, December 28th at 7:30 PM EST",
+      "detail": "9:37 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3939,7 +3939,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "United Supermarkets Arena",
-      "detail": "17:51 - 1st Half",
+      "detail": "13:35 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9873,6 +9873,12 @@
           "label": "Source 3 \u2013 Adfree (Alpha) \u2014 Live SD (CH 32)",
           "part": false,
           "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/wareww/12-28-2026/select-post-1/4/1",
+          "label": "VidFrame FHD (Live replay) \u2014 Part 1",
+          "part": true,
+          "live": true
         }
       ],
       "poster": "https://watch-wrestling.eu/wp-content/uploads/2024/12/WWE-Raw-Netflix-2025.jpg",
