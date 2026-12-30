@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-30T20:43:16.871807+00:00",
+  "generated_utc": "2026-12-30T20:49:54.352235+00:00",
   "window_days": 2,
-  "total_events": 188,
+  "total_events": 192,
   "competitions": [
     {
       "competition": "aew",
@@ -346,14 +346,16 @@
       "competition": "urc",
       "name": "United Rugby Championship",
       "sport": "rugby",
-      "events": 0,
-      "date_range": null,
-      "explicit_status": 0,
-      "status_coverage_pct": 0,
-      "both_logos": 0,
-      "logo_coverage_pct": 0,
-      "live_now": 0,
-      "note": "zero events \u2014 off-season, or the source stopped returning data. Check `problems`."
+      "events": 4,
+      "date_range": [
+        "2026-12-27",
+        "2026-12-27"
+      ],
+      "explicit_status": 4,
+      "status_coverage_pct": 100,
+      "both_logos": 4,
+      "logo_coverage_pct": 100,
+      "live_now": 0
     },
     {
       "competition": "usa.1",
@@ -410,48 +412,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "espn:soccer/ita.1",
-      "date": "2026-12-29",
-      "error": "TimeoutError for https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261229: The read operation timed out"
-    },
-    {
-      "source": "espn:soccer/usa.1",
-      "date": "2026-12-29",
-      "error": "TimeoutError for https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261229: The read operation timed out"
-    },
-    {
-      "source": "espn:soccer/uefa.champions",
-      "date": "2026-12-30",
-      "error": "TimeoutError for https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261230: The read operation timed out"
-    },
-    {
-      "source": "espn:australian-football/afl",
-      "date": "2026-12-29",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/australian-football/afl/scoreboard?dates=20261229: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "source": "espn:australian-football/afl",
-      "date": "2026-12-30",
-      "error": "TimeoutError for https://site.api.espn.com/apis/site/v2/sports/australian-football/afl/scoreboard?dates=20261230: The read operation timed out"
-    },
-    {
-      "source": "espn:australian-football/afl",
-      "date": "2026-12-31",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/australian-football/afl/scoreboard?dates=20261231: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "source": "espn:rugby/270557",
-      "date": "2026-12-27",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261227: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "source": "espn:rugby/270557",
-      "date": "2026-12-30",
-      "error": "URLError for https://site.api.espn.com/apis/site/v2/sports/rugby/270557/scoreboard?dates=20261230: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
