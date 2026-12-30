@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T01:03:08.351270+00:00",
+  "generated_utc": "2026-12-30T01:13:17.112074+00:00",
   "events": [
     {
       "event_id": "espn:rugby:604090",
@@ -2995,7 +2995,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Camping World Stadium",
-      "detail": "5:11 - 3rd Quarter",
+      "detail": "1:54 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3316,9 +3316,9 @@
         "color": "ce1141"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "State Farm Arena",
-      "detail": "1:27 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3362,9 +3362,9 @@
         "color": "0150b5"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Spectrum Center",
-      "detail": "5:15 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3408,9 +3408,9 @@
         "color": "12173f"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Gainbridge Fieldhouse",
-      "detail": "1:29 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3454,9 +3454,9 @@
         "color": "BF2E1A"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "State Farm Center",
-      "detail": "Halftime",
+      "detail": "18:20 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3501,9 +3501,9 @@
         "color": "0c8968"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Food City Center",
-      "detail": "Halftime",
+      "detail": "16:13 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3517,7 +3517,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-30T01:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:16",
         "name": "Chicago Blackhawks",
@@ -3547,7 +3547,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "United Center",
       "detail": "",
       "game_number": 1,
@@ -3563,7 +3563,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-30T01:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "nhl:20",
         "name": "Calgary Flames",
@@ -3593,7 +3593,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "PRE/OK",
+      "source_status": "LIVE/OK",
       "venue": "Scotiabank Saddledome",
       "detail": "",
       "game_number": 1,
@@ -3691,7 +3691,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:29",
         "name": "Memphis Grizzlies",
@@ -3721,9 +3721,9 @@
         "color": "000000"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "FedExForum",
-      "detail": "Tue, December 29th at 8:00 PM EST",
+      "detail": "11:25 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3737,7 +3737,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:25",
         "name": "Oklahoma City Thunder",
@@ -3767,9 +3767,9 @@
         "color": "00471b"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Paycom Center",
-      "detail": "Tue, December 29th at 8:00 PM EST",
+      "detail": "10:24 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3815,102 +3815,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Moody Center",
-      "detail": "19:45 - 1st Half",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921190",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
-      "home": {
-        "id": "espn:127",
-        "name": "Michigan State Spartans",
-        "abbrev": "MSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
-        "logo_dark": null,
-        "aliases": [
-          "MSU",
-          "Michigan St",
-          "Michigan State",
-          "Michigan State Spartans",
-          "Spartans"
-        ],
-        "color": "173f35"
-      },
-      "away": {
-        "id": "espn:219",
-        "name": "Pennsylvania Quakers",
-        "abbrev": "PENN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
-        "logo_dark": null,
-        "aliases": [
-          "PENN",
-          "Penn",
-          "Pennsylvania",
-          "Pennsylvania Quakers",
-          "Quakers"
-        ],
-        "color": "082A74"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
-      "venue": "Breslin Center",
-      "detail": "Tue, December 29th at 8:00 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921830",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
-      "home": {
-        "id": "espn:238",
-        "name": "Vanderbilt Commodores",
-        "abbrev": "VAN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-        "logo_dark": null,
-        "aliases": [
-          "Commodores",
-          "VAN",
-          "Vanderbilt",
-          "Vanderbilt Commodores"
-        ],
-        "color": "000000"
-      },
-      "away": {
-        "id": "espn:2016",
-        "name": "Alcorn State Braves",
-        "abbrev": "ALCN",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-        "logo_dark": null,
-        "aliases": [
-          "ALCN",
-          "Alcorn St",
-          "Alcorn State",
-          "Alcorn State Braves",
-          "Braves"
-        ],
-        "color": "4b0058"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
-      "venue": "Memorial Gymnasium (TN)",
-      "detail": "Tue, December 29th at 8:00 PM EST",
+      "detail": "15:43 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3924,7 +3829,7 @@
       "competition_id": "ncaam",
       "competition_name": "College Basketball",
       "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:2305",
         "name": "Kansas Jayhawks",
@@ -3955,55 +3860,9 @@
         "color": "461d7c"
       },
       "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Allen Fieldhouse",
-      "detail": "Tue, December 29th at 8:00 PM EST",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401918094",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-30T01:00Z",
-      "status": "scheduled",
-      "home": {
-        "id": "espn:2390",
-        "name": "Miami Hurricanes",
-        "abbrev": "MIA",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "logo_dark": null,
-        "aliases": [
-          "Hurricanes",
-          "MIA",
-          "Miami",
-          "Miami Hurricanes"
-        ],
-        "color": "f47423"
-      },
-      "away": {
-        "id": "espn:152",
-        "name": "NC State Wolfpack",
-        "abbrev": "NCSU",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
-        "logo_dark": null,
-        "aliases": [
-          "NC State",
-          "NC State Wolfpack",
-          "NCSU",
-          "Wolfpack"
-        ],
-        "color": "cc0000"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "pre/Scheduled",
-      "venue": "Watsco Center",
-      "detail": "Tue, December 29th at 8:00 PM EST",
+      "detail": "15:28 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4050,7 +3909,148 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Reed Arena",
-      "detail": "19:32 - 1st Half",
+      "detail": "15:38 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921190",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-30T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:127",
+        "name": "Michigan State Spartans",
+        "abbrev": "MSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
+        "logo_dark": null,
+        "aliases": [
+          "MSU",
+          "Michigan St",
+          "Michigan State",
+          "Michigan State Spartans",
+          "Spartans"
+        ],
+        "color": "173f35"
+      },
+      "away": {
+        "id": "espn:219",
+        "name": "Pennsylvania Quakers",
+        "abbrev": "PENN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/219.png",
+        "logo_dark": null,
+        "aliases": [
+          "PENN",
+          "Penn",
+          "Pennsylvania",
+          "Pennsylvania Quakers",
+          "Quakers"
+        ],
+        "color": "082A74"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Breslin Center",
+      "detail": "16:21 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401921830",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-30T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:238",
+        "name": "Vanderbilt Commodores",
+        "abbrev": "VAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+        "logo_dark": null,
+        "aliases": [
+          "Commodores",
+          "VAN",
+          "Vanderbilt",
+          "Vanderbilt Commodores"
+        ],
+        "color": "000000"
+      },
+      "away": {
+        "id": "espn:2016",
+        "name": "Alcorn State Braves",
+        "abbrev": "ALCN",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+        "logo_dark": null,
+        "aliases": [
+          "ALCN",
+          "Alcorn St",
+          "Alcorn State",
+          "Alcorn State Braves",
+          "Braves"
+        ],
+        "color": "4b0058"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Memorial Gymnasium (TN)",
+      "detail": "16:21 - 1st Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
+      "event_id": "espn:basketball:401918094",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-30T01:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:2390",
+        "name": "Miami Hurricanes",
+        "abbrev": "MIA",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "logo_dark": null,
+        "aliases": [
+          "Hurricanes",
+          "MIA",
+          "Miami",
+          "Miami Hurricanes"
+        ],
+        "color": "f47423"
+      },
+      "away": {
+        "id": "espn:152",
+        "name": "NC State Wolfpack",
+        "abbrev": "NCSU",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/152.png",
+        "logo_dark": null,
+        "aliases": [
+          "NC State",
+          "NC State Wolfpack",
+          "NCSU",
+          "Wolfpack"
+        ],
+        "color": "cc0000"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Watsco Center",
+      "detail": "15:40 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
