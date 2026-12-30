@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T05:27:24.988121+00:00",
+  "generated_utc": "2026-12-30T05:37:37.782649+00:00",
   "events": [
     {
       "event_id": "espn:rugby:604090",
@@ -4156,7 +4156,7 @@
       "competition_id": "ncaaf",
       "competition_name": "College Football",
       "start_utc": "2026-12-30T02:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:2483",
         "name": "Oregon Ducks",
@@ -4186,9 +4186,9 @@
         "color": "c8102e"
       },
       "source": "espn:football/college-football",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Alamodome",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4294,7 +4294,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-30T03:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:24",
         "name": "Anaheim Ducks",
@@ -4324,7 +4324,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Honda Center",
       "detail": "",
       "game_number": 1,
@@ -4464,7 +4464,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "Pauley Pavilion",
-      "detail": "2:56 - 2nd Half",
+      "detail": "0:39 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -4508,9 +4508,9 @@
         "color": "ce0e2d"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "crypto.com Arena",
-      "detail": "2:38 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8765,6 +8765,20 @@
   ],
   "stories": [
     {
+      "story_id": "50917132",
+      "headline": "Filip Forsberg scores, stops 2 shots as Predators rally",
+      "summary": "Filip Forsberg is known for his ability to score. He can make a save or two, as well.",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1229/ss_20261229_224115033_3810417/ss_20261229_224115033_3810417.jpg",
+      "published_utc": "2026-12-30T05:30:01Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/nhl/story/_/id/50917132/filip-forsberg-scores-makes-2-saves-predators-rally",
+      "stream_url": "",
+      "body": "TAMPA, Fla. -- Filip Forsberg is known for his ability to score. He can make a save or two, as well.\n\nAs big as his goals were, the Nashville forward was more impressed with his goaltending abilities in securing a 5-4 shootout win over the Tampa Bay Lightning on Tuesday night.\n\nIn an outing the Predators rallied from a 4-1 second-period deficit, Forsberg forced overtime by converting his own rebound with two seconds left in regulation. And he scored the decisive goal in the fourth round of the shootout.\n\nIn between, though, were two saves he made while in the crease, stopping Tampa Bay's Victor Hedman in the final seconds of overtime.\n\n\"It was nice. It was two great plays, I'm not going to lie,\" the 32-year-old said. \"The second one was nice.\"\n\nWith goalie Juuse Saros out of position after attempting to stop Brayden Point, Forsberg lay down in the crease to stop Hedman's first shot, and then kicked up his left leg to block Hedman's second attempt.\n\n\"I just started laughing,\" Forsberg said. \"Juuse was screaming at me. ... It was chaos and obviously, it could not have worked out any better.\"\n\nWith an assist on Jayden Struble's goal that cut the Lightning's lead to 4-2, Forsberg earned his 800th career point by scoring his 15th goal of the season to tie the game during a wild scramble. The puck caromed to Forsberg to the right of the net. After his first shot was blocked, Forsberg poked in the rebound behind goalie Dennis Hildeby.\n\nAfter both teams scored once during the first three shootout rounds, Forsberg sealed the win by beating Hildeby on the glove side.\n\n\"He was fantastic, per usual,\" Steven Stamkos said about Forsberg. \"We need our guys to come through in the clutch. And obviously huge goal, huge save, and then another huge goal for him in the shootout.\"\n\nNashville improved to 4-8-5 when trailing after two periods, and is 6-1-2 in its past nine outings.\n\nForsberg's goal was the fourth-latest tying goal scored in Predators' history.\n\n\"Guys did a great job at the net and the puck just kind of bounced to me. It took two tries but it went in,\" Forsberg said. \"We stuck with it. Battled.\"\n\nThe Lightning dropped to 15-1-1 when leading after two periods this season."
+    },
+    {
       "story_id": "50916901",
       "headline": "Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
       "summary": "Cooper Flagg capped his 39-point triple-double by recording his 10th assist after injuring his right biceps in Dallas' fifth straight win. Coach Dusty May said X-rays were negative.",
@@ -8777,20 +8791,6 @@
       "link": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
       "stream_url": "",
       "body": "DALLAS -- Cooper Flagg injured his right biceps late in the fourth quarter Tuesday night but stayed in the game long enough to complete a 39-point triple-double in the Dallas Mavericks' 115-99 victory over the Miami Heat.\n\nMavericks coach Dusty May said after the game that X-rays were negative.\n\nWith his right arm hanging loosely at his side, the reigning NBA Rookie of the Year lost control of the ball while dribbling with his left hand near midcourt but managed to gather it and find Naji Marshall, who hit a 3-pointer to give Dallas a 112-97 lead with 2:53 remaining.\n\nIt was Flagg's 10th assist to go with 11 rebounds for his second career triple-double. He exited after Dallas called a timeout with 2:28 remaining and didn't return.\n\nThe Mavericks won their fifth consecutive game despite squandering most of a 26-point lead in the second half.\n\nSanti Aldama scored 24 points and triggered a five-point possession by making a 3-pointer while being fouled by Myron Gardner, who moments earlier hit consecutive 3s to pull the Heat within three at 100-97.\n\nFlagg, whose first triple-double came 12 days earlier in a loss at Philadelphia, had the highest-scoring first half of his career with 26 points, going 5-of-6 from 3-point range. He finished 13-of-29 overall and 5-of-8 from deep while making all eight free throws.\n\nGardner and Bam Adebayo scored 17 points apiece for the Heat, who lost their fourth in a row for their longest skid since starting the season 0-4. Giannis Antetokounmpo had 12 points on 4-of-15 shooting.\n\nKlay Thompson scored all 13 of his points in the third quarter for Miami in his first visit to Dallas since taking a buyout last offseason and joining the Heat after two seasons with the Mavericks.\n\nInformation from The Associated Press was used in this report."
-    },
-    {
-      "story_id": "50917171",
-      "headline": "Mammoth score 4 goals in 3rd to beat Devils in first last-period comeback of season",
-      "summary": "\u2014 Nick Schmaltz, Yegor Borikov and Anders Lee scored in a 4:51 span of the third period to help the Utah Mammoth beat the New Jersey Devils 5-2 on Tuesday night.",
-      "image": "https://s.espncdn.com/stitcher/sports/hockey/nhl/events/401893027.png?templateId=espn.all.awayhome.16x9.2",
-      "published_utc": "2026-12-30T05:06:33Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "http://www.espn.com/nhl/recap?gameId=401893027",
-      "stream_url": "",
-      "body": "SALT LAKE CITY -- \u2014 Nick Schmaltz, Yegor Borikov and Anders Lee scored in a 4:51 span of the third period to help the Utah Mammoth beat the New Jersey Devils 5-2 on Tuesday night.\n\n\r\nBorikov had the winner midway through the period as he tapped in the puck right in front of the crease. Lee and Dylan Guenther added insurance goals in Utah's four-goal third period.\n\n\r\nMoments after a Mammoth goal was reversed on video review, Schmaltz scored at 8:07 of the third to tie it at 2.\n\n\r\nDespite going 0 for 4 on power plays, Utah (21-15-5) won for the first time in four games, swept the season series and extended the Devils' losing skid to five games.\n\n\r\nVincent Trocheck had three assists and Logan Cooley had his first short-handed goal of the season, an assist and became the fastest player to 40 points in a season during the Utah era.\n\n\r\nKarel Vejmelka had 15 saves for Utah and Connor Hellebuyck stopped 28 shots for the Devils.\n\n\r\nNico Hischier scored in the first period for New Jersey. Luke Evangelista had two points, including a goal off a feed from Jonathan Kovacevic, who returned after missing 21 games with an ankle injury.\n\n\r\nThe Mammoth won for the first time in 15 tries this season when trailing after two periods.\n\n\r\nWayne Gretzky sat rink-side in a \u2018Utah\u2019 hooded sweatshirt between NHL Commissioner Gary Bettman and Mammoth owner Ryan Smith.\n\n\r\nUp next\r\nDevils: At Anaheim on Friday.\n\n\r\nMammoth: Host Colorado in the Winter Classic on Thursday at the University of Utah\u2019s Rice-Eccles Stadium.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NHL coverage here"
     },
     {
       "story_id": "50913390",
@@ -8933,6 +8933,20 @@
       "body": "Brisbane premiership winner Deine Mariner has signed for the PNG Chiefs nearly two and a half years out from a potential debut for the start-up franchise.\n\nMariner on Wednesday became the first NRL player to put pen to paper on a deal with the Chiefs that starts in 2029, the club's second season in the top grade.\n\nThe Chiefs have assembled a roster stacked with international talent and State of Origin players for their inaugural campaign in 2028.\n\nThe Chiefs are able to sign players with tax-free offers as a result of an agreement struck between the Australian and Papua New Guinean governments.\n\nMariner, a winger or centre, has signed a two-year contract and will likely replace Kumuls Test winger Alex Johnston, who is expected to retire following the Chiefs' maiden season.\n\nWhere Mariner, who is off-contract with the Broncos at the end of 2027, plays in 2028 has yet to be announced.\n\nThe Samoan international recently toured Port Moresby and joins Brisbane forward Xavier Willison in leaving Red Hill for the riches on offer in PNG.\n\n\"Deine has shown what he can do at club and international level, but we know that his best football is still ahead of him,\" Chiefs football boss Michael Chammas said in a statement.\n\n\"He is quick, strong and versatile across the backline, and we're pleased that he has chosen to be part of what we are building at this club and for the people of Papua New Guinea.\"\n\nElsewhere on Wednesday, the Sydney Roosters wrapped up an extension for two-time premiership-winning forward Nat Butcher following one of his strongest seasons in the NRL.\n\nButcher, 29, will remain with the Roosters until the end of the 2029 campaign.\n\n\"Nat embodies so many of the qualities we value at the Roosters. He is diligent in his preparation, selfless in the way he plays and someone his teammates know they can always rely on,\" said Roosters recruitment boss Joel Carbone."
     },
     {
+      "story_id": "50917352",
+      "headline": "Philadelphia Flyers vs. Seattle Kraken: Game Highlights",
+      "summary": "Philadelphia Flyers vs. Seattle Kraken: Game Highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/aafc7fe7-de6a-4c8b-a695-3a7e3d6016da/aafc7fe7-de6a-4c8b-a695-3a7e3d6016da.jpg",
+      "published_utc": "2026-12-30T05:25:22Z",
+      "competition_id": "nhl",
+      "competition_name": "NHL",
+      "byline": "",
+      "source": "ESPN",
+      "link": "https://www.espn.com/video/clip/_/id/50917352/game-highlights",
+      "stream_url": "",
+      "body": ""
+    },
+    {
       "story_id": "50917257",
       "headline": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
       "summary": "\u2014 Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
@@ -8945,20 +8959,6 @@
       "link": "http://www.espn.com/nba/recap?gameId=401910212",
       "stream_url": "",
       "body": "CHARLOTTE, N.C. -- \u2014 Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.\n\n\r\nBrandon Miller added 18 points and seven boards for the Hornets (14-18), who won for the ninth time in 10 games despite playing without injured point guard Coby White. Christian Anderson scored 18 off the bench.\n\n\r\nReid also provided five assists, three blocks and two steals.\n\n\r\nKevin Porter Jr. led the Magic (17-15) with 19 points off the bench, but Orlando shot 4 for 32 (12.5%) from 3-point range in the opener of a three-game trip. Nikola Vucevic had 11 points and seven rebounds.\n\n\r\nDesmond Bane managed only three points on 1-of-10 shooting in 27 minutes, including 0 for 6 on 3s. He is averaging 19.8 points per game.\n\n\r\nOrlando fell to 5-4 without leading scorer Franz Wagner, sidelined since Dec. 14 with a sprained left ankle.\n\n\r\nThe Hornets took the lead for good with 9:44 left in the first quarter and were up 50-46 at halftime. They pulled away with a 16-1 run in the third quarter to extend a four-point lead to 19.\n\n\r\nCharlotte shot 50% from the field, including 13 of 33 (39%) on 3-pointers. Orlando made 37% from the floor and finished 15 for 25 (60%) at the free-throw line.\n\n\r\nOrlando had won back-to-back games after a 129-114 loss to Charlotte at home last week.\n\n\r\nUp next\r\nMagic: At the Indiana Pacers on Thursday.\n\n\r\nHornets: Host the San Antonio Spurs on Thursday.\n\n\r\n------\n\n\r\n\r\nSee AP\u2019s full NBA coverage here"
-    },
-    {
-      "story_id": "50917085",
-      "headline": "St. Louis Blues vs. Colorado Avalanche: Game Highlights",
-      "summary": "St. Louis Blues vs. Colorado Avalanche: Game Highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/00c6b95a-4097-40ff-aec8-c20404c18ca8/00c6b95a-4097-40ff-aec8-c20404c18ca8.jpg",
-      "published_utc": "2026-12-30T04:58:23Z",
-      "competition_id": "nhl",
-      "competition_name": "NHL",
-      "byline": "",
-      "source": "ESPN",
-      "link": "https://www.espn.com/video/clip/_/id/50917085/game-highlights",
-      "stream_url": "",
-      "body": ""
     },
     {
       "story_id": "50914201",
