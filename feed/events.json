@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T02:53:06.154421+00:00",
+  "generated_utc": "2026-12-31T03:03:17.865559+00:00",
   "events": [
     {
       "event_id": "nhl:2026020619",
@@ -3328,7 +3328,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2026-12-31T00:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:13",
         "name": "Florida Panthers",
@@ -3358,7 +3358,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "Amerant Bank Arena",
       "detail": "",
       "game_number": 1,
@@ -3498,7 +3498,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "5:51 - 4th Quarter",
+      "detail": "2:05 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3544,7 +3544,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "State Farm Stadium",
-      "detail": "7:19 - 3rd Quarter",
+      "detail": "4:53 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3636,7 +3636,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "12.0 - 3rd Quarter",
+      "detail": "8:48 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3682,7 +3682,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "7:22 - 2nd Quarter",
+      "detail": "2:36 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3728,7 +3728,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Delta Center",
-      "detail": "8:27 - 2nd Quarter",
+      "detail": "5:34 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -8394,42 +8394,54 @@
         },
         {
           "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/2/1",
+          "label": "VidFrame SD \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/3/1",
           "label": "VidQ FHD@50fps \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
           "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/4/1",
+          "label": "VidQ SD \u2014 Full Show",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/6/1",
           "label": "OK.ru FHD \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/5/1",
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/7/1",
           "label": "Other Hosts \u2014 Abyss (HD)",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/5/2",
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/7/2",
           "label": "Other Hosts \u2014 StreamW (HD)",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/5/3",
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/7/3",
           "label": "Other Hosts \u2014 NetU (SD)",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/3/1",
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/5/1",
           "label": "Dailymotion FHD \u2014 Part 1",
           "part": true,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/3/2",
+          "url": "https://dailywrestling.cc/embed/etimanyd/12-30-2026/select-post-1/5/2",
           "label": "Dailymotion FHD \u2014 Part 2",
           "part": true,
           "live": false
