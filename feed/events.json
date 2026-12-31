@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T01:11:16.151184+00:00",
+  "generated_utc": "2026-12-31T01:20:59.146031+00:00",
   "events": [
     {
       "event_id": "nhl:2026020619",
@@ -3231,6 +3231,51 @@
       "card": ""
     },
     {
+      "event_id": "espn:basketball:401921892",
+      "sport": "basketball",
+      "competition_id": "ncaam",
+      "competition_name": "College Basketball",
+      "start_utc": "2026-12-30T23:00Z",
+      "status": "live",
+      "home": {
+        "id": "espn:2509",
+        "name": "Purdue Boilermakers",
+        "abbrev": "PUR",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+        "logo_dark": null,
+        "aliases": [
+          "Boilermakers",
+          "PUR",
+          "Purdue",
+          "Purdue Boilermakers"
+        ],
+        "color": "ceb888"
+      },
+      "away": {
+        "id": "espn:30",
+        "name": "USC Trojans",
+        "abbrev": "USC",
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "logo_dark": null,
+        "aliases": [
+          "Trojans",
+          "USC",
+          "USC Trojans"
+        ],
+        "color": "9d2235"
+      },
+      "source": "espn:basketball/mens-college-basketball",
+      "source_status": "in/In Progress",
+      "venue": "Mackey Arena",
+      "detail": "0:01 - 2nd Half",
+      "game_number": 1,
+      "highlight_video_id": "",
+      "replay_url": "",
+      "replay_candidates": [],
+      "replay_poster": "",
+      "card": ""
+    },
+    {
       "event_id": "espn:basketball:401920581",
       "sport": "basketball",
       "competition_id": "ncaam",
@@ -3270,51 +3315,6 @@
       "source_status": "post/Final",
       "venue": "Amica Mutual Pavilion",
       "detail": "Final",
-      "game_number": 1,
-      "highlight_video_id": "",
-      "replay_url": "",
-      "replay_candidates": [],
-      "replay_poster": "",
-      "card": ""
-    },
-    {
-      "event_id": "espn:basketball:401921892",
-      "sport": "basketball",
-      "competition_id": "ncaam",
-      "competition_name": "College Basketball",
-      "start_utc": "2026-12-30T23:00Z",
-      "status": "live",
-      "home": {
-        "id": "espn:2509",
-        "name": "Purdue Boilermakers",
-        "abbrev": "PUR",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-        "logo_dark": null,
-        "aliases": [
-          "Boilermakers",
-          "PUR",
-          "Purdue",
-          "Purdue Boilermakers"
-        ],
-        "color": "ceb888"
-      },
-      "away": {
-        "id": "espn:30",
-        "name": "USC Trojans",
-        "abbrev": "USC",
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "logo_dark": null,
-        "aliases": [
-          "Trojans",
-          "USC",
-          "USC Trojans"
-        ],
-        "color": "9d2235"
-      },
-      "source": "espn:basketball/mens-college-basketball",
-      "source_status": "in/In Progress",
-      "venue": "Mackey Arena",
-      "detail": "0:36 - 2nd Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3404,9 +3404,9 @@
         "color": "0a2240"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Little Caesars Arena",
-      "detail": "1:04 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3496,9 +3496,9 @@
         "color": "e31837"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/End of Period",
+      "source_status": "in/In Progress",
       "venue": "Scotiabank Arena",
-      "detail": "End of 1st Quarter",
+      "detail": "9:17 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3544,7 +3544,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "State Farm Stadium",
-      "detail": "1:55 - 1st Quarter",
+      "detail": "13:32 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3590,7 +3590,7 @@
       "source": "espn:basketball/mens-college-basketball",
       "source_status": "in/In Progress",
       "venue": "McCamish Pavilion",
-      "detail": "4:15 - 1st Half",
+      "detail": "0:32 - 1st Half",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3604,7 +3604,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2026-12-31T01:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:4",
         "name": "Chicago Bulls",
@@ -3634,9 +3634,9 @@
         "color": "008348"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "United Center",
-      "detail": "Wed, December 30th at 8:00 PM EST",
+      "detail": "7:07 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
