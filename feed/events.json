@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T03:23:11.060085+00:00",
+  "generated_utc": "2027-01-01T03:33:19.441966+00:00",
   "events": [
     {
       "event_id": "espn:basketball:401918095",
@@ -3733,7 +3733,7 @@
       "source": "espn:football/college-football",
       "source_status": "in/In Progress",
       "venue": "Reliant Stadium",
-      "detail": "11:08 - 4th Quarter",
+      "detail": "9:11 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3777,7 +3777,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "LIVE/OK",
+      "source_status": "CRIT/OK",
       "venue": "Scotiabank Saddledome",
       "detail": "",
       "game_number": 1,
@@ -3793,7 +3793,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2027-01-01T01:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:3",
         "name": "New Orleans Pelicans",
@@ -3823,9 +3823,9 @@
         "color": "552583"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "post/Final",
       "venue": "Smoothie King Center",
-      "detail": "2:00 - 4th Quarter",
+      "detail": "Final",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3871,7 +3871,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Paycom Center",
-      "detail": "4:47 - 4th Quarter",
+      "detail": "12.6 - 4th Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3915,9 +3915,9 @@
         "color": "29126f"
       },
       "source": "espn:football/nfl",
-      "source_status": "in/In Progress",
+      "source_status": "in/End of Period",
       "venue": "Paycor Stadium",
-      "detail": "3:44 - 3rd Quarter",
+      "detail": "End of 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "OyCykj-iv8I",
       "replay_url": "",
@@ -4043,9 +4043,9 @@
         "color": "1d428a"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/Halftime",
+      "source_status": "in/In Progress",
       "venue": "Mortgage Matchup Center",
-      "detail": "Halftime",
+      "detail": "11:46 - 3rd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -9877,7 +9877,7 @@
       "headline": "Week 17 TNF Ravens at Bengals: See the highlights, key plays",
       "summary": "Follow the biggest plays from Thursday night's game between Baltimore and Cincinnati at Paycor Stadium.",
       "image": "https://a.espncdn.com/photo/2027/0101/r1766150_608x342_16-9.jpg",
-      "published_utc": "2027-01-01T03:19:10Z",
+      "published_utc": "2027-01-01T03:25:46Z",
       "competition_id": "nfl",
       "competition_name": "NFL",
       "byline": "Jamison Hensley and Ben Baby",
@@ -9891,7 +9891,7 @@
       "headline": "Trocheck's late tip-in lifts Mammoth over Avs in Winter Classic",
       "summary": "MacKenzie Weegar got the Mammoth on the board with 5:05 left, Vincent Trocheck broke a tie with 44 seconds remaining and Utah beat Colorado on Thursday night.",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2027/0101/4941a130-62e3-47e0-93c3-608f69914c4e/4941a130-62e3-47e0-93c3-608f69914c4e.jpg",
-      "published_utc": "2027-01-01T03:18:18Z",
+      "published_utc": "2027-01-01T03:21:13Z",
       "competition_id": "nhl",
       "competition_name": "NHL",
       "byline": "",
@@ -10252,24 +10252,54 @@
       "replay_candidates": [
         {
           "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/1/1",
-          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live FHD (CH 11)",
+          "label": "VidFrame FHD@60fps \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/1/2",
-          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live HD (CH 12)",
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/2/1",
+          "label": "VidQ FHD@60fps \u2014 Full Show",
           "part": false,
           "live": false
         },
         {
-          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/1/3",
-          "label": "Source 1 \u2013 MyAEW (Thunder) \u2014 Live SD (CH 13)",
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/4/1",
+          "label": "OK.ru FHD \u2014 Full Show",
           "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/5/1",
+          "label": "Other Hosts \u2014 Abyss (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/5/2",
+          "label": "Other Hosts \u2014 StreamW (HD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/5/3",
+          "label": "Other Hosts \u2014 NetU (SD)",
+          "part": false,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/3/1",
+          "label": "Dailymotion FHD \u2014 Part 1",
+          "part": true,
+          "live": false
+        },
+        {
+          "url": "https://dailywrestling.cc/embed/hor/12-31-2026/select-post-1/3/2",
+          "label": "Dailymotion FHD \u2014 Part 2",
+          "part": true,
           "live": false
         }
       ],
-      "poster": "",
+      "poster": "https://watch-wrestling.eu/wp-content/uploads/2025/01/ROH-Wrestling-Full-Show.jpg",
       "source_url": "https://watch-wrestling.eu/roh-honorclub-tv-12-31-2026/35c96681a0422e14baca49d79d54060c"
     },
     {
