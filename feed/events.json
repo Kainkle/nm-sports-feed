@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T15:56:05.759577+00:00",
+  "generated_utc": "2027-01-02T16:06:04.211924+00:00",
   "events": [
     {
       "event_id": "espn:football:401874427",
@@ -3080,7 +3080,7 @@
       "competition_id": "ita.1",
       "competition_name": "Serie A",
       "start_utc": "2027-01-02T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:109",
         "name": "Fiorentina",
@@ -3106,9 +3106,9 @@
         "color": "74bde7"
       },
       "source": "espn:soccer/ita.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Stadio Artemio Franchi",
-      "detail": "90'+3'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3122,7 +3122,7 @@
       "competition_id": "ita.1",
       "competition_name": "Serie A",
       "start_utc": "2027-01-02T14:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "espn:239",
         "name": "Torino",
@@ -3148,9 +3148,9 @@
         "color": "000000"
       },
       "source": "espn:soccer/ita.1",
-      "source_status": "in/Second Half",
+      "source_status": "post/Full Time",
       "venue": "Stadio Olimpico Grande Torino",
-      "detail": "90'+3'",
+      "detail": "FT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3191,9 +3191,9 @@
         "color": "0000fa"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Emirates Stadium",
-      "detail": "HT",
+      "detail": "48'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3234,9 +3234,9 @@
         "color": "0202fb"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Gtech Community Stadium",
-      "detail": "HT",
+      "detail": "47'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3277,9 +3277,9 @@
         "color": "87cced"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Anfield",
-      "detail": "HT",
+      "detail": "49'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3320,9 +3320,9 @@
         "color": "ffffff"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "The City Ground",
-      "detail": "HT",
+      "detail": "47'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3363,9 +3363,9 @@
         "color": "f28800"
       },
       "source": "espn:soccer/eng.1",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Stadium of Light",
-      "detail": "HT",
+      "detail": "46'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3405,9 +3405,9 @@
         "color": "CC0000"
       },
       "source": "espn:rugby/270557",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Hollywoodbets Kings Park",
-      "detail": "HT",
+      "detail": "1'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3447,9 +3447,9 @@
         "color": "000033"
       },
       "source": "espn:rugby/270557",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Stadio Sergio Lanfranchi",
-      "detail": "HT",
+      "detail": "1'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3489,9 +3489,9 @@
         "color": "CC0000"
       },
       "source": "espn:rugby/270557",
-      "source_status": "in/Halftime",
+      "source_status": "in/Second Half",
       "venue": "Parc y Scarlets",
-      "detail": "HT",
+      "detail": "1'",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -3531,9 +3531,9 @@
         "color": "ffffff"
       },
       "source": "espn:soccer/esp.1",
-      "source_status": "in/First Half",
+      "source_status": "in/Halftime",
       "venue": "Estadi Ciutat de Val\u00e8ncia",
-      "detail": "39'",
+      "detail": "HT",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -10347,7 +10347,7 @@
       "source": "ESPN",
       "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
       "stream_url": "",
-      "body": "@media (prefers-reduced-motion: no-preference) {\n.espn-custom .header__image,\n.espn-custom .h1,\n.espn-custom .header__update,\n.espn-custom .header__button,\n.espn-custom .heatmap { opacity: 0; }\n}\n\nESPN\n\nShare\n\n0\n\n0\n\n0\n\ndocument.body.classList.add(\"not-live\");\nvar isMobile = window.innerWidth\n\nLive NFL playoff picture projections\n\nlive\n\nloading\nUpdated\n\nESPN Analytics' live NFL playoff chances -- which combine current in-game win probabilities with our Football Power Index (FPI) season projections -- provide each team's postseason likelihood at any given moment. There are still six playoff spots up for grabs (three in the AFC, three in the NFC), and the projected final standings will update regularly, continuing through Week 17 and Week 18. We're also tracking a few tight postseason races and the projected 2027 draft order for non-playoff teams. See how things stack up in both conferences throughout every game for the rest of the regular season.\n\nCurrent NFC playoff picture\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nMake playoffs\nWin division\nEarn No. 1 seed\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nCurrent AFC playoff picture\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nMake playoffs\nWin division\nEarn No. 1 seed\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nWhat to Watch\n\nWho will win the NFC North?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThis race is pretty simple. The Bears and Lions are both 12-5 and already in the playoff field, each clinching a spot in Week 16. But the NFC North is still there for the taking, which would mean the 2-seed and a home game in the wild-card round (though the 1-seed isn't completely off the table, either). And wouldn't you know it, Chicago and Detroit play each other Sunday afternoon (4:25 p.m. ET, Fox). The winner takes the division title, while the loser falls back into a wild-card berth -- which likely will ultimately be the 5-seed. (The Vikings and Packers -- the two other NFC North teams -- are both fighting for wild-card spots, too, but neither is alive in the division hunt.)\n\nIt's the second meeting between these two teams this season; you probably remember the first one. On Thanksgiving, the Bears capped a fourth-quarter comeback with a go-ahead touchdown pass from Caleb Williams to Rome Odunze with three seconds left. Chicago won 39-35. Could we see more fireworks on Sunday with so much on the line?\n\nWho will land the AFC wild-card berths?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThe 10-5 Chiefs basically have one of the three spots sewn up, and they are even still in play for the AFC West; winning the division would push Denver back into the 5-seed. The Chiefs can clinch the playoffs with a win Saturday against the Chargers (8 p.m. ET, Peacock) or a loss from any of the three other wild-card contenders here. Let's look at each of them.\n\nEven amid a lot of chaos over the past month, the 8-6-1 Steelers can lock into the playoffs with a win over the Titans on Sunday (1 p.m. ET, CBS) plus a loss from either the Patriots or Browns, who are both 8-7. Can rookie quarterback Drew Allar clinch the postseason in his first career start? New England can also secure a spot with a win against the Broncos on \"Sunday Night Football\" (8:20 p.m. ET, NBC) plus a Browns loss. All eyes will be on Tommy DeVito as the Pats await Drake Maye's return from a fractured fibula -- potentially just in time for the playoffs. Lastly, the Browns are still alive, though they lack a clinching scenario this week. They would be eliminated with a loss to the Colts on Sunday (1 p.m. ET, Fox) plus wins from both the Steelers and Patriots.\n\nWho will win the NFC East?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThere was a path to the Giants clinching this in Week 16. They needed a win and a Commanders loss, and they got neither. So we slide this race at least one more week ... and once again, the Giants can clinch with a win and a Commanders loss. The main difference? New York will be without quarterback J.J. McCarthy, who has a fractured thumb. It's Jameis Winston time with the playoffs on the line.\n\nThe 8-6-1 Giants face the Cowboys on Sunday (1 p.m. ET, Fox), whom they beat way back in Week 1 when Jaxson Dart was still under center before going down with a knee injury. They will be watching the 7-7-1 Commanders first, though. Washington travels to Florida to play the Jaguars on Saturday afternoon (4:30 p.m. ET, NBC). Both the Giants and Commanders were heavy underdogs in the NFC East in the preseason, projected to finish third and fourth in the division behind Philadelphia and Dallas. But here's proof that anything can happen over the course of the season.\n\nRelated stories\n\nClinching scenarios for Week 17 games\n\nSeven things Solak thinks for Week 17\n\nBarnwell on the AFC wild-card race\n\nWhat is the projected 2027 NFL draft order?\nFourteen teams will make the playoffs, which means 18 others will start their offseasons at the conclusion of Week 18 and turn their attention to improving. A key part of that will be the 2027 NFL draft, which begins April 29 in Washington D.C. When will each team pick in Round 1? Who is set up to land Ohio State receiver Jeremiah Smith? Oklahoma State quarterback Drew Mestemaker? Here is how the draft order projects at this moment for the league's bottom 18 teams, along with their chances to pick at No. 1 or in the top five.\n\nSix first-round picks have already been traded, and the Jets actually have three selections in Round 1. The Eagles have the Jaguars' pick, the Titans have the Bears' pick, the Cowboys have the Packers' pick, the Browns have the Rams' pick, and the Jets have both the Colts' pick and the better of the Cowboys' two selections.\n\nProjected 2027 NFL draft order\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nProj. draft slot\n\nNo. 1 pick\nTop-five pick\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nMethodology\nPlayoff probabilities are updated as the games progress, based on ESPN Analytics' live win probabilities and its NFL Football Power Index (FPI) projections. Live in-game win probabilities weigh multiple factors, including score, time remaining, field position, down-and-distance, team opponent strength and game site. These live probabilities are used by the FPI's projections, which simulate the season based on each team's strength, schedule and tiebreaker rules. The result is a live representation of a team's various playoff, division and seeding chances, along with an updated projection of the final standings. Those simulations also project the top picks in the 2027 draft.\n\nMore on the 2026 NFL season\n\nUse our NFL Playoff Machine\n\nSee the full Week 17 schedule\n\nFull NFL playoff standings, tiebreakers\n\nSee all our latest 2027 mock drafts\n\nProduced by ESPN Creative Studio: Dominique DeMoe, Jarret Gabel, Luke Knox, Munehito Sawada, Garrett Siegel and Rachel Weiss.\n\nIllustrations by MASA; Steph Chambers, Jeff Dean, David Berding and Stacy Revere/Getty Images, Brett Davis and Matt Kartozian/Imagn Images, EPA/Ronald Wittek, AP Photo/George Walker IV, Matthew Huang/Icon Sportswire. ESPN Analytics: Henry Gargiulo, Chris Harden and Matt Morris."
+      "body": "@media (prefers-reduced-motion: no-preference) {\n.espn-custom .header__image,\n.espn-custom .h1,\n.espn-custom .header__update,\n.espn-custom .header__button,\n.espn-custom .heatmap { opacity: 0; }\n}\n\nESPN\n\nShare\n\n0\n\n0\n\n0\n\ndocument.body.classList.add(\"not-live\");\nvar isMobile = window.innerWidth\n\nLive NFL playoff picture projections\n\nlive\n\nloading\nUpdated\n\nESPN Analytics' live NFL playoff chances -- which combine current in-game win probabilities with our Football Power Index (FPI) season projections -- provide each team's postseason likelihood at any given moment. There are still six playoff spots up for grabs (three in the AFC, three in the NFC), and the projected final standings will update regularly, continuing through Week 17 and Week 18. We're also tracking a few tight postseason races and the projected 2027 draft order for non-playoff teams. See how things stack up in both conferences throughout every game for the rest of the regular season.\n\nCurrent NFC playoff picture\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nMake playoffs\nWin division\nEarn No. 1 seed\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nCurrent AFC playoff picture\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nMake playoffs\nWin division\nEarn No. 1 seed\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nWhat to Watch\n\nWho will win the NFC North?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThis race is pretty simple. The Bears and Lions are both 12-5 and already in the playoff field, each clinching a spot in Week 16. But the NFC North is still there for the taking, which would mean the 2-seed and a home game in the wild-card round (though the 1-seed isn't completely off the table, either). And wouldn't you know it, Chicago and Detroit play each other Sunday afternoon (4:25 p.m. ET, Fox). The winner takes the division title, while the loser falls back into a wild-card berth -- which likely will ultimately be the 5-seed. (The Vikings and Packers -- the two other NFC North teams -- are both fighting for wild-card spots, too, but neither is alive in the division hunt.)\n\nIt's the second meeting between these two teams this season; you probably remember the first one. On Thanksgiving, the Bears capped a fourth-quarter comeback with a go-ahead touchdown pass from Caleb Williams to Rome Odunze with three seconds left. Chicago won 39-35. Could we see more fireworks on Sunday with so much on the line?\n\nWho will land the AFC wild-card berths?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThe 10-5 Chiefs basically have one of the three spots sewn up, and they are even still in play for the AFC West; winning the division would push Denver back into the 5-seed. The Chiefs can clinch the playoffs with a win Saturday against the Chargers (8 p.m. ET, Peacock) or a loss from any of the three other wild-card contenders here. Let's look at each of them.\n\nEven amid a lot of chaos over the past month, the 8-6-1 Steelers can lock into the playoffs with a win over the Titans on Sunday (1 p.m. ET, CBS) plus a loss from either the Patriots or Browns, who are both 8-7. Can rookie quarterback Drew Allar clinch the postseason in his first career start? New England can also secure a spot with a win against the Broncos on \"Sunday Night Football\" (8:20 p.m. ET, NBC) plus a Browns loss. All eyes will be on Tommy DeVito as the Pats await Drake Maye's return from a fractured fibula -- potentially just in time for the playoffs. Lastly, the Browns are still alive, though they lack a clinching scenario this week. They would be eliminated with a loss to the Colts on Sunday (1 p.m. ET, Fox) plus wins from both the Steelers and Patriots.\n\n-->\n\nWho will win the NFC East?\n\nPROBABILITY (%)\n\nTIME (ET)\n\nlive\n\nData updated as of\n\nThere was a path to the Giants clinching this in Week 16. They needed a win and a Commanders loss, and they got neither. So we slide this race at least one more week ... and once again, the Giants can clinch with a win and a Commanders loss. The main difference? New York will be without quarterback J.J. McCarthy, who has a fractured thumb. It's Jameis Winston time with the playoffs on the line.\n\nThe 8-6-1 Giants face the Cowboys on Sunday (1 p.m. ET, Fox), whom they beat way back in Week 1 when Jaxson Dart was still under center before going down with a knee injury. They will be watching the 7-7-1 Commanders first, though. Washington travels to Florida to play the Jaguars on Saturday afternoon (4:30 p.m. ET, NBC). Both the Giants and Commanders were heavy underdogs in the NFC East in the preseason, projected to finish third and fourth in the division behind Philadelphia and Dallas. But here's proof that anything can happen over the course of the season.\n\nRelated stories\n\nClinching scenarios for Week 17 games\n\nSeven things Solak thinks for Week 17\n\nBarnwell on the AFC wild-card race\n\nWhat is the projected 2027 NFL draft order?\nFourteen teams will make the playoffs, which means 18 others will start their offseasons at the conclusion of Week 18 and turn their attention to improving. A key part of that will be the 2027 NFL draft, which begins April 29 in Washington D.C. When will each team pick in Round 1? Who is set up to land Ohio State receiver Jeremiah Smith? Oklahoma State quarterback Drew Mestemaker? Here is how the draft order projects at this moment for the league's bottom 18 teams, along with their chances to pick at No. 1 or in the top five.\n\nSix first-round picks have already been traded, and the Jets actually have three selections in Round 1. The Eagles have the Jaguars' pick, the Titans have the Bears' pick, the Cowboys have the Packers' pick, the Browns have the Rams' pick, and the Jets have both the Colts' pick and the better of the Cowboys' two selections.\n\nProjected 2027 NFL draft order\n\n0-20%\n\n20-40%\n\n40-60%\n\n60-80%\n\n80-100%\n\nProj. draft slot\n\nNo. 1 pick\nTop-five pick\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\n00.0\n\nTeam Rank\n\nTeam Name\n\n00.0\n\n00.0\n\nlive\n\nData updated as of\n\nMethodology\nPlayoff probabilities are updated as the games progress, based on ESPN Analytics' live win probabilities and its NFL Football Power Index (FPI) projections. Live in-game win probabilities weigh multiple factors, including score, time remaining, field position, down-and-distance, team opponent strength and game site. These live probabilities are used by the FPI's projections, which simulate the season based on each team's strength, schedule and tiebreaker rules. The result is a live representation of a team's various playoff, division and seeding chances, along with an updated projection of the final standings. Those simulations also project the top picks in the 2027 draft.\n\nMore on the 2026 NFL season\n\nUse our NFL Playoff Machine\n\nSee the full Week 17 schedule\n\nFull NFL playoff standings, tiebreakers\n\nSee all our latest 2027 mock drafts\n\nProduced by ESPN Creative Studio: Dominique DeMoe, Jarret Gabel, Luke Knox, Munehito Sawada, Garrett Siegel and Rachel Weiss.\n\nIllustrations by MASA; Steph Chambers, Jeff Dean, David Berding and Stacy Revere/Getty Images, Brett Davis and Matt Kartozian/Imagn Images, EPA/Ronald Wittek, AP Photo/George Walker IV, Matthew Huang/Icon Sportswire. ESPN Analytics: Henry Gargiulo, Chris Harden and Matt Morris."
     },
     {
       "story_id": "50945009",
