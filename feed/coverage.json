@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T01:02:10.130778+00:00",
+  "generated_utc": "2027-01-02T01:11:50.899487+00:00",
   "window_days": 2,
   "total_events": 225,
   "competitions": [
@@ -219,7 +219,7 @@
       "status_coverage_pct": 100,
       "both_logos": 39,
       "logo_coverage_pct": 100,
-      "live_now": 2
+      "live_now": 3
     },
     {
       "competition": "ncaaf",
@@ -416,33 +416,7 @@
       "live_now": 0
     }
   ],
-  "problems": [
-    {
-      "source": "motogp",
-      "date": "2026-12-30",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2026-12-31",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2026"
-    },
-    {
-      "source": "motogp",
-      "date": "2027-01-01",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
-    },
-    {
-      "source": "motogp",
-      "date": "2027-01-02",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
-    },
-    {
-      "source": "motogp",
-      "date": "2027-01-03",
-      "error": "HTTP 401 for https://api.motogp.pulselive.com/motogp/v1/events?seasonYear=2027"
-    }
-  ],
+  "problems": [],
   "known_absent": {
     "cricket": "no free source found; ESPN lists 0 leagues, Cricinfo 403s, TheSportsDB leagues empty",
     "snooker": "TheSportsDB has the league but no current fixtures",
