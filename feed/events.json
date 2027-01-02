@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T01:32:18.384141+00:00",
+  "generated_utc": "2027-01-02T01:42:42.995674+00:00",
   "events": [
     {
       "event_id": "espn:football:401874427",
@@ -2602,7 +2602,7 @@
       "competition_id": "nhl",
       "competition_name": "NHL",
       "start_utc": "2027-01-01T23:00:00Z",
-      "status": "live",
+      "status": "final",
       "home": {
         "id": "nhl:5",
         "name": "Pittsburgh Penguins",
@@ -2632,7 +2632,7 @@
         "color": null
       },
       "source": "nhl",
-      "source_status": "CRIT/OK",
+      "source_status": "FINAL/OK",
       "venue": "PPG Paints Arena",
       "detail": "",
       "game_number": 1,
@@ -2680,7 +2680,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Little Caesars Arena",
-      "detail": "4:18 - 2nd Quarter",
+      "detail": "1:37 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2724,9 +2724,9 @@
         "color": "12173f"
       },
       "source": "espn:basketball/nba",
-      "source_status": "in/In Progress",
+      "source_status": "in/Halftime",
       "venue": "Scotiabank Arena",
-      "detail": "2:43 - 2nd Quarter",
+      "detail": "Halftime",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2844,7 +2844,7 @@
       "source": "espn:basketball/nba",
       "source_status": "in/In Progress",
       "venue": "Fiserv Forum",
-      "detail": "3:10 - 1st Quarter",
+      "detail": "11:19 - 2nd Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
@@ -2858,7 +2858,7 @@
       "competition_id": "nba",
       "competition_name": "NBA",
       "start_utc": "2027-01-02T01:30Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "id": "espn:10",
         "name": "Houston Rockets",
@@ -2888,9 +2888,9 @@
         "color": "0064b1"
       },
       "source": "espn:basketball/nba",
-      "source_status": "pre/Scheduled",
+      "source_status": "in/In Progress",
       "venue": "Toyota Center (Houston)",
-      "detail": "Fri, January 1st at 8:30 PM EST",
+      "detail": "11:32 - 1st Quarter",
       "game_number": 1,
       "highlight_video_id": "",
       "replay_url": "",
